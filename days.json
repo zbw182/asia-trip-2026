@@ -20,8 +20,8 @@
     "stops": [
       {"num": 1, "lat": 22.2788, "lon": 114.1768, "kind": "start", "label": "The Hari HK", "dx": 28, "dy": -18,
        "time": "11:00 AM", "title": "The Hari Hong Kong", "tag": "HOTEL", "tip": "Drop bags after 9:15 AM landing · Skip naps!"},
-      {"num": 2, "lat": 22.2779, "lon": 114.1753, "kind": "food", "label": "Kam's Roast Goose", "dx": 30, "dy": 22,
-       "time": "12:15 PM", "title": "Kam's Roast Goose", "tag": "MICHELIN FOOD", "tip": "3m walk · Crispy roast goose (takeout skips line)"},
+      {"num": 2, "lat": 22.2775, "lon": 114.1763, "kind": "food", "label": "Joy Hing BBQ Pork", "dx": 30, "dy": 22,
+       "time": "12:15 PM", "title": "Joy Hing's Roasted Meat", "tag": "MICHELIN PORK", "tip": "3m walk · Legendary char siu BBQ pork & crispy pork"},
       {"num": 3, "lat": 22.2764, "lon": 114.1722, "kind": "gimbal", "label": "Wan Chai & Lee Tung", "dx": -235, "dy": 28,
        "time": "6:00 PM", "title": "Johnston Rd & Lee Tung Ave", "tag": "RS4 GIMBAL 30m", "tip": "30-min RS4 Mini neon & tram tracking window"},
       {"num": 4, "lat": 22.2823, "lon": 114.1758, "kind": "transit", "label": "Wan Chai Star Ferry", "dx": 28, "dy": -36,
@@ -119,7 +119,7 @@
       {"num": 1, "lat": 22.2533, "lon": 113.8617, "kind": "transit", "label": "Tai O Bus Terminus", "dx": 28, "dy": 14,
        "time": "11:00 AM", "title": "Arrive Tai O (Bus 11)", "tag": "TRANSIT", "tip": "MTR to Tung Chung -> 45m scenic Bus 11 to Tai O"},
       {"num": 2, "lat": 22.2556, "lon": 113.8642, "kind": "food", "label": "Tai O Market St", "dx": 28, "dy": -18,
-       "time": "12:00 PM", "title": "Tai O Market Street", "tag": "LOCAL FOOD", "tip": "Charcoal egg waffles, giant fishballs & tofu fa"},
+       "time": "12:00 PM", "title": "Tai O Market Street", "tag": "LOCAL FOOD", "tip": "Charcoal egg waffles, roast pork/chicken & tofu fa"},
       {"num": 3, "lat": 22.2564, "lon": 113.8626, "kind": "gimbal", "label": "Stilt-House Bridges", "dx": -230, "dy": -60,
        "time": "1:30 PM", "title": "Pang Uk Stilt Bridges", "tag": "RS4 GIMBAL 30m", "tip": "30-min canal & wooden alley glide + $4 boat ride"},
       {"num": 4, "lat": 22.2582, "lon": 113.8620, "kind": "photo", "label": "Fu Shan Viewing Pt", "dx": 28, "dy": -40,
@@ -294,7 +294,7 @@
       {"num": 2, "lat": 35.6606, "lon": 139.7418, "kind": "food", "label": "Azabudai Market", "dx": 28, "dy": 14,
        "time": "11:45 AM", "title": "Azabudai Hills Lunch", "tag": "CAFE / ARCH", "tip": "Heatherwick architecture + gourmet food hall"},
       {"num": 3, "lat": 35.6456, "lon": 139.7845, "kind": "food", "label": "Toyosu Senkyaku", "dx": -165, "dy": -58,
-       "time": "1:45 PM", "title": "Toyosu Senkyaku Banrai", "tag": "NEW 2025 SPOT", "tip": "Edo seafood street + rooftop bay footbath!"},
+       "time": "1:45 PM", "title": "Toyosu Senkyaku Banrai", "tag": "NEW 2025 SPOT", "tip": "Edo food hall (wagyu, ramen, seafood) + bay footbath"},
       {"num": 4, "lat": 35.6298, "lon": 139.7745, "kind": "gimbal", "label": "Odaiba Sunset", "dx": -230, "dy": -58,
        "time": "4:15 PM", "title": "Odaiba Rainbow Bridge", "tag": "RS4 GIMBAL 30m", "tip": "Sunset 4:34 PM · Skyline & bridge blue hour"}
     ]
@@ -475,7 +475,7 @@
       {"num": 4, "lat": 29.5592, "lon": 106.5762, "kind": "photo", "label": "Kuixinglou 22F", "dx": 30, "dy": 8,
        "time": "4:30 PM", "title": "Kuixinglou (1F = 22F)", "tag": "PHOTO SPOT", "tip": "Mind-bending 8D plaza + Yangtze Cableway"},
       {"num": 5, "lat": 29.5640, "lon": 106.5815, "kind": "gimbal", "label": "Hongya Cave Neon", "dx": -160, "dy": -60,
-       "time": "7:00 PM", "title": "Qiansimen -> Hongya -> Deyi", "tag": "RS4 GIMBAL 30m", "tip": "Peak cyberpunk lights -> Air-Raid Shelter Hotpot!"}
+       "time": "7:00 PM", "title": "Qiansimen -> Hongya -> Deyi", "tag": "RS4 GIMBAL 30m", "tip": "Cyberpunk lights -> Cave Hotpot (beef/pork/chicken!)"}
     ]
   }
 ]
