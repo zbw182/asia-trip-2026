@@ -472,7 +472,7 @@
        "time": "11:30 AM", "title": "Liziba & Xiahaoli Cafes", "tag": "PHOTO / CAFE", "tip": "Train flying through building + cliffside coffee"},
       {"num": 3, "lat": 29.5515, "lon": 106.5720, "kind": "food", "label": "Shibati Steps", "dx": -175, "dy": 22,
        "time": "2:30 PM", "title": "Shibati & Enamel Mug Ice Cream", "tag": "VIRAL FOOD", "tip": "Historic steep steps + retro souvenir mug snack"},
-      {"num": 4, "lat": 29.5592, "lon": 106.5762, "kind": "photo", "label": "Kuixinglou 22F", "dx": -190, "dy": -24,
+      {"num": 4, "lat": 29.5592, "lon": 106.5762, "kind": "photo", "label": "Kuixinglou 22F", "dx": 30, "dy": 8,
        "time": "4:30 PM", "title": "Kuixinglou (1F = 22F)", "tag": "PHOTO SPOT", "tip": "Mind-bending 8D plaza + Yangtze Cableway"},
       {"num": 5, "lat": 29.5640, "lon": 106.5815, "kind": "gimbal", "label": "Hongya Cave Neon", "dx": -160, "dy": -60,
        "time": "7:00 PM", "title": "Qiansimen -> Hongya -> Deyi", "tag": "RS4 GIMBAL 30m", "tip": "Peak cyberpunk lights -> Air-Raid Shelter Hotpot!"}
