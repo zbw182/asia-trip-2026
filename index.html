@@ -19,6 +19,8 @@
     --magenta: #e879f9;
     --orange: #fb923c;
     --amber: #fbbf24;
+    --pink: #f472b6;
+    --emerald: #34d399;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
@@ -182,6 +184,31 @@
   }
   .stop-card.photo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.05); }
   .stop-card.gimbal { border-color: rgba(232, 121, 249, 0.55); background: rgba(232, 121, 249, 0.07); }
+  .stop-card.solo { border-color: rgba(244, 114, 182, 0.5); background: rgba(244, 114, 182, 0.06); }
+  .stop-card.work { border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.06); }
+  .split-bar {
+    display: none;
+    gap: 6px;
+    margin: 12px 0 4px;
+    overflow-x: auto;
+  }
+  .split-bar.visible { display: flex; }
+  .split-btn {
+    flex: 1 0 auto;
+    background: #161f30;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+  }
+  .split-btn.active { border-color: var(--pink); color: var(--pink); background: rgba(244, 114, 182, 0.14); }
+  .split-btn.active.daniel { border-color: var(--emerald); color: var(--emerald); background: rgba(52, 211, 153, 0.14); }
+  .split-btn.active.together { border-color: var(--cyan); color: var(--cyan); background: rgba(56, 189, 248, 0.14); }
+  .split-btn.active.all { border-color: var(--text); color: var(--text); background: #1e293b; }
   .stop-left { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
   .num {
     flex: 0 0 26px;
@@ -278,6 +305,12 @@
   <div class="map-wrap">
     <img id="mapImg" alt="Daily route map" />
   </div>
+  <div class="split-bar" id="splitBar">
+    <button class="split-btn all active" data-who="all">All</button>
+    <button class="split-btn michelle" data-who="michelle">Michelle Solo</button>
+    <button class="split-btn daniel" data-who="daniel">Daniel (Work)</button>
+    <button class="split-btn together" data-who="together">Together (5:15+)</button>
+  </div>
   <div class="full-route-bar">
     <a class="full-route-btn" id="fullRouteBtn" target="_blank" rel="noopener">Open Full Day Route in Google Maps &rarr;</a>
   </div>
@@ -291,13 +324,16 @@ const KIND_COLORS = {
   food: "#fb923c",
   transit: "#fbbf24",
   photo: "#facc15",
-  gimbal: "#e879f9"
+  gimbal: "#e879f9",
+  work: "#34d399",
+  solo: "#f472b6"
 };
 
 let allDays = [];
 let filtered = [];
 let currentCity = "All";
 let currentIdx = 0;
+let currentWho = "all";
 
 function haversineKm(lat1, lon1, lat2, lon2) {
   const R = 6371;
@@ -370,6 +406,7 @@ function renderStrip() {
 
 function showDay(idx) {
   currentIdx = Math.max(0, Math.min(filtered.length - 1, idx));
+  currentWho = "all";
   const d = filtered[currentIdx];
   document.querySelectorAll(".day-pill").forEach((el, i) => el.classList.toggle("active", i === currentIdx));
   const imgUrl = `maps/${d.id}.png?v=${Date.now()}`;
@@ -378,11 +415,26 @@ function showDay(idx) {
   dl.href = `maps/${d.id}.png`;
   dl.download = `${d.id}.png`;
 
-  document.getElementById("fullRouteBtn").href = gmapsFullDayUrl(d.stops);
+  const splitBar = document.getElementById("splitBar");
+  splitBar.classList.toggle("visible", !!d.workday);
+  document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b.dataset.who === "all"));
+
+  renderStops(d);
+}
+
+function renderStops(d) {
+  const stops = (!d.workday || currentWho === "all")
+    ? d.stops
+    : d.stops.filter(s => (s.who || "together") === currentWho || (currentWho === "michelle" && s.kind === "start") || (currentWho === "daniel" && s.kind === "start"));
+
+  const routeBtn = document.getElementById("fullRouteBtn");
+  const labelMap = { all: "Full Day", michelle: "Michelle Solo", daniel: "Daniel Work", together: "Together Evening" };
+  routeBtn.textContent = `Open ${labelMap[currentWho]} Route in Google Maps ->`;
+  routeBtn.href = gmapsFullDayUrl(stops);
 
   const list = document.getElementById("stopsList");
   list.innerHTML = "";
-  d.stops.forEach((s, i) => {
+  stops.forEach((s, i) => {
     const card = document.createElement("div");
     card.className = `stop-card ${s.kind}`;
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
@@ -398,9 +450,9 @@ function showDay(idx) {
     `;
     list.appendChild(card);
 
-    if (i < d.stops.length - 1) {
-      const nextStop = d.stops[i + 1];
-      const mode = legMode(d, s, nextStop, i);
+    if (i < stops.length - 1) {
+      const nextStop = stops[i + 1];
+      const mode = haversineKm(s.lat, s.lon, nextStop.lat, nextStop.lon) > 1.3 ? "transit" : "walking";
       const isTransit = mode === "transit";
       const altMode = isTransit ? "walking" : "transit";
       const distKm = haversineKm(s.lat, s.lon, nextStop.lat, nextStop.lon).toFixed(1);
@@ -418,6 +470,14 @@ function showDay(idx) {
     }
   });
 }
+
+document.querySelectorAll(".split-btn").forEach(btn => {
+  btn.onclick = () => {
+    currentWho = btn.dataset.who;
+    document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b === btn));
+    renderStops(filtered[currentIdx]);
+  };
+});
 
 document.getElementById("prevBtn").onclick = () => showDay(currentIdx - 1);
 document.getElementById("nextBtn").onclick = () => showDay(currentIdx + 1);

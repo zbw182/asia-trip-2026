@@ -33,6 +33,8 @@ PIN_COLORS = {
     "transit": ((251, 191, 36), (28, 25, 23)),      # Amber
     "photo":   ((250, 204, 21), (20, 18, 10)),      # Bright Gold
     "gimbal":  ((232, 121, 249), (30, 12, 36)),     # Neon Magenta
+    "work":    ((52, 211, 153), (10, 32, 24)),      # Emerald (Daniel @ Google HK)
+    "solo":    ((244, 114, 182), (38, 16, 28)),     # Rose Pink (Michelle Solo)
 }
 
 FONT_PATHS = {
@@ -175,14 +177,27 @@ def render_day(day):
     walk_color = (56, 189, 248, 240)
     walk_glow = (56, 189, 248, 95)
     transit_color = (251, 191, 36, 230)
+    solo_color = (244, 114, 182, 235)
+    solo_glow = (244, 114, 182, 85)
+    work_color = (52, 211, 153, 225)
 
     for seg in day["segments"]:
         pts = [proj(lat, lon) for lat, lon in seg["pts"]]
-        if seg["type"] == "walk":
-            draw_solid_polyline(gdraw, pts, walk_glow, width=14)
-            draw_solid_polyline(odraw, pts, walk_color, width=5)
+        who = seg.get("who", "together")
+        if who == "michelle":
+            if seg["type"] == "walk":
+                draw_solid_polyline(gdraw, pts, solo_glow, width=12)
+                draw_solid_polyline(odraw, pts, solo_color, width=5)
+            else:
+                draw_dashed_polyline(odraw, pts, solo_color, width=5, dash=14, gap=10)
+        elif who == "daniel":
+            draw_solid_polyline(odraw, pts, work_color, width=4)
         else:
-            draw_dashed_polyline(odraw, pts, transit_color, width=5, dash=14, gap=10)
+            if seg["type"] == "walk":
+                draw_solid_polyline(gdraw, pts, walk_glow, width=14)
+                draw_solid_polyline(odraw, pts, walk_color, width=5)
+            else:
+                draw_dashed_polyline(odraw, pts, transit_color, width=5, dash=14, gap=10)
 
     glow_layer = glow_layer.filter(ImageFilter.GaussianBlur(radius=6))
     img = Image.alpha_composite(img, glow_layer)
@@ -245,11 +260,18 @@ def render_day(day):
     draw.text((40, 80), sanitize_ascii(day["date_label"]), font=f_h2, fill=(148, 163, 184, 255))
 
     photo_count = sum(1 for s in stops if s["kind"] == "photo")
-    badges = [
-        (f"SUNSET {day['sunset']}", (250, 204, 21), (42, 36, 12)),
-        (f"RS4 MINI · {day['gimbal_time']}", (232, 121, 249), (44, 18, 52)),
-        (f"{photo_count} PHOTO SPOT{'S' if photo_count != 1 else ''}", (56, 189, 248), (15, 36, 54)),
-    ]
+    if day.get("workday"):
+        badges = [
+            (f"SUNSET {day['sunset']}", (250, 204, 21), (42, 36, 12)),
+            (f"RS4 · {day['gimbal_time']}", (232, 121, 249), (44, 18, 52)),
+            ("SPLIT: WORK + SOLO", (244, 114, 182), (42, 16, 30)),
+        ]
+    else:
+        badges = [
+            (f"SUNSET {day['sunset']}", (250, 204, 21), (42, 36, 12)),
+            (f"RS4 MINI · {day['gimbal_time']}", (232, 121, 249), (44, 18, 52)),
+            (f"{photo_count} PHOTO SPOT{'S' if photo_count != 1 else ''}", (56, 189, 248), (15, 36, 54)),
+        ]
     bx, by = 40, 124
     for txt, col, bg in badges:
         tb = draw.textbbox((0, 0), txt, font=f_pill)
@@ -288,6 +310,10 @@ def render_day(day):
         if s["kind"] in ("photo", "gimbal"):
             rbg = (28, 25, 16, 255) if s["kind"] == "photo" else (30, 16, 38, 255)
             draw_rounded_rect(draw, [32, ry, W - 32, ry + box_h], 13, fill=rbg, outline=(*col, 135), width=1)
+        elif s["kind"] == "solo":
+            draw_rounded_rect(draw, [32, ry, W - 32, ry + box_h], 13, fill=(32, 16, 26, 255), outline=(*col, 135), width=1)
+        elif s["kind"] == "work":
+            draw_rounded_rect(draw, [32, ry, W - 32, ry + box_h], 13, fill=(12, 28, 22, 255), outline=(*col, 135), width=1)
         else:
             draw_rounded_rect(draw, [32, ry, W - 32, ry + box_h], 13, fill=(17, 23, 35, 255), outline=(30, 41, 59, 255), width=1)
 
