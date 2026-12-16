@@ -18,6 +18,7 @@
     --gold: #facc15;
     --magenta: #e879f9;
     --orange: #fb923c;
+    --amber: #fbbf24;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
@@ -122,6 +123,7 @@
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
+    text-align: center;
   }
   .btn-primary {
     background: rgba(56, 189, 248, 0.16);
@@ -140,13 +142,33 @@
     width: 100%;
     height: auto;
   }
-  .section-title {
+  .full-route-bar {
+    display: flex;
+    gap: 8px;
+    margin: 14px 0 6px;
+  }
+  .full-route-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px 12px;
+    border-radius: 12px;
     font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--cyan);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+  }
+  .section-title {
+    font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
     color: var(--muted);
-    margin: 18px 4px 10px;
+    margin: 14px 4px 10px;
   }
   .stop-card {
     display: flex;
@@ -157,7 +179,6 @@
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 11px 12px;
-    margin-bottom: 8px;
   }
   .stop-card.photo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.05); }
   .stop-card.gimbal { border-color: rgba(232, 121, 249, 0.55); background: rgba(232, 121, 249, 0.07); }
@@ -187,6 +208,52 @@
     padding: 6px 10px;
     border-radius: 8px;
   }
+  .leg-connector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 4px 23px;
+    padding: 5px 0 5px 14px;
+    border-left: 2px dashed #334155;
+  }
+  .leg-connector.walk {
+    border-left-style: solid;
+    border-left-color: rgba(56, 189, 248, 0.55);
+  }
+  .leg-connector.transit {
+    border-left-style: dashed;
+    border-left-color: rgba(251, 191, 36, 0.65);
+  }
+  .leg-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .leg-btn.walk {
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--cyan);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+  }
+  .leg-btn.transit {
+    background: rgba(251, 191, 36, 0.12);
+    color: var(--amber);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+  }
+  .leg-alt {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: #141c2b;
+  }
 </style>
 </head>
 <body>
@@ -211,7 +278,10 @@
   <div class="map-wrap">
     <img id="mapImg" alt="Daily route map" />
   </div>
-  <div class="section-title">Tap Any Stop for Directions</div>
+  <div class="full-route-bar">
+    <a class="full-route-btn" id="fullRouteBtn" target="_blank" rel="noopener">Open Full Day Route in Google Maps &rarr;</a>
+  </div>
+  <div class="section-title">Step-by-Step Stops &amp; Live Directions</div>
   <div id="stopsList"></div>
 </main>
 
@@ -228,6 +298,37 @@ let allDays = [];
 let filtered = [];
 let currentCity = "All";
 let currentIdx = 0;
+
+function haversineKm(lat1, lon1, lat2, lon2) {
+  const R = 6371;
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLon = (lon2 - lon1) * Math.PI / 180;
+  const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+function legMode(day, s1, s2, legIdx) {
+  // Check if a matching segment exists, otherwise infer by distance (>1.3km = transit)
+  if (day.segments && day.segments[legIdx]) {
+    return day.segments[legIdx].type === "transit" ? "transit" : "walking";
+  }
+  return haversineKm(s1.lat, s1.lon, s2.lat, s2.lon) > 1.3 ? "transit" : "walking";
+}
+
+function gmapsDirUrl(s1, s2, mode) {
+  return `https://www.google.com/maps/dir/?api=1&origin=${s1.lat},${s1.lon}&destination=${s2.lat},${s2.lon}&travelmode=${mode}`;
+}
+
+function gmapsFullDayUrl(stops) {
+  if (!stops.length) return "#";
+  if (stops.length === 1) return `https://www.google.com/maps/search/?api=1&query=${stops[0].lat},${stops[0].lon}`;
+  const origin = `${stops[0].lat},${stops[0].lon}`;
+  const dest = `${stops[stops.length - 1].lat},${stops[stops.length - 1].lon}`;
+  const mid = stops.slice(1, -1).map(s => `${s.lat},${s.lon}`).join("|");
+  let url = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${dest}&travelmode=walking`;
+  if (mid) url += `&waypoints=${encodeURIComponent(mid)}`;
+  return url;
+}
 
 async function init() {
   const res = await fetch("days.json?v=" + Date.now());
@@ -272,15 +373,16 @@ function showDay(idx) {
   const d = filtered[currentIdx];
   document.querySelectorAll(".day-pill").forEach((el, i) => el.classList.toggle("active", i === currentIdx));
   const imgUrl = `maps/${d.id}.png?v=${Date.now()}`;
-  const img = document.getElementById("mapImg");
-  img.src = imgUrl;
+  document.getElementById("mapImg").src = imgUrl;
   const dl = document.getElementById("downloadBtn");
   dl.href = `maps/${d.id}.png`;
   dl.download = `${d.id}.png`;
 
+  document.getElementById("fullRouteBtn").href = gmapsFullDayUrl(d.stops);
+
   const list = document.getElementById("stopsList");
   list.innerHTML = "";
-  d.stops.forEach(s => {
+  d.stops.forEach((s, i) => {
     const card = document.createElement("div");
     card.className = `stop-card ${s.kind}`;
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
@@ -292,16 +394,34 @@ function showDay(idx) {
           <div class="s-meta">${s.tip}</div>
         </div>
       </div>
-      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Pin</a>
     `;
     list.appendChild(card);
+
+    if (i < d.stops.length - 1) {
+      const nextStop = d.stops[i + 1];
+      const mode = legMode(d, s, nextStop, i);
+      const isTransit = mode === "transit";
+      const altMode = isTransit ? "walking" : "transit";
+      const distKm = haversineKm(s.lat, s.lon, nextStop.lat, nextStop.lon).toFixed(1);
+      const conn = document.createElement("div");
+      conn.className = `leg-connector ${isTransit ? "transit" : "walk"}`;
+      conn.innerHTML = `
+        <a class="leg-btn ${isTransit ? "transit" : "walk"}" href="${gmapsDirUrl(s, nextStop, mode)}" target="_blank" rel="noopener">
+          ${isTransit ? "Transit" : "Walk"} ${s.num} &rarr; ${nextStop.num} (${distKm} km)
+        </a>
+        <a class="leg-alt" href="${gmapsDirUrl(s, nextStop, altMode)}" target="_blank" rel="noopener">
+          ${isTransit ? "Walk" : "Transit"}
+        </a>
+      `;
+      list.appendChild(conn);
+    }
   });
 }
 
 document.getElementById("prevBtn").onclick = () => showDay(currentIdx - 1);
 document.getElementById("nextBtn").onclick = () => showDay(currentIdx + 1);
 
-// Swipe support on the map image
 let touchStartX = 0;
 const wrap = document.querySelector(".map-wrap");
 wrap.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, {passive: true});
