@@ -1,2 +1,3 @@
 .tile_cache/
+.tile_cache_light/
 __pycache__/

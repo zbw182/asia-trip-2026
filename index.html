@@ -3,53 +3,48 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<meta name="theme-color" content="#0b0f17" />
+<meta name="theme-color" content="#ffffff" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<title>Asia Trip 2026 — Daily Photo & Route Maps</title>
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<title>Asia Trip 2026 — Daily Maps</title>
 <style>
   :root {
-    --bg: #0b0f17;
-    --card: #111827;
-    --border: #1e293b;
-    --text: #f8fafc;
-    --muted: #94a3b8;
-    --cyan: #38bdf8;
-    --gold: #facc15;
-    --magenta: #e879f9;
-    --orange: #fb923c;
-    --amber: #fbbf24;
-    --pink: #f472b6;
-    --emerald: #34d399;
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --blue: #0284c7;
+    --gold: #a16207;
+    --purple: #9333ea;
+    --orange: #ea580c;
+    --amber: #d97706;
+    --pink: #db2777;
+    --emerald: #059669;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
     background: var(--bg);
     color: var(--text);
-    padding-bottom: 48px;
+    padding-bottom: 56px;
+    -webkit-font-smoothing: antialiased;
   }
   header {
     position: sticky;
     top: 0;
     z-index: 20;
-    background: rgba(11, 15, 23, 0.92);
+    background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
     padding: 14px 16px 10px;
   }
-  .h-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
   h1 {
     margin: 0;
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 700;
-    letter-spacing: 0.3px;
+    letter-spacing: -0.2px;
   }
   .subtitle {
     font-size: 12px;
@@ -58,7 +53,7 @@
   }
   .city-tabs {
     display: flex;
-    gap: 8px;
+    gap: 6px;
     overflow-x: auto;
     padding: 10px 0 2px;
     scrollbar-width: none;
@@ -66,7 +61,7 @@
   .city-tabs::-webkit-scrollbar { display: none; }
   .tab {
     flex: 0 0 auto;
-    background: #161f30;
+    background: transparent;
     color: var(--muted);
     border: 1px solid var(--border);
     border-radius: 999px;
@@ -76,9 +71,9 @@
     cursor: pointer;
   }
   .tab.active {
-    background: rgba(56, 189, 248, 0.16);
-    color: var(--cyan);
-    border-color: var(--cyan);
+    background: var(--text);
+    color: #ffffff;
+    border-color: var(--text);
   }
   .day-strip {
     display: flex;
@@ -90,21 +85,21 @@
   .day-strip::-webkit-scrollbar { display: none; }
   .day-pill {
     flex: 0 0 auto;
-    background: var(--card);
+    background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 8px 12px;
     cursor: pointer;
-    min-width: 112px;
+    min-width: 108px;
   }
   .day-pill.active {
-    border-color: var(--magenta);
-    background: rgba(232, 121, 249, 0.12);
+    border-color: var(--text);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
   }
   .dp-date { font-size: 11px; color: var(--muted); font-weight: 600; }
   .dp-city { font-size: 13px; font-weight: 700; color: var(--text); margin-top: 2px; }
   main {
-    max-width: 560px;
+    max-width: 540px;
     margin: 0 auto;
     padding: 12px 14px;
   }
@@ -116,7 +111,7 @@
     gap: 8px;
   }
   .btn {
-    background: #161f30;
+    background: var(--surface);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -128,110 +123,109 @@
     text-align: center;
   }
   .btn-primary {
-    background: rgba(56, 189, 248, 0.16);
-    color: var(--cyan);
-    border-color: var(--cyan);
+    background: var(--text);
+    color: #ffffff;
+    border-color: var(--text);
   }
   .map-wrap {
     border-radius: 16px;
     overflow: hidden;
     border: 1px solid var(--border);
-    background: #0f1522;
-    box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    background: var(--surface);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
   }
   .map-wrap img {
     display: block;
     width: 100%;
     height: auto;
   }
+  .split-bar {
+    display: none;
+    gap: 6px;
+    margin: 14px 0 4px;
+    overflow-x: auto;
+  }
+  .split-bar.visible { display: flex; }
+  .split-btn {
+    flex: 1 0 auto;
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+  }
+  .split-btn.active { border-color: var(--pink); color: var(--pink); background: #fdf2f8; }
+  .split-btn.active.daniel { border-color: var(--emerald); color: var(--emerald); background: #ecfdf5; }
+  .split-btn.active.together { border-color: var(--blue); color: var(--blue); background: #f0f9ff; }
+  .split-btn.active.all { border-color: var(--text); color: #ffffff; background: var(--text); }
   .full-route-bar {
     display: flex;
     gap: 8px;
-    margin: 14px 0 6px;
+    margin: 12px 0 4px;
   }
   .full-route-btn {
     flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
     padding: 11px 12px;
     border-radius: 12px;
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 600;
     text-decoration: none;
-    background: rgba(56, 189, 248, 0.14);
-    color: var(--cyan);
-    border: 1px solid rgba(56, 189, 248, 0.45);
+    background: var(--surface);
+    color: var(--blue);
+    border: 1px solid #bae6fd;
   }
   .section-title {
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.8px;
+    letter-spacing: 0.9px;
     color: var(--muted);
-    margin: 14px 4px 10px;
+    margin: 20px 4px 10px;
   }
   .stop-card {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    background: var(--card);
+    background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 11px 12px;
   }
-  .stop-card.photo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.05); }
-  .stop-card.gimbal { border-color: rgba(232, 121, 249, 0.55); background: rgba(232, 121, 249, 0.07); }
-  .stop-card.solo { border-color: rgba(244, 114, 182, 0.5); background: rgba(244, 114, 182, 0.06); }
-  .stop-card.work { border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.06); }
-  .split-bar {
-    display: none;
-    gap: 6px;
-    margin: 12px 0 4px;
-    overflow-x: auto;
-  }
-  .split-bar.visible { display: flex; }
-  .split-btn {
-    flex: 1 0 auto;
-    background: #161f30;
-    color: var(--muted);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 7px 10px;
-    font-size: 12px;
-    font-weight: 700;
-    cursor: pointer;
-    text-align: center;
-  }
-  .split-btn.active { border-color: var(--pink); color: var(--pink); background: rgba(244, 114, 182, 0.14); }
-  .split-btn.active.daniel { border-color: var(--emerald); color: var(--emerald); background: rgba(52, 211, 153, 0.14); }
-  .split-btn.active.together { border-color: var(--cyan); color: var(--cyan); background: rgba(56, 189, 248, 0.14); }
-  .split-btn.active.all { border-color: var(--text); color: var(--text); background: #1e293b; }
+  .stop-card.photo { border-color: #fde68a; background: #fefce8; }
+  .stop-card.gimbal { border-color: #e9d5ff; background: #faf5ff; }
+  .stop-card.solo { border-color: #fbcfe8; background: #fdf2f8; }
+  .stop-card.work { border-color: #a7f3d0; background: #ecfdf5; }
   .stop-left { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
   .num {
-    flex: 0 0 26px;
-    height: 26px;
+    flex: 0 0 24px;
+    height: 24px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 13px;
-    font-weight: 800;
-    color: #0b0f17;
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
     margin-top: 2px;
   }
-  .s-title { font-size: 14px; font-weight: 700; }
-  .s-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .s-title { font-size: 14px; font-weight: 600; color: var(--text); }
+  .s-meta { font-size: 12px; color: var(--muted); margin-top: 2px; line-height: 1.35; }
   .map-link {
     flex: 0 0 auto;
     font-size: 12px;
-    font-weight: 700;
-    color: var(--cyan);
+    font-weight: 600;
+    color: var(--text);
     text-decoration: none;
-    background: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.35);
+    background: var(--bg);
+    border: 1px solid var(--border);
     padding: 6px 10px;
     border-radius: 8px;
   }
@@ -239,38 +233,23 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    margin: 4px 0 4px 23px;
+    margin: 4px 0 4px 22px;
     padding: 5px 0 5px 14px;
-    border-left: 2px dashed #334155;
+    border-left: 2px solid #e5e7eb;
   }
-  .leg-connector.walk {
-    border-left-style: solid;
-    border-left-color: rgba(56, 189, 248, 0.55);
-  }
-  .leg-connector.transit {
-    border-left-style: dashed;
-    border-left-color: rgba(251, 191, 36, 0.65);
-  }
+  .leg-connector.walk { border-left-style: solid; border-left-color: #7dd3fc; }
+  .leg-connector.transit { border-left-style: dashed; border-left-color: #fcd34d; }
   .leg-btn {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
     font-size: 12px;
-    font-weight: 700;
+    font-weight: 600;
     text-decoration: none;
-    padding: 5px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
   }
-  .leg-btn.walk {
-    background: rgba(56, 189, 248, 0.12);
-    color: var(--cyan);
-    border: 1px solid rgba(56, 189, 248, 0.35);
-  }
-  .leg-btn.transit {
-    background: rgba(251, 191, 36, 0.12);
-    color: var(--amber);
-    border: 1px solid rgba(251, 191, 36, 0.4);
-  }
+  .leg-btn.walk { background: #f0f9ff; color: var(--blue); border: 1px solid #bae6fd; }
+  .leg-btn.transit { background: #fffbeb; color: var(--amber); border: 1px solid #fde68a; }
   .leg-alt {
     font-size: 11px;
     font-weight: 600;
@@ -279,18 +258,37 @@
     padding: 4px 8px;
     border-radius: 999px;
     border: 1px solid var(--border);
-    background: #141c2b;
+    background: var(--surface);
+  }
+  .opt-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 11px 12px;
+    margin-bottom: 8px;
+  }
+  .opt-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--muted);
+    background: #f1f5f9;
+    padding: 2px 7px;
+    border-radius: 999px;
+    margin-bottom: 3px;
   }
 </style>
 </head>
 <body>
 <header>
-  <div class="h-top">
-    <div>
-      <h1>Asia Trip 2026 · Daily Maps</h1>
-      <div class="subtitle">Daniel &amp; Michelle · Photo Spots + RS4 Mini Windows</div>
-    </div>
-  </div>
+  <h1>Asia Trip 2026</h1>
+  <div class="subtitle">Daniel &amp; Michelle · Daily Routes, Photo Spots &amp; RS4 Mini</div>
   <div class="city-tabs" id="cityTabs"></div>
 </header>
 
@@ -299,7 +297,7 @@
 <main>
   <div class="nav-row">
     <button class="btn" id="prevBtn">&larr; Prev</button>
-    <a class="btn btn-primary" id="downloadBtn" download>Save PNG Offline</a>
+    <a class="btn btn-primary" id="downloadBtn" download>Save PNG</a>
     <button class="btn" id="nextBtn">Next &rarr;</button>
   </div>
   <div class="map-wrap">
@@ -314,19 +312,21 @@
   <div class="full-route-bar">
     <a class="full-route-btn" id="fullRouteBtn" target="_blank" rel="noopener">Open Full Day Route in Google Maps &rarr;</a>
   </div>
-  <div class="section-title">Step-by-Step Stops &amp; Live Directions</div>
+  <div class="section-title">Itinerary &amp; Directions</div>
   <div id="stopsList"></div>
+  <div class="section-title" id="optTitle">Optional (If You Have Extra Time)</div>
+  <div id="optList"></div>
 </main>
 
 <script>
 const KIND_COLORS = {
-  start: "#38bdf8",
-  food: "#fb923c",
-  transit: "#fbbf24",
-  photo: "#facc15",
-  gimbal: "#e879f9",
-  work: "#34d399",
-  solo: "#f472b6"
+  start: "#0284c7",
+  food: "#ea580c",
+  transit: "#d97706",
+  photo: "#b48200",
+  gimbal: "#9333ea",
+  work: "#059669",
+  solo: "#db2777"
 };
 
 let allDays = [];
@@ -341,14 +341,6 @@ function haversineKm(lat1, lon1, lat2, lon2) {
   const dLon = (lon2 - lon1) * Math.PI / 180;
   const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
   return 2 * R * Math.asin(Math.sqrt(a));
-}
-
-function legMode(day, s1, s2, legIdx) {
-  // Check if a matching segment exists, otherwise infer by distance (>1.3km = transit)
-  if (day.segments && day.segments[legIdx]) {
-    return day.segments[legIdx].type === "transit" ? "transit" : "walking";
-  }
-  return haversineKm(s1.lat, s1.lon, s2.lat, s2.lon) > 1.3 ? "transit" : "walking";
 }
 
 function gmapsDirUrl(s1, s2, mode) {
@@ -398,7 +390,7 @@ function renderStrip() {
     const el = document.createElement("div");
     el.className = "day-pill" + (idx === currentIdx ? " active" : "");
     const shortDate = d.date_label.split(" · ")[0];
-    el.innerHTML = `<div class="dp-date">${shortDate}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK")}</div>`;
+    el.innerHTML = `<div class="dp-date">${shortDate}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK").replace(" (WORKDAY)", "").replace(" (WEEKEND)", "")}</div>`;
     el.onclick = () => showDay(idx);
     strip.appendChild(el);
   });
@@ -409,17 +401,16 @@ function showDay(idx) {
   currentWho = "all";
   const d = filtered[currentIdx];
   document.querySelectorAll(".day-pill").forEach((el, i) => el.classList.toggle("active", i === currentIdx));
-  const imgUrl = `maps/${d.id}.png?v=${Date.now()}`;
-  document.getElementById("mapImg").src = imgUrl;
+  document.getElementById("mapImg").src = `maps/${d.id}.png?v=${Date.now()}`;
   const dl = document.getElementById("downloadBtn");
   dl.href = `maps/${d.id}.png`;
   dl.download = `${d.id}.png`;
 
-  const splitBar = document.getElementById("splitBar");
-  splitBar.classList.toggle("visible", !!d.workday);
+  document.getElementById("splitBar").classList.toggle("visible", !!d.workday);
   document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b.dataset.who === "all"));
 
   renderStops(d);
+  renderOptionals(d);
 }
 
 function renderStops(d) {
@@ -440,13 +431,13 @@ function renderStops(d) {
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
     card.innerHTML = `
       <div class="stop-left">
-        <div class="num" style="background:${KIND_COLORS[s.kind] || '#38bdf8'}">${s.num}</div>
+        <div class="num" style="background:${KIND_COLORS[s.kind] || '#0284c7'}">${s.num}</div>
         <div>
           <div class="s-title">${s.time} · ${s.title}</div>
           <div class="s-meta">${s.tip}</div>
         </div>
       </div>
-      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Pin</a>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
     `;
     list.appendChild(card);
 
@@ -468,6 +459,28 @@ function renderStops(d) {
       `;
       list.appendChild(conn);
     }
+  });
+}
+
+function renderOptionals(d) {
+  const opts = d.optionals || [];
+  const titleEl = document.getElementById("optTitle");
+  const listEl = document.getElementById("optList");
+  listEl.innerHTML = "";
+  titleEl.style.display = opts.length ? "block" : "none";
+  opts.forEach(o => {
+    const el = document.createElement("div");
+    el.className = "opt-card";
+    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${o.lat},${o.lon}`;
+    el.innerHTML = `
+      <div>
+        <div class="opt-badge">${o.near}</div>
+        <div class="s-title">${o.title}</div>
+        <div class="s-meta">${o.tip}</div>
+      </div>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
+    `;
+    listEl.appendChild(el);
   });
 }
 

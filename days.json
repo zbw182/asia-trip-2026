@@ -179,6 +179,22 @@
         "tag": "HERO PHOTO",
         "tip": "8-min ferry -> full HK skyline & 8 PM light show"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Blue House Cluster (Wan Chai)",
+        "near": "Near Stop 5 · +20m",
+        "lat": 22.2742,
+        "lon": 114.1743,
+        "tip": "4m walk from Lee Tung Ave — iconic blue historic tenement facade"
+      },
+      {
+        "title": "Wan Chai Harbourfront Promenade",
+        "near": "Near Stop 6 · +20m",
+        "lat": 22.2845,
+        "lon": 114.1735,
+        "tip": "Breezy waterfront walk right next to the Star Ferry Pier"
+      }
     ]
   },
   {
@@ -361,6 +377,22 @@
         "tag": "TOGETHER",
         "tip": "Asia's #1 Bar · Mortadella focaccia & negronis"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Graham St Mural & Peel St (Michelle)",
+        "near": "Near Stop 2/5 · +15m",
+        "lat": 22.2827,
+        "lon": 114.1536,
+        "tip": "2m off the escalator — famous colorful wall mural & indie coffee"
+      },
+      {
+        "title": "Fringe Club & Lan Kwai Fong (Night)",
+        "near": "Near Stop 6 · +30m",
+        "lat": 22.2809,
+        "lon": 114.1558,
+        "tip": "4m from Bar Leone — red-brick heritage corner & lively nightcap"
+      }
     ]
   },
   {
@@ -525,6 +557,22 @@
         "tag": "HERO PHOTO",
         "tip": "Sunset 5:42 PM · 16-35 & 70-200mm panorama!"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Quarry Bay Waterfront Park",
+        "near": "Near Stop 2 · +20m",
+        "lat": 22.2896,
+        "lon": 114.2155,
+        "tip": "6m walk from Monster Bldg — quick waterfront breather before MTR"
+      },
+      {
+        "title": "Peak Circle Walk (Harlech Rd Loop)",
+        "near": "Near Stop 5 · +30m",
+        "lat": 22.2712,
+        "lon": 114.1445,
+        "tip": "Continue past Lugard Rd for a flat shaded loop with south-island views"
+      }
     ]
   },
   {
@@ -683,6 +731,22 @@
         "tag": "HERO PHOTO",
         "tip": "Golden reflections on tidal water · Sunset 5:42 PM"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Tai O Wooden Boat Ride",
+        "near": "Near Stop 3 · +25m",
+        "lat": 22.2545,
+        "lon": 113.8625,
+        "tip": "~$4 small boat under the stilt houses & out toward dolphin waters"
+      },
+      {
+        "title": "Ngong Ping 360 & Big Buddha",
+        "near": "On way back · +2 hrs",
+        "lat": 22.254,
+        "lon": 113.9049,
+        "tip": "15m Bus 21 from Tai O -> ride glass-bottom cable car down to Tung Chung"
+      }
     ]
   },
   {
@@ -826,6 +890,22 @@
         "title": "Portland St & Night Markets",
         "tag": "RS4 GIMBAL 30m",
         "tip": "Meetup -> dinner + 30m neon & RM 40C portraits!"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Kowloon Park & Flamingo Pond (Michelle)",
+        "near": "Near Stop 2 · +25m",
+        "lat": 22.3005,
+        "lon": 114.1704,
+        "tip": "5m walk from Australia Dairy Co — peaceful green oasis in TST"
+      },
+      {
+        "title": "Goldfish Market (Tung Choi St N)",
+        "near": "Near Stop 5 · +20m",
+        "lat": 22.3228,
+        "lon": 114.1695,
+        "tip": "3m walk in Mong Kok — glowing bags of fish at night, wild photo texture"
       }
     ]
   },
@@ -977,6 +1057,22 @@
         "tag": "TOGETHER",
         "tip": "Chicken/pork claypot rice + neon night stalls"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Chi Lin Nunnery (Michelle)",
+        "near": "Near Stop 3 · +25m",
+        "lat": 22.3407,
+        "lon": 114.2055,
+        "tip": "Footbridge right from Nan Lian Garden — wooden Tang temple & lotus ponds"
+      },
+      {
+        "title": "Yau Ma Tei Wholesale Fruit Market",
+        "near": "Near Stop 5 · +20m",
+        "lat": 22.3125,
+        "lon": 114.1687,
+        "tip": "5m from Temple St — century-old neon-lit market alleys at night"
+      }
     ]
   },
   {
@@ -1120,6 +1216,22 @@
         "title": "Joy Hing Dinner & Pack",
         "tag": "TOGETHER",
         "tip": "Char siu / crispy pork + weigh 7kg bag for UO622!"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Murray House & Blake Pier (Michelle)",
+        "near": "Near Stop 3 · +20m",
+        "lat": 22.2183,
+        "lon": 114.2102,
+        "tip": "3m walk from Stanley Market — breezy colonial oceanfront pier"
+      },
+      {
+        "title": "SOGO & Times Sq Causeway Bay",
+        "near": "Near Stop 1/5 · +30m",
+        "lat": 22.2804,
+        "lon": 114.1846,
+        "tip": "Right next to Google HK & AKI — quick last-minute snacks or gear"
       }
     ]
   },
@@ -1274,6 +1386,22 @@
         "tag": "RS4 GIMBAL 30m",
         "tip": "LAST NIGHT of Christmas illuminations + dinner"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Cat Street (Ura-Harajuku)",
+        "near": "Near Stop 3 · +30m",
+        "lat": 35.6675,
+        "lon": 139.7068,
+        "tip": "3m from I'm Donut? — quiet boutique & coffee backstreet to Shibuya"
+      },
+      {
+        "title": "Azabudai Hills Christmas Market",
+        "near": "Near Stop 4 · +30m",
+        "lat": 35.6606,
+        "lon": 139.7418,
+        "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls!"
+      }
     ]
   },
   {
@@ -1410,6 +1538,22 @@
         "tag": "BUS BACK",
         "tip": "Departs 6:20 PM -> arrives Shinjuku 8:05 PM"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Mt. Fuji Panoramic Ropeway",
+        "near": "Near Stop 1 · +40m",
+        "lat": 35.5034,
+        "lon": 138.7717,
+        "tip": "10m walk from station — 3-min gondola overlooking Lake Kawaguchiko"
+      },
+      {
+        "title": "Lawson Kawaguchiko Photo Spot",
+        "near": "Near Stop 5 · +10m",
+        "lat": 35.4981,
+        "lon": 138.7681,
+        "tip": "2m from bus stop — quick iconic Fuji backdrop shot before 6:20 PM bus"
+      }
     ]
   },
   {
@@ -1519,6 +1663,22 @@
         "title": "Odaiba Rainbow Bridge",
         "tag": "RS4 GIMBAL 30m",
         "tip": "Sunset 4:34 PM · Skyline & bridge blue hour"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Unicorn Gundam Statue (DiverCity)",
+        "near": "Near Stop 4 · +20m",
+        "lat": 35.6244,
+        "lon": 139.7755,
+        "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!"
+      },
+      {
+        "title": "Shiba Park / Tokyo Tower Daytime",
+        "near": "Near Stop 2 · +25m",
+        "lat": 35.6586,
+        "lon": 139.7454,
+        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab"
       }
     ]
   },
@@ -1669,6 +1829,22 @@
         "tag": "RS4 GIMBAL 30m",
         "tip": "Neon alley tracking + farewell yakitori dinner"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Kappabashi Kitchen Street",
+        "near": "Near Stop 1 · +30m",
+        "lat": 35.7124,
+        "lon": 139.7888,
+        "tip": "8m walk from Senso-ji — Japanese chef knives & hyper-real food models"
+      },
+      {
+        "title": "MEGA Don Quijote Shibuya",
+        "near": "Near Stop 4 · +30m",
+        "lat": 35.6602,
+        "lon": 139.6975,
+        "tip": "4m from Shibuya Crossing — tax-free Japanese snacks & souvenirs"
+      }
     ]
   },
   {
@@ -1809,6 +1985,22 @@
         "tag": "HOTEL",
         "tip": "Ziplock camera before entering warm lobby!"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Black Tiger Pine & Shixin Lookout",
+        "near": "Near Stop 3 · +15m",
+        "lat": 30.1448,
+        "lon": 118.1778,
+        "tip": "Right off Beginning-to-Believe trail — twisted winter pines on cliffs"
+      },
+      {
+        "title": "Baiyun Heated Lounge Ginger Tea",
+        "near": "Near Stop 5 · +30m",
+        "lat": 30.1308,
+        "lon": 118.1695,
+        "tip": "Warm up & swap cold batteries before/after Bright Summit sunset"
+      }
     ]
   },
   {
@@ -1939,6 +2131,22 @@
         "title": "Cloud-Dispelling Pavilion",
         "tag": "HERO PHOTO",
         "tip": "Best sunset spot · Call Hongcun host (+86-13955989383)!"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Aoyu Peak (Turtle Peak)",
+        "near": "Near Stop 2 · +30m",
+        "lat": 30.1282,
+        "lon": 118.1682,
+        "tip": "15m south of Baiyun Hotel — dramatic alternate sunrise/sunset ridge"
+      },
+      {
+        "title": "North Sea (Beihai) Brush Peak",
+        "near": "Near Stop 4 · +25m",
+        "lat": 30.1432,
+        "lon": 118.1715,
+        "tip": "5m off Lion Peak — classic Chinese ink-painting pine & rock spires"
       }
     ]
   },
@@ -2080,6 +2288,22 @@
         "tag": "HERO PHOTO",
         "tip": "Jan 7 sunrise mist before tour buses + DiDi TXN"
       }
+    ],
+    "optionals": [
+      {
+        "title": "Nanhu Academy (South Lake School)",
+        "near": "Near Stop 5 · +20m",
+        "lat": 30.0014,
+        "lon": 117.9862,
+        "tip": "Right on South Lake — serene Ming/Qing lakeside courtyard academy"
+      },
+      {
+        "title": "Tachuan Village Hillside Overlook",
+        "near": "8m DiDi · +45m",
+        "lat": 30.0155,
+        "lon": 117.997,
+        "tip": "Peaceful terraced hillside overlooking Huizhou white-wall rooftops"
+      }
     ]
   },
   {
@@ -2210,6 +2434,22 @@
         "title": "Longshuixia Fissure Gorge",
         "tag": "PHOTO SPOT",
         "tip": "Narrow canyon waterfalls -> drive back ~7 PM"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Wulong Glass Cliff Viewing Deck",
+        "near": "Near Stop 2 · +15m",
+        "lat": 29.429,
+        "lon": 107.8005,
+        "tip": "Right beside the cliff elevator — straight-down drop over the gorge"
+      },
+      {
+        "title": "Fairy Mountain Alpine Meadow",
+        "near": "20m drive · +1.5 hrs",
+        "lat": 29.4555,
+        "lon": 107.743,
+        "tip": "Snowy alpine plateau — ask Legend if winter roads & daylight allow"
       }
     ]
   },
@@ -2354,6 +2594,22 @@
         "title": "Qiansimen -> Hongya -> Deyi",
         "tag": "RS4 GIMBAL 30m",
         "tip": "Cyberpunk lights -> Cave Hotpot (beef/pork/chicken!)"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Raffles City The Crystal Deck",
+        "near": "Near Stop 5 · +45m",
+        "lat": 29.5661,
+        "lon": 106.5872,
+        "tip": "10m walk from Hongya Cave — horizontal skybridge 250m over the river"
+      },
+      {
+        "title": "Nanshan Yikeshu Night Lookout",
+        "near": "20m DiDi · +1 hr",
+        "lat": 29.5468,
+        "lon": 106.605,
+        "tip": "Sweeping panoramic skyline view of the entire Yuzhong peninsula at night"
       }
     ]
   }
