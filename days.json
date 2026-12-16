@@ -754,14 +754,14 @@
     "city": "Hong Kong",
     "workday": true,
     "city_tag": "HONG KONG · DAY 5 (WORKDAY)",
-    "date_label": "MON DEC 21 · GOOGLE HK / MICHELLE TST -> MONG KOK",
+    "date_label": "MON DEC 21 · GOOGLE HK / MICHELLE NAN LIAN -> MONG KOK",
     "sunset": "5:43 PM",
     "gimbal_time": "7:00 - 7:30 PM",
     "gimbal_loc": "Mong Kok — Portland St & Nathan Rd Neon:",
     "gimbal_tip": "Low-angle tracking through glowing signs + red-light SmallRig RM 40C portraits.",
     "center": [
-      22.302,
-      114.1725
+      22.309,
+      114.184
     ],
     "zoom": 13,
     "segments": [
@@ -796,8 +796,8 @@
             114.1743
           ],
           [
-            22.3008,
-            114.1592
+            22.339,
+            114.2046
           ]
         ]
       },
@@ -812,10 +812,6 @@
           [
             22.3186,
             114.1695
-          ],
-          [
-            22.3193,
-            114.1694
           ]
         ]
       }
@@ -866,16 +862,16 @@
       {
         "num": 4,
         "who": "michelle",
-        "lat": 22.3008,
-        "lon": 114.1592,
+        "lat": 22.339,
+        "lon": 114.2046,
         "kind": "solo",
-        "label": "M+ Museum (M)",
-        "dx": -165,
-        "dy": -42,
+        "label": "Nan Lian Garden (M)",
+        "dx": -185,
+        "dy": -52,
         "time": "3:00 PM",
-        "title": "M+ Contemporary Museum",
+        "title": "Nan Lian Zen Garden",
         "tag": "MICHELLE SOLO",
-        "tip": "World-class design museum (10m from Mong Kok)"
+        "tip": "Open daily! Golden Tang pavilion & bonsai garden"
       },
       {
         "num": 5,
@@ -894,11 +890,11 @@
     ],
     "optionals": [
       {
-        "title": "Kowloon Park & Flamingo Pond (Michelle)",
-        "near": "Near Stop 2 · +25m",
-        "lat": 22.3005,
-        "lon": 114.1704,
-        "tip": "5m walk from Australia Dairy Co — peaceful green oasis in TST"
+        "title": "Chi Lin Nunnery (Michelle)",
+        "near": "Near Stop 4 · +25m",
+        "lat": 22.3407,
+        "lon": 114.2055,
+        "tip": "Footbridge right from Nan Lian Garden — wooden Tang temple & lotus ponds"
       },
       {
         "title": "Goldfish Market (Tung Choi St N)",
@@ -914,14 +910,14 @@
     "city": "Hong Kong",
     "workday": true,
     "city_tag": "HONG KONG · DAY 6 (WORKDAY)",
-    "date_label": "TUE DEC 22 · GOOGLE HK / MICHELLE TEMPLES -> HARBOR",
+    "date_label": "TUE DEC 22 · GOOGLE HK / MICHELLE M+ -> HARBOR",
     "sunset": "5:43 PM",
     "gimbal_time": "5:30 - 6:00 PM",
     "gimbal_loc": "West Kowloon Art Park Waterfront Promenade:",
     "gimbal_tip": "Blue-hour parallax glide along the harbor lawn as HK Island skyscrapers glow!",
     "center": [
-      22.298,
-      114.17
+      22.293,
+      114.166
     ],
     "zoom": 13,
     "segments": [
@@ -952,8 +948,8 @@
             114.1502
           ],
           [
-            22.339,
-            114.2046
+            22.3008,
+            114.1592
           ]
         ]
       },
@@ -1018,16 +1014,16 @@
       {
         "num": 3,
         "who": "michelle",
-        "lat": 22.339,
-        "lon": 114.2046,
+        "lat": 22.3008,
+        "lon": 114.1592,
         "kind": "solo",
-        "label": "Nan Lian Garden (M)",
-        "dx": -185,
+        "label": "M+ Museum (M)",
+        "dx": -150,
         "dy": -52,
         "time": "2:00 PM",
-        "title": "Nan Lian Zen Garden",
+        "title": "M+ Contemporary Museum",
         "tag": "MICHELLE SOLO",
-        "tip": "Gorgeous golden Tang pavilion & bonsai garden"
+        "tip": "Open Tue! Literally 2m walk to West Kowloon meetup"
       },
       {
         "num": 4,
@@ -1060,11 +1056,11 @@
     ],
     "optionals": [
       {
-        "title": "Chi Lin Nunnery (Michelle)",
+        "title": "Kowloon Park & Flamingo Pond (Michelle)",
         "near": "Near Stop 3 · +25m",
-        "lat": 22.3407,
-        "lon": 114.2055,
-        "tip": "Footbridge right from Nan Lian Garden — wooden Tang temple & lotus ponds"
+        "lat": 22.3005,
+        "lon": 114.1704,
+        "tip": "Quick walk from West Kowloon / TST — peaceful green park"
       },
       {
         "title": "Yau Ma Tei Wholesale Fruit Market",
