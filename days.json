@@ -195,7 +195,20 @@
         "lon": 114.1735,
         "tip": "Breezy waterfront walk right next to the Star Ferry Pier"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Low-angle forward push-in skimming wet Johnston Rd pavement as a Ding Ding tram glides past",
+        "Slow upward tilt reveal under Lee Tung Ave glowing lanterns at blue hour",
+        "Smooth follow-behind tracking shot of Michelle walking into the neon alley glow"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "TST Promenade: 70-180mm compressed HK Island skyline reflecting on Victoria Harbour at 8 PM",
+        "Star Ferry: 35mm f/1.4 moody window portrait of Michelle framed by harbor lights"
+      ]
+    }
   },
   {
     "id": "02_dec18_hk_work_central",
@@ -393,7 +406,20 @@
         "lon": 114.1558,
         "tip": "4m from Bar Leone — red-brick heritage corner & lively nightcap"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · FPV / Lock Mode",
+      "gimbal_shots": [
+        "Mid-Levels Escalator POV: ride upward in Lock mode gliding past balconies & glowing storefronts",
+        "Pottinger St (Stone Slabs): low-mode tracking down steep uneven steps with warm alley signage",
+        "Des Voeux Rd: side-tracking shot matching speed alongside a double-decker tram at blue hour"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm GM",
+      "photo_shots": [
+        "Des Voeux Rd: 70-180mm tight compression of vintage tram slicing between futuristic glass towers",
+        "SoHo / Bar Leone: 35mm f/1.4 shallow-DOF cinematic street & cocktail bar frames"
+      ]
+    }
   },
   {
     "id": "03_dec19_hk_weekend_peak",
@@ -573,7 +599,20 @@
         "lon": 114.1445,
         "tip": "Continue past Lugard Rd for a flat shaded loop with south-island views"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow + Upward Tilt",
+      "gimbal_shots": [
+        "Monster Bldg tunnel entry: walk forward from dark corridor into the towering courtyard",
+        "90-degree vertical vortex reveal: start low at feet, boom up straight toward the narrow strip of sky",
+        "Slow 180-deg lateral slide along the courtyard walls to show sheer urban density (stay quiet!)"
+      ],
+      "photo_lens": "A1 II + 16-35mm GM II & 70-180mm G2",
+      "photo_shots": [
+        "Choi Hung Estate: 35mm symmetrical frame of pastel rainbow balconies behind the basketball court",
+        "Lugard Rd Sunset (5:42 PM): 16-35mm wide skyline + 70-180mm compressed IFC & ICC towers at blue hour"
+      ]
+    }
   },
   {
     "id": "04_dec20_hk_taio",
@@ -747,7 +786,20 @@
         "lon": 113.9049,
         "tip": "15m Bus 21 from Tai O -> ride glass-bottom cable car down to Tung Chung"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Smooth forward glide across wooden stilt-house footbridges over the tidal canal",
+        "Slow tracking shot through weathered Tai O Market St alleys & hanging dried-seafood lanterns",
+        "Optional $4 boat ride: stabilized water-level glide passing right underneath the pang uk stilts"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 70-180mm G2",
+      "photo_shots": [
+        "Sun Ki Bridge at 5:42 PM sunset: golden-hour reflections of stilt houses on calm water",
+        "Tai O alleys: 35mm documentary portraits & textures of old wooden boats and fishermen"
+      ]
+    }
   },
   {
     "id": "05_dec21_hk_work_mongkok",
@@ -903,7 +955,20 @@
         "lon": 114.1695,
         "tip": "3m walk in Mong Kok — glowing bags of fish at night, wild photo texture"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + RM 40C",
+      "gimbal_shots": [
+        "Portland St neon push-in: walk slowly through dense overhanging signs & pedestrian flow",
+        "Wong Kar-wai red-light orbit: clip SmallRig RM 40C (Hue 4 deg red) on Michelle against green fluorescent alley",
+        "Overhead footbridge slide: smooth lateral pan over rushing double-decker buses on Nathan Rd"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "Mong Kok night portraits: 35mm f/1.4 + RM 40C crimson key light vs cyan/green street ambient",
+        "Nathan Rd: 70-180mm telephoto stacking glowing signs, red taxis & crowds from across the street"
+      ]
+    }
   },
   {
     "id": "06_dec22_hk_work_westkowloon",
@@ -1069,7 +1134,20 @@
         "lon": 114.1687,
         "tip": "5m from Temple St — century-old neon-lit market alleys at night"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "West Kowloon Art Park: long smooth sideways parallax glide along the waterfront lawn at blue hour",
+        "Foreground-to-skyline reveal: start behind M+ concrete pillars and slide out to the glowing HK Island skyline",
+        "Slow harbor walk tracking Michelle silhouetted against the sunset over Victoria Harbour"
+      ],
+      "photo_lens": "A1 II + 16-35mm GM II & 35mm GM",
+      "photo_shots": [
+        "West Kowloon: clean minimalist harbor sunset silhouettes + long-exposure ferry light trails",
+        "Temple St Night Market: overhead parking-garage shot looking down at glowing red market tents"
+      ]
+    }
   },
   {
     "id": "07_dec23_hk_work_bridges",
@@ -1229,7 +1307,20 @@
         "lon": 114.1846,
         "tip": "Right next to Google HK & AKI — quick last-minute snacks or gear"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Lock Mode",
+      "gimbal_shots": [
+        "Arsenal St Footbridge corridor glide: smooth walk framing glass towers & trams slicing underneath",
+        "Look-down traffic reveal: tilt down over the railing onto streaking red taxis & bus light trails",
+        "Final Wan Chai night walk transition shot into Causeway Bay neon crowds"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 70-180mm G2",
+      "photo_shots": [
+        "Arsenal St Bridge: 70-180mm telephoto compression of evening headlights & trams down Hennessy Rd",
+        "Joy Hing farewell dinner: 35mm warm documentary close-ups of glazed char siu & street neon"
+      ]
+    }
   },
   {
     "id": "08_dec25_tokyo_christmas",
@@ -1398,7 +1489,20 @@
         "lon": 139.7418,
         "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls!"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow (Low Light)",
+      "gimbal_shots": [
+        "Roppongi Keyakizaka (FINAL NIGHT!): slow steady push-in down the blue-lit tree avenue straight toward red Tokyo Tower",
+        "Crosswalk hero shot: smooth lateral slide across the Keyakizaka crosswalk with glowing Tokyo Tower dead-center",
+        "Orbit around Michelle under sparkling white-blue Christmas LEDs with shallow bokeh"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "Zojo-ji Temple at sunset: 70-180mm compressing the wooden temple roof right against lit Tokyo Tower",
+        "Meiji Jingu morning: 35mm serene cedar forest paths & giant torii gate scale shots"
+      ]
+    }
   },
   {
     "id": "09_dec26_tokyo_fuji",
@@ -1550,7 +1654,20 @@
         "lon": 138.7681,
         "tip": "2m from bus stop — quick iconic Fuji backdrop shot before 6:20 PM bus"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Oishi Park lakeside boardwalk: ultra-smooth lateral glide across winter reeds with snow-capped Mt. Fuji towering behind",
+        "Foreground flower/grass reveal: start low in winter pampas grass and boom up to reveal full Lake Kawaguchiko + Fuji",
+        "Family walking shot: gentle follow shot of all 4 of you along the sunny north shore"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Chureito Pagoda: classic 35mm/50mm frame lining up red pagoda, winter trees & Mt. Fuji",
+        "Honcho Street: 70-180mm dramatic telephoto compression making Mt. Fuji look massive behind Japanese street signs"
+      ]
+    }
   },
   {
     "id": "10_dec27_tokyo_teamlab_odaiba",
@@ -1676,7 +1793,20 @@
         "lon": 139.7454,
         "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Odaiba Seaside Boardwalk: wide-open sunset hyperlapse/walk with Rainbow Bridge & Tokyo skyline igniting",
+        "Waterfront parallax glide past the Statue of Liberty replica with golden bay reflections",
+        "Blue-hour slow walk tracking Michelle along the lit promenade before dinner"
+      ],
+      "photo_lens": "A1 II + 16mm f/1.8 & 35mm f/1.4 GM",
+      "photo_shots": [
+        "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 fast wide shots of crystal universe & flower rooms while empty",
+        "Azabudai Hills: 16-35mm geometric curves of Heatherwick architecture framing Tokyo Tower"
+      ]
+    }
   },
   {
     "id": "11_dec28_tokyo_shibuyasky",
@@ -1841,7 +1971,20 @@
         "lon": 139.6975,
         "tip": "4m from Shibuya Crossing — tax-free Japanese snacks & souvenirs"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Shibuya Crossing (after Shibuya Sky!): walk right through the center of the scramble in wide 16mm POV",
+        "Center-Gai neon push-in: fast-paced energetic glide past glowing kanji signs & arcade fronts",
+        "Omoide Yokocho: slow intimate low-mode walk through steamy yakitori smoke & red lanterns"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 16-35mm GM II",
+      "photo_shots": [
+        "Senso-ji (7:30 AM): 16-35mm empty Kaminarimon gate & Nakamise-dori before crowds arrive",
+        "Shibuya Sky (3:20 PM — NO gimbal/tripod on roof! Neck-strap camera only): sunset over Shibuya Crossing & Mt. Fuji silhouette"
+      ]
+    }
   },
   {
     "id": "12_jan04_huangshan_day1",
@@ -1997,7 +2140,20 @@
         "lon": 118.1695,
         "tip": "Warm up & swap cold batteries before/after Bright Summit sunset"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Bright Summit ridge walk: slow sweeping reveal walking along frosted stone steps into the sea of clouds",
+        "Golden-hour pan across jagged granite peaks & rime-frosted pines as mist rolls over the ridge",
+        "Back-follow shot of Michelle standing at the cliff railing overlooking the winter cloud sea"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Bright Summit Sunset (5:25 PM): 70-180mm compressing glowing layered ridges & sea of clouds",
+        "Beginning-to-Believe Peak: 16-35mm dramatic vertical cliff drops & twisted snow-dusted pines"
+      ]
+    }
   },
   {
     "id": "13_jan05_huangshan_day2",
@@ -2144,7 +2300,20 @@
         "lon": 118.1715,
         "tip": "5m off Lion Peak — classic Chinese ink-painting pine & rock spires"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Lion Peak -> Monkey Watching the Sea: smooth gliding walk past frost-covered pine silhouettes",
+        "Slow boom-up reveal from a frosted stone stairway opening onto the sheer North Sea canyon",
+        "Cinematic slow-mo (60fps) of drifting winter mist weaving through granite spires"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Bright Summit Sunrise (7:05 AM): warm alpenglow hitting frosted peaks — keep spare NP-FZ100s in inside coat pocket!",
+        "Flying-Over Rock & Cloud-Dispelling Pavilion: 70-180mm ink-painting compositions of misty peaks"
+      ]
+    }
   },
   {
     "id": "14_jan06_hongcun",
@@ -2300,7 +2469,20 @@
         "lon": 117.997,
         "tip": "Peaceful terraced hillside overlooking Huizhou white-wall rooftops"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Moon Pond (blue hour, 5:15 PM): water-level glide skimming mirror-still red lantern reflections on white Huizhou walls",
+        "Quiet ancient alley push-in: slow walk down narrow cobblestone lanes with warm glowing doorways",
+        "South Lake arched bridge walk: gentle tracking shot crossing the stone bridge at dusk"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 16-35mm GM II",
+      "photo_shots": [
+        "Moon Pond blue hour: 16-35mm crisp symmetrical reflection of curved white eaves & red lanterns",
+        "South Lake Sunrise (Jan 7, 7:00 AM): misty calm water reflections before day-tripper tour buses arrive"
+      ]
+    }
   },
   {
     "id": "15_jan08_wulong",
@@ -2447,7 +2629,20 @@
         "lon": 107.743,
         "tip": "Snowy alpine plateau — ask Legend if winter roads & daylight allow"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Upward Tilt / Low-Mode",
+      "gimbal_shots": [
+        "Three Natural Bridges (10:30 AM sunbeam window!): low-angle upward tracking walking under 200m Tianlong & Qinglong stone arches",
+        "Ancient Posthouse courtyard reveal: glide down the stone steps framing the tiny tiled courtyard dwarfed by giant cliffs",
+        "Longshuixia Gorge: smooth walk along narrow canyon boardwalks past cascading waterfalls"
+      ],
+      "photo_lens": "A1 II + 16-35mm GM II & 35mm GM",
+      "photo_shots": [
+        "Tianlong Arch sunbeams: 16mm ultra-wide placing Michelle small on the path for jaw-dropping scale",
+        "Ancient Posthouse from above: classic cinematic frame of the courtyard nested in the karst sinkhole"
+      ]
+    }
   },
   {
     "id": "16_jan09_chongqing_cyberpunk",
@@ -2607,6 +2802,19 @@
         "lon": 106.605,
         "tip": "Sweeping panoramic skyline view of the entire Yuzhong peninsula at night"
       }
-    ]
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + FPV",
+      "gimbal_shots": [
+        "Qiansimen Bridge -> Hongya Cave: sweeping cyberpunk walk looking across at the glowing golden cliffside fortress",
+        "Deyi World neon plaza: low-angle upward tilt surrounded by towering LED walls & multi-tier Blade Runner walkways",
+        "Air-Raid Shelter Hotpot entrance: moody underground tunnel walk into neon-lit concrete bunker"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm f/1.4 GM",
+      "photo_shots": [
+        "Liziba Station: 70-180mm clean shot of the monorail literally entering the residential tower",
+        "Hongya Cave from Qiansimen Bridge + Kuixinglou 22F plaza: iconic 8D vertical cyberpunk frames"
+      ]
+    }
   }
 ]

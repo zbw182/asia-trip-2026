@@ -283,6 +283,68 @@
     border-radius: 999px;
     margin-bottom: 3px;
   }
+  .brief-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  }
+  .brief-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .brief-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--text);
+  }
+  .brief-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #faf5ff;
+    color: var(--purple);
+    border: 1px solid #e9d5ff;
+  }
+  .brief-block {
+    padding: 10px 11px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  .brief-block:last-child { margin-bottom: 0; }
+  .brief-block.gimbal { background: #faf5ff; border: 1px solid #f3e8ff; }
+  .brief-block.photo { background: #fefce8; border: 1px solid #fef08a; }
+  .brief-sub {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 3px;
+  }
+  .brief-block.gimbal .brief-sub { color: var(--purple); }
+  .brief-block.photo .brief-sub { color: var(--gold); }
+  .brief-lens {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .brief-list {
+    margin: 0;
+    padding-left: 16px;
+    font-size: 12.5px;
+    color: #374151;
+    line-height: 1.45;
+  }
+  .brief-list li { margin-bottom: 4px; }
+  .brief-list li:last-child { margin-bottom: 0; }
 </style>
 </head>
 <body>
@@ -303,6 +365,7 @@
   <div class="map-wrap">
     <img id="mapImg" alt="Daily route map" />
   </div>
+  <div id="briefWrap"></div>
   <div class="split-bar" id="splitBar">
     <button class="split-btn all active" data-who="all">All</button>
     <button class="split-btn michelle" data-who="michelle">Michelle Solo</button>
@@ -409,8 +472,35 @@ function showDay(idx) {
   document.getElementById("splitBar").classList.toggle("visible", !!d.workday);
   document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b.dataset.who === "all"));
 
+  renderBrief(d);
   renderStops(d);
   renderOptionals(d);
+}
+
+function renderBrief(d) {
+  const wrap = document.getElementById("briefWrap");
+  const b = d.shoot_brief;
+  if (!b) { wrap.innerHTML = ""; return; }
+  const gItems = (b.gimbal_shots || []).map(x => `<li>${x}</li>`).join("");
+  const pItems = (b.photo_shots || []).map(x => `<li>${x}</li>`).join("");
+  wrap.innerHTML = `
+    <div class="brief-card">
+      <div class="brief-header">
+        <div class="brief-title">Photo &amp; Gimbal Shot Brief</div>
+        <div class="brief-pill">RS4 Mini · ${d.gimbal_time}</div>
+      </div>
+      <div class="brief-block gimbal">
+        <div class="brief-sub">DJI RS4 Mini · 30-Min Video Shots (${d.gimbal_loc.replace(/:$/, "")})</div>
+        <div class="brief-lens">${b.gimbal_lens}</div>
+        <ul class="brief-list">${gItems}</ul>
+      </div>
+      <div class="brief-block photo">
+        <div class="brief-sub">Sony A1 II · Hero Stills Shots</div>
+        <div class="brief-lens">${b.photo_lens}</div>
+        <ul class="brief-list">${pItems}</ul>
+      </div>
+    </div>
+  `;
 }
 
 function renderStops(d) {
