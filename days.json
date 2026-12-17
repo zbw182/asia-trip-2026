@@ -107,7 +107,8 @@
         "time": "11:00 AM",
         "title": "The Hari Hong Kong",
         "tag": "HOTEL",
-        "tip": "Drop bags after 9:15 AM landing · Skip naps!"
+        "tip": "Drop bags after 9:15 AM landing · Skip naps!",
+        "place": "The Hari Hong Kong, Wan Chai, Hong Kong"
       },
       {
         "num": 2,
@@ -121,7 +122,8 @@
         "time": "12:30 PM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "5m walk · Afternoon work block until ~5:15 PM"
+        "tip": "5m walk · Afternoon work block until ~5:15 PM",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
         "num": 3,
@@ -135,7 +137,8 @@
         "time": "1:00 PM",
         "title": "Bakehouse + Causeway Bay",
         "tag": "MICHELLE SOLO",
-        "tip": "Sourdough egg tarts, Coma Cafe & SOGO shopping"
+        "tip": "Sourdough egg tarts, Coma Cafe & SOGO shopping",
+        "place": "Bakehouse, 14 Tai Wong St E, Wan Chai, Hong Kong"
       },
       {
         "num": 4,
@@ -149,7 +152,8 @@
         "time": "5:15 PM",
         "title": "Meetup -> Joy Hing BBQ Pork",
         "tag": "TOGETHER",
-        "tip": "Char siu BBQ pork & crispy roast pork dinner"
+        "tip": "Char siu BBQ pork & crispy roast pork dinner",
+        "place": "Joy Hing's Roasted Meat, 265 Hennessy Rd, Wan Chai, Hong Kong"
       },
       {
         "num": 5,
@@ -163,7 +167,8 @@
         "time": "6:00 PM",
         "title": "Johnston Rd & Lee Tung Ave",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min RS4 Mini neon & tram tracking window"
+        "tip": "30-min RS4 Mini neon & tram tracking window",
+        "place": "Lee Tung Avenue, Wan Chai, Hong Kong"
       },
       {
         "num": 6,
@@ -177,7 +182,8 @@
         "time": "7:15 PM",
         "title": "Star Ferry -> TST Skyline",
         "tag": "HERO PHOTO",
-        "tip": "8-min ferry -> full HK skyline & 8 PM light show"
+        "tip": "8-min ferry -> full HK skyline & 8 PM light show",
+        "place": "Tsim Sha Tsui Star Ferry Pier, Hong Kong"
       }
     ],
     "optionals": [
@@ -186,14 +192,16 @@
         "near": "Near Stop 5 · +20m",
         "lat": 22.2742,
         "lon": 114.1743,
-        "tip": "4m walk from Lee Tung Ave — iconic blue historic tenement facade"
+        "tip": "4m walk from Lee Tung Ave — iconic blue historic tenement facade",
+        "place": "Blue House Cluster (Wan Chai), Hong Kong"
       },
       {
         "title": "Wan Chai Harbourfront Promenade",
         "near": "Near Stop 6 · +20m",
         "lat": 22.2845,
         "lon": 114.1735,
-        "tip": "Breezy waterfront walk right next to the Star Ferry Pier"
+        "tip": "Breezy waterfront walk right next to the Star Ferry Pier",
+        "place": "Wan Chai Harbourfront Promenade, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -318,7 +326,8 @@
         "time": "9:00 AM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "Workday ~9 AM - 5 PM (Peak moved to Sat!)"
+        "tip": "Workday ~9 AM - 5 PM (Peak moved to Sat!)",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
         "num": 2,
@@ -332,7 +341,8 @@
         "time": "10:30 AM",
         "title": "Tai Kwun & PMQ Boutiques",
         "tag": "MICHELLE SOLO",
-        "tip": "Historic arts courtyard, design shops & galleries"
+        "tip": "Historic arts courtyard, design shops & galleries",
+        "place": "Tai Kwun, Central, Hong Kong"
       },
       {
         "num": 3,
@@ -346,7 +356,8 @@
         "time": "1:30 PM",
         "title": "Mason Pocket & Hollywood Rd",
         "tag": "MICHELLE SOLO",
-        "tip": "Viral bakery cafe, antique lanes & coffee"
+        "tip": "Viral bakery cafe, antique lanes & coffee",
+        "place": "Mason Pocket, Sheung Wan, Hong Kong"
       },
       {
         "num": 4,
@@ -360,7 +371,8 @@
         "time": "5:30 PM",
         "title": "Meetup -> Des Voeux Trams",
         "tag": "HERO PHOTO",
-        "tip": "Blue-hour Ding Ding trams + lit skyscrapers"
+        "tip": "Blue-hour Ding Ding trams + lit skyscrapers",
+        "place": "Des Voeux Road Central, Central, Hong Kong"
       },
       {
         "num": 5,
@@ -374,7 +386,8 @@
         "time": "6:00 PM",
         "title": "Escalator & Pottinger St",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min lit night escalator & alley tracking"
+        "tip": "30-min lit night escalator & alley tracking",
+        "place": "Central-Mid-Levels Escalator, Central, Hong Kong"
       },
       {
         "num": 6,
@@ -388,7 +401,8 @@
         "time": "7:15 PM",
         "title": "Bar Leone & SoHo Dinner",
         "tag": "TOGETHER",
-        "tip": "Asia's #1 Bar · Mortadella focaccia & negronis"
+        "tip": "Asia's #1 Bar · Mortadella focaccia & negronis",
+        "place": "Bar Leone, 11-15 Bridges St, Central, Hong Kong"
       }
     ],
     "optionals": [
@@ -397,14 +411,16 @@
         "near": "Near Stop 2/5 · +15m",
         "lat": 22.2827,
         "lon": 114.1536,
-        "tip": "2m off the escalator — famous colorful wall mural & indie coffee"
+        "tip": "2m off the escalator — famous colorful wall mural & indie coffee",
+        "place": "Graham St Mural & Peel St, Hong Kong"
       },
       {
         "title": "Fringe Club & Lan Kwai Fong (Night)",
         "near": "Near Stop 6 · +30m",
         "lat": 22.2809,
         "lon": 114.1558,
-        "tip": "4m from Bar Leone — red-brick heritage corner & lively nightcap"
+        "tip": "4m from Bar Leone — red-brick heritage corner & lively nightcap",
+        "place": "Fringe Club & Lan Kwai Fong, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -525,7 +541,8 @@
         "time": "11:00 AM",
         "title": "Move: The Hari -> AKI",
         "tag": "HOTEL MOVE",
-        "tip": "Checkout -> 5m walk to AKI + Hashtag B tarts"
+        "tip": "Checkout -> 5m walk to AKI + Hashtag B tarts",
+        "place": "AKI Hong Kong - MGallery, Wan Chai, Hong Kong"
       },
       {
         "num": 2,
@@ -539,7 +556,8 @@
         "time": "1:30 PM",
         "title": "Monster Bldg (Quarry Bay)",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "16-35mm ultra-wide courtyard tilt · Be quiet!"
+        "tip": "16-35mm ultra-wide courtyard tilt · Be quiet!",
+        "place": "Yick Cheong Building (Monster Building), Quarry Bay, Hong Kong"
       },
       {
         "num": 3,
@@ -553,7 +571,8 @@
         "time": "2:45 PM",
         "title": "Choi Hung Pastel Court",
         "tag": "PHOTO SPOT",
-        "tip": "Rainbow mid-century basketball court symmetry"
+        "tip": "Rainbow mid-century basketball court symmetry",
+        "place": "Choi Hung Estate Basketball Court, Hong Kong"
       },
       {
         "num": 4,
@@ -567,7 +586,8 @@
         "time": "4:00 PM",
         "title": "Peak Tram Up",
         "tag": "TRANSIT",
-        "tip": "Head up for golden hour & blue hour skyline"
+        "tip": "Head up for golden hour & blue hour skyline",
+        "place": "Peak Tram Lower Terminus, Garden Rd, Central, Hong Kong"
       },
       {
         "num": 5,
@@ -581,7 +601,8 @@
         "time": "4:45 PM",
         "title": "Lugard Rd Lookout",
         "tag": "HERO PHOTO",
-        "tip": "Sunset 5:42 PM · 16-35 & 70-200mm panorama!"
+        "tip": "Sunset 5:42 PM · 16-35 & 70-200mm panorama!",
+        "place": "Lugard Road Lookout, The Peak, Hong Kong"
       }
     ],
     "optionals": [
@@ -590,14 +611,16 @@
         "near": "Near Stop 2 · +20m",
         "lat": 22.2896,
         "lon": 114.2155,
-        "tip": "6m walk from Monster Bldg — quick waterfront breather before MTR"
+        "tip": "6m walk from Monster Bldg — quick waterfront breather before MTR",
+        "place": "Quarry Bay Waterfront Park, Hong Kong"
       },
       {
         "title": "Peak Circle Walk (Harlech Rd Loop)",
         "near": "Near Stop 5 · +30m",
         "lat": 22.2712,
         "lon": 114.1445,
-        "tip": "Continue past Lugard Rd for a flat shaded loop with south-island views"
+        "tip": "Continue past Lugard Rd for a flat shaded loop with south-island views",
+        "place": "Peak Circle Walk (Harlech Rd Loop), Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -712,7 +735,8 @@
         "time": "11:00 AM",
         "title": "Arrive Tai O (Bus 11)",
         "tag": "TRANSIT",
-        "tip": "MTR to Tung Chung -> 45m scenic Bus 11 to Tai O"
+        "tip": "MTR to Tung Chung -> 45m scenic Bus 11 to Tai O",
+        "place": "Tai O Bus Terminus, Lantau Island, Hong Kong"
       },
       {
         "num": 2,
@@ -726,7 +750,8 @@
         "time": "12:00 PM",
         "title": "Tai O Lookout + Market",
         "tag": "LUNCH",
-        "tip": "Tai O Lookout (chicken/pork/beef) + egg waffles"
+        "tip": "Tai O Lookout (chicken/pork/beef) + egg waffles",
+        "place": "Tai O Lookout, Tai O Heritage Hotel, Hong Kong"
       },
       {
         "num": 3,
@@ -740,7 +765,8 @@
         "time": "1:30 PM",
         "title": "Pang Uk Stilt Bridges",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min canal & wooden alley glide + $4 boat ride"
+        "tip": "30-min canal & wooden alley glide + $4 boat ride",
+        "place": "Tai O Stilt Houses, Lantau Island, Hong Kong"
       },
       {
         "num": 4,
@@ -754,7 +780,8 @@
         "time": "3:30 PM",
         "title": "Fu Shan / Heritage Hotel",
         "tag": "PHOTO SPOT",
-        "tip": "Elevated sea & mangrove views over the bay"
+        "tip": "Elevated sea & mangrove views over the bay",
+        "place": "Fu Shan Viewing Point, Tai O, Hong Kong"
       },
       {
         "num": 5,
@@ -768,7 +795,8 @@
         "time": "5:00 PM",
         "title": "Stilt-House Sunset",
         "tag": "HERO PHOTO",
-        "tip": "Golden reflections on tidal water · Sunset 5:42 PM"
+        "tip": "Golden reflections on tidal water · Sunset 5:42 PM",
+        "place": "Sun Ki Bridge, Tai O, Hong Kong"
       }
     ],
     "optionals": [
@@ -777,14 +805,16 @@
         "near": "Near Stop 3 · +25m",
         "lat": 22.2545,
         "lon": 113.8625,
-        "tip": "~$4 small boat under the stilt houses & out toward dolphin waters"
+        "tip": "~$4 small boat under the stilt houses & out toward dolphin waters",
+        "place": "Tai O Wooden Boat Ride, Hong Kong"
       },
       {
         "title": "Ngong Ping 360 & Big Buddha",
         "near": "On way back · +2 hrs",
         "lat": 22.254,
         "lon": 113.9049,
-        "tip": "15m Bus 21 from Tai O -> ride glass-bottom cable car down to Tung Chung"
+        "tip": "15m Bus 21 from Tai O -> ride glass-bottom cable car down to Tung Chung",
+        "place": "Ngong Ping 360 & Big Buddha, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -881,7 +911,8 @@
         "time": "9:00 AM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "Workday ~9 AM - 5 PM · MTR north to Mong Kok"
+        "tip": "Workday ~9 AM - 5 PM · MTR north to Mong Kok",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
         "num": 2,
@@ -895,7 +926,8 @@
         "time": "10:30 AM",
         "title": "Australia Dairy Co (Jordan)",
         "tag": "MICHELLE SOLO",
-        "tip": "Silky scrambled eggs, ham mac & milk pudding"
+        "tip": "Silky scrambled eggs, ham mac & milk pudding",
+        "place": "Australia Dairy Company, 47 Parkes St, Jordan, Hong Kong"
       },
       {
         "num": 3,
@@ -909,7 +941,8 @@
         "time": "12:30 PM",
         "title": "K11 Musea & TST Shopping",
         "tag": "MICHELLE SOLO",
-        "tip": "Harborfront art mall, cafes & boutique browsing"
+        "tip": "Harborfront art mall, cafes & boutique browsing",
+        "place": "K11 MUSEA, Tsim Sha Tsui, Hong Kong"
       },
       {
         "num": 4,
@@ -923,7 +956,8 @@
         "time": "3:00 PM",
         "title": "Nan Lian Zen Garden",
         "tag": "MICHELLE SOLO",
-        "tip": "Open daily! Golden Tang pavilion & bonsai garden"
+        "tip": "Open daily! Golden Tang pavilion & bonsai garden",
+        "place": "Nan Lian Garden, Diamond Hill, Hong Kong"
       },
       {
         "num": 5,
@@ -937,7 +971,8 @@
         "time": "7:00 PM",
         "title": "Portland St & Night Markets",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Meetup -> dinner + 30m neon & RM 40C portraits!"
+        "tip": "Meetup -> dinner + 30m neon & RM 40C portraits!",
+        "place": "Portland Street, Mong Kok, Hong Kong"
       }
     ],
     "optionals": [
@@ -946,14 +981,16 @@
         "near": "Near Stop 4 · +25m",
         "lat": 22.3407,
         "lon": 114.2055,
-        "tip": "Footbridge right from Nan Lian Garden — wooden Tang temple & lotus ponds"
+        "tip": "Footbridge right from Nan Lian Garden — wooden Tang temple & lotus ponds",
+        "place": "Chi Lin Nunnery, Hong Kong"
       },
       {
         "title": "Goldfish Market (Tung Choi St N)",
         "near": "Near Stop 5 · +20m",
         "lat": 22.3228,
         "lon": 114.1695,
-        "tip": "3m walk in Mong Kok — glowing bags of fish at night, wild photo texture"
+        "tip": "3m walk in Mong Kok — glowing bags of fish at night, wild photo texture",
+        "place": "Goldfish Market (Tung Choi St N), Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -1060,7 +1097,8 @@
         "time": "9:00 AM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "Leave 5:00 PM sharp -> 15m MTR to West Kowloon"
+        "tip": "Leave 5:00 PM sharp -> 15m MTR to West Kowloon",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
         "num": 2,
@@ -1074,7 +1112,8 @@
         "time": "10:30 AM",
         "title": "Man Mo Temple & Antiques",
         "tag": "MICHELLE SOLO",
-        "tip": "Incense coils + Cat St & Sheung Wan cafes"
+        "tip": "Incense coils + Cat St & Sheung Wan cafes",
+        "place": "Man Mo Temple, 124 Hollywood Rd, Sheung Wan, Hong Kong"
       },
       {
         "num": 3,
@@ -1088,7 +1127,8 @@
         "time": "2:00 PM",
         "title": "M+ Contemporary Museum",
         "tag": "MICHELLE SOLO",
-        "tip": "Open Tue! Literally 2m walk to West Kowloon meetup"
+        "tip": "Open Tue! Literally 2m walk to West Kowloon meetup",
+        "place": "M+ Museum, West Kowloon Cultural District, Hong Kong"
       },
       {
         "num": 4,
@@ -1102,7 +1142,8 @@
         "time": "5:30 PM",
         "title": "West Kowloon Waterfront",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Blue-hour skyline parallax glide across harbor"
+        "tip": "Blue-hour skyline parallax glide across harbor",
+        "place": "West Kowloon Art Park, Hong Kong"
       },
       {
         "num": 5,
@@ -1116,7 +1157,8 @@
         "time": "7:15 PM",
         "title": "Temple St Night Market",
         "tag": "TOGETHER",
-        "tip": "Chicken/pork claypot rice + neon night stalls"
+        "tip": "Chicken/pork claypot rice + neon night stalls",
+        "place": "Temple Street Night Market, Jordan, Hong Kong"
       }
     ],
     "optionals": [
@@ -1125,14 +1167,16 @@
         "near": "Near Stop 3 · +25m",
         "lat": 22.3005,
         "lon": 114.1704,
-        "tip": "Quick walk from West Kowloon / TST — peaceful green park"
+        "tip": "Quick walk from West Kowloon / TST — peaceful green park",
+        "place": "Kowloon Park & Flamingo Pond, Hong Kong"
       },
       {
         "title": "Yau Ma Tei Wholesale Fruit Market",
         "near": "Near Stop 5 · +20m",
         "lat": 22.3125,
         "lon": 114.1687,
-        "tip": "5m from Temple St — century-old neon-lit market alleys at night"
+        "tip": "5m from Temple St — century-old neon-lit market alleys at night",
+        "place": "Yau Ma Tei Wholesale Fruit Market, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -1233,7 +1277,8 @@
         "time": "9:00 AM",
         "title": "Google HK (Last Day!)",
         "tag": "DANIEL WORK",
-        "tip": "Wrap up work before Tokyo holiday PTO begins!"
+        "tip": "Wrap up work before Tokyo holiday PTO begins!",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
         "num": 2,
@@ -1247,7 +1292,8 @@
         "time": "11:00 AM",
         "title": "Repulse Bay Beachfront",
         "tag": "MICHELLE SOLO",
-        "tip": "Scenic coastal bus -> chic beachside cafes"
+        "tip": "Scenic coastal bus -> chic beachside cafes",
+        "place": "Repulse Bay Beach, Hong Kong"
       },
       {
         "num": 3,
@@ -1261,7 +1307,8 @@
         "time": "1:30 PM",
         "title": "Stanley Market & Pier",
         "tag": "MICHELLE SOLO",
-        "tip": "Relaxed seaside promenade, boutiques & souvenirs"
+        "tip": "Relaxed seaside promenade, boutiques & souvenirs",
+        "place": "Stanley Market, Hong Kong"
       },
       {
         "num": 4,
@@ -1275,7 +1322,8 @@
         "time": "5:45 PM",
         "title": "Arsenal St Footbridge",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min elevated tram & neon traffic glide"
+        "tip": "30-min elevated tram & neon traffic glide",
+        "place": "Arsenal Street Footbridge, Wan Chai, Hong Kong"
       },
       {
         "num": 5,
@@ -1289,7 +1337,8 @@
         "time": "7:00 PM",
         "title": "Joy Hing Dinner & Pack",
         "tag": "TOGETHER",
-        "tip": "Char siu / crispy pork + weigh 7kg bag for UO622!"
+        "tip": "Char siu / crispy pork + weigh 7kg bag for UO622!",
+        "place": "Joy Hing's Roasted Meat, 265 Hennessy Rd, Wan Chai, Hong Kong"
       }
     ],
     "optionals": [
@@ -1298,14 +1347,16 @@
         "near": "Near Stop 3 · +20m",
         "lat": 22.2183,
         "lon": 114.2102,
-        "tip": "3m walk from Stanley Market — breezy colonial oceanfront pier"
+        "tip": "3m walk from Stanley Market — breezy colonial oceanfront pier",
+        "place": "Murray House & Blake Pier, Hong Kong"
       },
       {
         "title": "SOGO & Times Sq Causeway Bay",
         "near": "Near Stop 1/5 · +30m",
         "lat": 22.2804,
         "lon": 114.1846,
-        "tip": "Right next to Google HK & AKI — quick last-minute snacks or gear"
+        "tip": "Right next to Google HK & AKI — quick last-minute snacks or gear",
+        "place": "SOGO & Times Sq Causeway Bay, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -1419,7 +1470,8 @@
         "time": "10:00 AM",
         "title": "Nishitetsu Inn Shinjuku",
         "tag": "HOTEL",
-        "tip": "Relaxed morning after late 1 AM check-in"
+        "tip": "Relaxed morning after late 1 AM check-in",
+        "place": "Nishitetsu Inn Shinjuku, Tokyo, Japan"
       },
       {
         "num": 2,
@@ -1432,7 +1484,8 @@
         "time": "10:45 AM",
         "title": "Meiji Jingu Forest",
         "tag": "PHOTO SPOT",
-        "tip": "Giant torii gates & peaceful cedar forest path"
+        "tip": "Giant torii gates & peaceful cedar forest path",
+        "place": "Meiji Jingu, Shibuya, Tokyo, Japan"
       },
       {
         "num": 3,
@@ -1445,7 +1498,8 @@
         "time": "12:15 PM",
         "title": "Harajuku & I'm Donut?",
         "tag": "VIRAL FOOD",
-        "tip": "Nama donuts + Koffee Mameya in Omotesando"
+        "tip": "Nama donuts + Koffee Mameya in Omotesando",
+        "place": "I'm donut? Harajuku, Shibuya, Tokyo, Japan"
       },
       {
         "num": 4,
@@ -1458,7 +1512,8 @@
         "time": "4:00 PM",
         "title": "Zojo-ji & Tokyo Tower",
         "tag": "HERO PHOTO",
-        "tip": "Meet Aimee & Mom · Temple framed w/ red tower!"
+        "tip": "Meet Aimee & Mom · Temple framed w/ red tower!",
+        "place": "Zojo-ji Temple, Minato, Tokyo, Japan"
       },
       {
         "num": 5,
@@ -1471,7 +1526,8 @@
         "time": "6:00 PM",
         "title": "Roppongi Keyakizaka",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "LAST NIGHT of Christmas illuminations + dinner"
+        "tip": "LAST NIGHT of Christmas illuminations + dinner",
+        "place": "Roppongi Keyakizaka Dori, Minato, Tokyo, Japan"
       }
     ],
     "optionals": [
@@ -1480,14 +1536,16 @@
         "near": "Near Stop 3 · +30m",
         "lat": 35.6675,
         "lon": 139.7068,
-        "tip": "3m from I'm Donut? — quiet boutique & coffee backstreet to Shibuya"
+        "tip": "3m from I'm Donut? — quiet boutique & coffee backstreet to Shibuya",
+        "place": "Cat Street (Ura-Harajuku), Tokyo"
       },
       {
         "title": "Azabudai Hills Christmas Market",
         "near": "Near Stop 4 · +30m",
         "lat": 35.6606,
         "lon": 139.7418,
-        "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls!"
+        "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls!",
+        "place": "Azabudai Hills Christmas Market, Tokyo"
       }
     ],
     "shoot_brief": {
@@ -1584,7 +1642,8 @@
         "time": "9:15 AM",
         "title": "Kawaguchiko Station",
         "tag": "BUS 7:25 AM",
-        "tip": "7:25 AM Busta Shinjuku bus (ref 3483816, 4 pax)"
+        "tip": "7:25 AM Busta Shinjuku bus (ref 3483816, 4 pax)",
+        "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
       },
       {
         "num": 2,
@@ -1597,7 +1656,8 @@
         "time": "10:15 AM",
         "title": "Chureito Pagoda",
         "tag": "HERO PHOTO",
-        "tip": "Iconic red pagoda + snow-capped Mt. Fuji"
+        "tip": "Iconic red pagoda + snow-capped Mt. Fuji",
+        "place": "Chureito Pagoda, Fujiyoshida, Japan"
       },
       {
         "num": 3,
@@ -1610,7 +1670,8 @@
         "time": "12:00 PM",
         "title": "Honcho Street + Lunch",
         "tag": "PHOTO SPOT",
-        "tip": "70-200mm telephoto compression + Hoto noodles"
+        "tip": "70-200mm telephoto compression + Hoto noodles",
+        "place": "Shimoyoshida Honcho Street, Fujiyoshida, Japan"
       },
       {
         "num": 4,
@@ -1623,7 +1684,8 @@
         "time": "2:00 PM",
         "title": "Oishi Park Promenade",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min lakeside gimbal glide + soft serve"
+        "tip": "30-min lakeside gimbal glide + soft serve",
+        "place": "Oishi Park, Fujikawaguchiko, Japan"
       },
       {
         "num": 5,
@@ -1636,7 +1698,8 @@
         "time": "6:20 PM",
         "title": "Return Bus to Shinjuku",
         "tag": "BUS BACK",
-        "tip": "Departs 6:20 PM -> arrives Shinjuku 8:05 PM"
+        "tip": "Departs 6:20 PM -> arrives Shinjuku 8:05 PM",
+        "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
       }
     ],
     "optionals": [
@@ -1645,14 +1708,16 @@
         "near": "Near Stop 1 · +40m",
         "lat": 35.5034,
         "lon": 138.7717,
-        "tip": "10m walk from station — 3-min gondola overlooking Lake Kawaguchiko"
+        "tip": "10m walk from station — 3-min gondola overlooking Lake Kawaguchiko",
+        "place": "Mt. Fuji Panoramic Ropeway, Tokyo"
       },
       {
         "title": "Lawson Kawaguchiko Photo Spot",
         "near": "Near Stop 5 · +10m",
         "lat": 35.4981,
         "lon": 138.7681,
-        "tip": "2m from bus stop — quick iconic Fuji backdrop shot before 6:20 PM bus"
+        "tip": "2m from bus stop — quick iconic Fuji backdrop shot before 6:20 PM bus",
+        "place": "Lawson Kawaguchiko Photo Spot, Tokyo"
       }
     ],
     "shoot_brief": {
@@ -1736,7 +1801,8 @@
         "time": "8:30 AM",
         "title": "teamLab Borderless (4 pax)",
         "tag": "BOOKED 8:30",
-        "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0001"
+        "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0001",
+        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
       },
       {
         "num": 2,
@@ -1749,7 +1815,8 @@
         "time": "11:45 AM",
         "title": "Azabudai Hills Lunch",
         "tag": "CAFE / ARCH",
-        "tip": "Heatherwick architecture + gourmet food hall"
+        "tip": "Heatherwick architecture + gourmet food hall",
+        "place": "Azabudai Hills Market, Minato, Tokyo, Japan"
       },
       {
         "num": 3,
@@ -1762,7 +1829,8 @@
         "time": "1:45 PM",
         "title": "Toyosu Senkyaku Banrai",
         "tag": "NEW 2025 SPOT",
-        "tip": "Edo food hall (wagyu, ramen, seafood) + bay footbath"
+        "tip": "Edo food hall (wagyu, ramen, seafood) + bay footbath",
+        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
       },
       {
         "num": 4,
@@ -1775,7 +1843,8 @@
         "time": "4:15 PM",
         "title": "Odaiba Rainbow Bridge",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Sunset 4:34 PM · Skyline & bridge blue hour"
+        "tip": "Sunset 4:34 PM · Skyline & bridge blue hour",
+        "place": "Odaiba Marine Park, Minato, Tokyo, Japan"
       }
     ],
     "optionals": [
@@ -1784,14 +1853,16 @@
         "near": "Near Stop 4 · +20m",
         "lat": 35.6244,
         "lon": 139.7755,
-        "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!"
+        "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!",
+        "place": "Unicorn Gundam Statue, Tokyo"
       },
       {
         "title": "Shiba Park / Tokyo Tower Daytime",
         "near": "Near Stop 2 · +25m",
         "lat": 35.6586,
         "lon": 139.7454,
-        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab"
+        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab",
+        "place": "Shiba Park / Tokyo Tower Daytime, Tokyo"
       }
     ],
     "shoot_brief": {
@@ -1901,7 +1972,8 @@
         "time": "7:30 AM",
         "title": "Senso-ji & Benitsuru",
         "tag": "PHOTO / FOOD",
-        "tip": "Empty temple light + soufflé pancake ticket"
+        "tip": "Empty temple light + soufflé pancake ticket",
+        "place": "Senso-ji Temple, Asakusa, Tokyo, Japan"
       },
       {
         "num": 2,
@@ -1914,7 +1986,8 @@
         "time": "10:15 AM",
         "title": "Akihabara Electric Town",
         "tag": "PHOTO SPOT",
-        "tip": "Retro games, anime billboards & Chuo-dori"
+        "tip": "Retro games, anime billboards & Chuo-dori",
+        "place": "Akihabara Electric Town, Chiyoda, Tokyo, Japan"
       },
       {
         "num": 3,
@@ -1927,7 +2000,8 @@
         "time": "12:00 PM",
         "title": "Ikebukuro & Mutekiya",
         "tag": "Ramen / ANIME",
-        "tip": "Mutekiya ramen, Animate & Sunshine City"
+        "tip": "Mutekiya ramen, Animate & Sunshine City",
+        "place": "Mutekiya Ramen, Ikebukuro, Tokyo, Japan"
       },
       {
         "num": 4,
@@ -1940,7 +2014,8 @@
         "time": "3:20 PM",
         "title": "Shibuya Sky (4 pax)",
         "tag": "BOOKED 3:20",
-        "tip": "BRING PASSPORTS! Lockers for bags/gimbal"
+        "tip": "BRING PASSPORTS! Lockers for bags/gimbal",
+        "place": "SHIBUYA SKY, Shibuya Scramble Square, Tokyo, Japan"
       },
       {
         "num": 5,
@@ -1953,7 +2028,8 @@
         "time": "6:30 PM",
         "title": "Shibuya -> Omoide Yokocho",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Neon alley tracking + farewell yakitori dinner"
+        "tip": "Neon alley tracking + farewell yakitori dinner",
+        "place": "Omoide Yokocho, Shinjuku, Tokyo, Japan"
       }
     ],
     "optionals": [
@@ -1962,14 +2038,16 @@
         "near": "Near Stop 1 · +30m",
         "lat": 35.7124,
         "lon": 139.7888,
-        "tip": "8m walk from Senso-ji — Japanese chef knives & hyper-real food models"
+        "tip": "8m walk from Senso-ji — Japanese chef knives & hyper-real food models",
+        "place": "Kappabashi Kitchen Street, Tokyo"
       },
       {
         "title": "MEGA Don Quijote Shibuya",
         "near": "Near Stop 4 · +30m",
         "lat": 35.6602,
         "lon": 139.6975,
-        "tip": "4m from Shibuya Crossing — tax-free Japanese snacks & souvenirs"
+        "tip": "4m from Shibuya Crossing — tax-free Japanese snacks & souvenirs",
+        "place": "MEGA Don Quijote Shibuya, Tokyo"
       }
     ],
     "shoot_brief": {
@@ -2070,7 +2148,8 @@
         "time": "11:30 AM",
         "title": "South Gate Transfer Ctr",
         "tag": "BAG STORAGE",
-        "tip": "Store big suitcases! Buy $3 ice spikes if icy"
+        "tip": "Store big suitcases! Buy $3 ice spikes if icy",
+        "place": "Huangshan Scenic Area South Gate Transfer Center, Anhui, China"
       },
       {
         "num": 2,
@@ -2083,7 +2162,8 @@
         "time": "12:30 PM",
         "title": "Yungu Cable Car Up",
         "tag": "CABLE CAR",
-        "tip": "Gentler back-mountain route to summit (10m)"
+        "tip": "Gentler back-mountain route to summit (10m)",
+        "place": "Yungu Cableway Lower Station, Huangshan, China"
       },
       {
         "num": 3,
@@ -2096,7 +2176,8 @@
         "time": "1:30 PM",
         "title": "Beginning-to-Believe Peak",
         "tag": "PHOTO SPOT",
-        "tip": "Rime-frosted pines & dramatic cliff drops"
+        "tip": "Rime-frosted pines & dramatic cliff drops",
+        "place": "Shixin Peak, Huangshan, China"
       },
       {
         "num": 4,
@@ -2109,7 +2190,8 @@
         "time": "4:30 PM",
         "title": "Bright Summit (光明顶)",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "360-deg sunset 5:25 PM · Keep batteries warm!"
+        "tip": "360-deg sunset 5:25 PM · Keep batteries warm!",
+        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
       },
       {
         "num": 5,
@@ -2122,7 +2204,8 @@
         "time": "6:00 PM",
         "title": "Baiyun Hotel (Check-In)",
         "tag": "HOTEL",
-        "tip": "Ziplock camera before entering warm lobby!"
+        "tip": "Ziplock camera before entering warm lobby!",
+        "place": "Huangshan Baiyun Hotel, Huangshan, China"
       }
     ],
     "optionals": [
@@ -2131,14 +2214,16 @@
         "near": "Near Stop 3 · +15m",
         "lat": 30.1448,
         "lon": 118.1778,
-        "tip": "Right off Beginning-to-Believe trail — twisted winter pines on cliffs"
+        "tip": "Right off Beginning-to-Believe trail — twisted winter pines on cliffs",
+        "place": "Black Tiger Pine & Shixin Lookout, Huangshan"
       },
       {
         "title": "Baiyun Heated Lounge Ginger Tea",
         "near": "Near Stop 5 · +30m",
         "lat": 30.1308,
         "lon": 118.1695,
-        "tip": "Warm up & swap cold batteries before/after Bright Summit sunset"
+        "tip": "Warm up & swap cold batteries before/after Bright Summit sunset",
+        "place": "Baiyun Heated Lounge Ginger Tea, Huangshan"
       }
     ],
     "shoot_brief": {
@@ -2230,7 +2315,8 @@
         "time": "6:30 AM",
         "title": "Bright Summit Sunrise",
         "tag": "HERO PHOTO",
-        "tip": "15m walk from Baiyun · Sunrise ~7:05 AM (20F!)"
+        "tip": "15m walk from Baiyun · Sunrise ~7:05 AM (20F!)",
+        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
       },
       {
         "num": 2,
@@ -2243,7 +2329,8 @@
         "time": "8:00 AM",
         "title": "Baiyun Hotel Warmup",
         "tag": "BREAKFAST",
-        "tip": "Included breakfast + warm up & recharge batteries"
+        "tip": "Included breakfast + warm up & recharge batteries",
+        "place": "Huangshan Baiyun Hotel, Huangshan, China"
       },
       {
         "num": 3,
@@ -2256,7 +2343,8 @@
         "time": "9:45 AM",
         "title": "Flying-Over Rock (飞来石)",
         "tag": "PHOTO SPOT",
-        "tip": "Iconic balanced monolith over the sea of clouds"
+        "tip": "Iconic balanced monolith over the sea of clouds",
+        "place": "Flying-Over Rock (Feilaishi), Huangshan, China"
       },
       {
         "num": 4,
@@ -2269,7 +2357,8 @@
         "time": "10:30 AM",
         "title": "Lion Peak / Monkey Rock",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "30-min frost-pine & cloud-sea cinematic glide"
+        "tip": "30-min frost-pine & cloud-sea cinematic glide",
+        "place": "Lion Peak (Shizifeng), Huangshan, China"
       },
       {
         "num": 5,
@@ -2282,7 +2371,8 @@
         "time": "4:30 PM",
         "title": "Cloud-Dispelling Pavilion",
         "tag": "HERO PHOTO",
-        "tip": "Best sunset spot · Call Hongcun host (+86-13955989383)!"
+        "tip": "Best sunset spot · Call Hongcun host (+86-13955989383)!",
+        "place": "Cloud-Dispelling Pavilion (Paiyunting), Huangshan, China"
       }
     ],
     "optionals": [
@@ -2291,14 +2381,16 @@
         "near": "Near Stop 2 · +30m",
         "lat": 30.1282,
         "lon": 118.1682,
-        "tip": "15m south of Baiyun Hotel — dramatic alternate sunrise/sunset ridge"
+        "tip": "15m south of Baiyun Hotel — dramatic alternate sunrise/sunset ridge",
+        "place": "Aoyu Peak (Turtle Peak), Huangshan"
       },
       {
         "title": "North Sea (Beihai) Brush Peak",
         "near": "Near Stop 4 · +25m",
         "lat": 30.1432,
         "lon": 118.1715,
-        "tip": "5m off Lion Peak — classic Chinese ink-painting pine & rock spires"
+        "tip": "5m off Lion Peak — classic Chinese ink-painting pine & rock spires",
+        "place": "North Sea (Beihai) Brush Peak, Huangshan"
       }
     ],
     "shoot_brief": {
@@ -2399,7 +2491,8 @@
         "time": "1:30 PM",
         "title": "Arrive Hongcun Village",
         "tag": "TRANSIT",
-        "tip": "Cable car down -> grab bags -> 50m DiDi here"
+        "tip": "Cable car down -> grab bags -> 50m DiDi here",
+        "place": "Hongcun Scenic Area South Gate, Yi County, Huangshan, China"
       },
       {
         "num": 2,
@@ -2412,7 +2505,8 @@
         "time": "2:00 PM",
         "title": "She De Yuan Homestay",
         "tag": "HOTEL",
-        "tip": "Inside village (9.6/10) · Drop bags & rest"
+        "tip": "Inside village (9.6/10) · Drop bags & rest",
+        "place": "Hongcun Shedeyuan Homestay, Hongcun, Huangshan, China"
       },
       {
         "num": 3,
@@ -2425,7 +2519,8 @@
         "time": "3:30 PM",
         "title": "Chengzhi Hall & Alleys",
         "tag": "PHOTO SPOT",
-        "tip": "900-yr-old white walls, carvings & quiet canals"
+        "tip": "900-yr-old white walls, carvings & quiet canals",
+        "place": "Chengzhi Hall, Hongcun, Huangshan, China"
       },
       {
         "num": 4,
@@ -2438,7 +2533,8 @@
         "time": "5:15 PM",
         "title": "Moon Pond (月沼)",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Red lantern reflections at dusk · Sunset 5:27 PM"
+        "tip": "Red lantern reflections at dusk · Sunset 5:27 PM",
+        "place": "Moon Pond (Yuezhao), Hongcun, Huangshan, China"
       },
       {
         "num": 5,
@@ -2451,7 +2547,8 @@
         "time": "7:00 AM+",
         "title": "South Lake (Next Morning)",
         "tag": "HERO PHOTO",
-        "tip": "Jan 7 sunrise mist before tour buses + DiDi TXN"
+        "tip": "Jan 7 sunrise mist before tour buses + DiDi TXN",
+        "place": "Hongcun South Lake, Huangshan, China"
       }
     ],
     "optionals": [
@@ -2460,14 +2557,16 @@
         "near": "Near Stop 5 · +20m",
         "lat": 30.0014,
         "lon": 117.9862,
-        "tip": "Right on South Lake — serene Ming/Qing lakeside courtyard academy"
+        "tip": "Right on South Lake — serene Ming/Qing lakeside courtyard academy",
+        "place": "Nanhu Academy (South Lake School), Hongcun"
       },
       {
         "title": "Tachuan Village Hillside Overlook",
         "near": "8m DiDi · +45m",
         "lat": 30.0155,
         "lon": 117.997,
-        "tip": "Peaceful terraced hillside overlooking Huizhou white-wall rooftops"
+        "tip": "Peaceful terraced hillside overlooking Huizhou white-wall rooftops",
+        "place": "Tachuan Village Hillside Overlook, Hongcun"
       }
     ],
     "shoot_brief": {
@@ -2559,7 +2658,8 @@
         "time": "10:15 AM",
         "title": "Arrive Wulong (Legend Tour)",
         "tag": "BOOKED 7:30 AM",
-        "tip": "7:30 AM Niccolo pickup · Bring passports & Alipay"
+        "tip": "7:30 AM Niccolo pickup · Bring passports & Alipay",
+        "place": "Wulong Karst Tourist Center, Chongqing, China"
       },
       {
         "num": 2,
@@ -2572,7 +2672,8 @@
         "time": "10:30 AM",
         "title": "Glass Cliff Elevator Down",
         "tag": "ENTRY",
-        "tip": "Drops straight into the 200m karst sinkhole"
+        "tip": "Drops straight into the 200m karst sinkhole",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
       },
       {
         "num": 3,
@@ -2585,7 +2686,8 @@
         "time": "10:30 AM",
         "title": "Tianlong & Qinglong Arches",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Peak sunbeam window! Ancient posthouse courtyard"
+        "tip": "Peak sunbeam window! Ancient posthouse courtyard",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
       },
       {
         "num": 4,
@@ -2598,7 +2700,8 @@
         "time": "12:00 PM",
         "title": "Heilong Arch & Waterfalls",
         "tag": "HERO PHOTO",
-        "tip": "Dramatic scale shots of Michelle in the gorge"
+        "tip": "Dramatic scale shots of Michelle in the gorge",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
       },
       {
         "num": 5,
@@ -2611,7 +2714,8 @@
         "time": "2:00 PM",
         "title": "Longshuixia Fissure Gorge",
         "tag": "PHOTO SPOT",
-        "tip": "Narrow canyon waterfalls -> drive back ~7 PM"
+        "tip": "Narrow canyon waterfalls -> drive back ~7 PM",
+        "place": "Longshuixia Fissure Gorge, Wulong, Chongqing, China"
       }
     ],
     "optionals": [
@@ -2620,14 +2724,16 @@
         "near": "Near Stop 2 · +15m",
         "lat": 29.429,
         "lon": 107.8005,
-        "tip": "Right beside the cliff elevator — straight-down drop over the gorge"
+        "tip": "Right beside the cliff elevator — straight-down drop over the gorge",
+        "place": "Wulong Glass Cliff Viewing Deck, Chongqing"
       },
       {
         "title": "Fairy Mountain Alpine Meadow",
         "near": "20m drive · +1.5 hrs",
         "lat": 29.4555,
         "lon": 107.743,
-        "tip": "Snowy alpine plateau — ask Legend if winter roads & daylight allow"
+        "tip": "Snowy alpine plateau — ask Legend if winter roads & daylight allow",
+        "place": "Fairy Mountain Alpine Meadow, Chongqing"
       }
     ],
     "shoot_brief": {
@@ -2732,7 +2838,8 @@
         "time": "10:00 AM",
         "title": "Niccolo Chongqing",
         "tag": "HOTEL",
-        "tip": "Free breakfast w/ N3 Raffles City river views!"
+        "tip": "Free breakfast w/ N3 Raffles City river views!",
+        "place": "Niccolo Chongqing, Jiangbei, Chongqing, China"
       },
       {
         "num": 2,
@@ -2745,7 +2852,8 @@
         "time": "11:30 AM",
         "title": "Liziba & Xiahaoli Cafes",
         "tag": "PHOTO / CAFE",
-        "tip": "Train flying through building + cliffside coffee"
+        "tip": "Train flying through building + cliffside coffee",
+        "place": "Liziba Station, Yuzhong, Chongqing, China"
       },
       {
         "num": 3,
@@ -2758,7 +2866,8 @@
         "time": "2:30 PM",
         "title": "Shibati & Enamel Mug Ice Cream",
         "tag": "VIRAL FOOD",
-        "tip": "Historic steep steps + retro souvenir mug snack"
+        "tip": "Historic steep steps + retro souvenir mug snack",
+        "place": "Shibati Traditional Area, Yuzhong, Chongqing, China"
       },
       {
         "num": 4,
@@ -2771,7 +2880,8 @@
         "time": "4:30 PM",
         "title": "Kuixinglou (1F = 22F)",
         "tag": "PHOTO SPOT",
-        "tip": "Mind-bending 8D plaza + Yangtze Cableway"
+        "tip": "Mind-bending 8D plaza + Yangtze Cableway",
+        "place": "Kuixinglou, Yuzhong, Chongqing, China"
       },
       {
         "num": 5,
@@ -2784,7 +2894,8 @@
         "time": "7:00 PM",
         "title": "Qiansimen -> Hongya -> Deyi",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Cyberpunk lights -> Cave Hotpot (beef/pork/chicken!)"
+        "tip": "Cyberpunk lights -> Cave Hotpot (beef/pork/chicken!)",
+        "place": "Hongyadong Folk Custom Scene Area, Yuzhong, Chongqing, China"
       }
     ],
     "optionals": [
@@ -2793,14 +2904,16 @@
         "near": "Near Stop 5 · +45m",
         "lat": 29.5661,
         "lon": 106.5872,
-        "tip": "10m walk from Hongya Cave — horizontal skybridge 250m over the river"
+        "tip": "10m walk from Hongya Cave — horizontal skybridge 250m over the river",
+        "place": "Raffles City The Crystal Deck, Chongqing"
       },
       {
         "title": "Nanshan Yikeshu Night Lookout",
         "near": "20m DiDi · +1 hr",
         "lat": 29.5468,
         "lon": 106.605,
-        "tip": "Sweeping panoramic skyline view of the entire Yuzhong peninsula at night"
+        "tip": "Sweeping panoramic skyline view of the entire Yuzhong peninsula at night",
+        "place": "Nanshan Yikeshu Night Lookout, Chongqing"
       }
     ],
     "shoot_brief": {

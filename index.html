@@ -406,16 +406,24 @@ function haversineKm(lat1, lon1, lat2, lon2) {
   return 2 * R * Math.asin(Math.sqrt(a));
 }
 
-function gmapsDirUrl(s1, s2, mode) {
-  return `https://www.google.com/maps/dir/?api=1&origin=${s1.lat},${s1.lon}&destination=${s2.lat},${s2.lon}&travelmode=${mode}`;
+function placeQuery(item, city) {
+  return encodeURIComponent(item.place || `${item.title}, ${city || ""}`);
 }
 
-function gmapsFullDayUrl(stops) {
+function gmapsPlaceUrl(item, city) {
+  return `https://www.google.com/maps/search/?api=1&query=${placeQuery(item, city)}`;
+}
+
+function gmapsDirUrl(s1, s2, mode, city) {
+  return `https://www.google.com/maps/dir/?api=1&origin=${placeQuery(s1, city)}&destination=${placeQuery(s2, city)}&travelmode=${mode}`;
+}
+
+function gmapsFullDayUrl(stops, city) {
   if (!stops.length) return "#";
-  if (stops.length === 1) return `https://www.google.com/maps/search/?api=1&query=${stops[0].lat},${stops[0].lon}`;
-  const origin = `${stops[0].lat},${stops[0].lon}`;
-  const dest = `${stops[stops.length - 1].lat},${stops[stops.length - 1].lon}`;
-  const mid = stops.slice(1, -1).map(s => `${s.lat},${s.lon}`).join("|");
+  if (stops.length === 1) return gmapsPlaceUrl(stops[0], city);
+  const origin = placeQuery(stops[0], city);
+  const dest = placeQuery(stops[stops.length - 1], city);
+  const mid = stops.slice(1, -1).map(s => s.place || `${s.title}, ${city || ""}`).join("|");
   let url = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${dest}&travelmode=walking`;
   if (mid) url += `&waypoints=${encodeURIComponent(mid)}`;
   return url;
@@ -511,14 +519,14 @@ function renderStops(d) {
   const routeBtn = document.getElementById("fullRouteBtn");
   const labelMap = { all: "Full Day", michelle: "Michelle Solo", daniel: "Daniel Work", together: "Together Evening" };
   routeBtn.textContent = `Open ${labelMap[currentWho]} Route in Google Maps ->`;
-  routeBtn.href = gmapsFullDayUrl(stops);
+  routeBtn.href = gmapsFullDayUrl(stops, d.city);
 
   const list = document.getElementById("stopsList");
   list.innerHTML = "";
   stops.forEach((s, i) => {
     const card = document.createElement("div");
     card.className = `stop-card ${s.kind}`;
-    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`;
+    const mapsUrl = gmapsPlaceUrl(s, d.city);
     card.innerHTML = `
       <div class="stop-left">
         <div class="num" style="background:${KIND_COLORS[s.kind] || '#0284c7'}">${s.num}</div>
@@ -540,10 +548,10 @@ function renderStops(d) {
       const conn = document.createElement("div");
       conn.className = `leg-connector ${isTransit ? "transit" : "walk"}`;
       conn.innerHTML = `
-        <a class="leg-btn ${isTransit ? "transit" : "walk"}" href="${gmapsDirUrl(s, nextStop, mode)}" target="_blank" rel="noopener">
+        <a class="leg-btn ${isTransit ? "transit" : "walk"}" href="${gmapsDirUrl(s, nextStop, mode, d.city)}" target="_blank" rel="noopener">
           ${isTransit ? "Transit" : "Walk"} ${s.num} &rarr; ${nextStop.num} (${distKm} km)
         </a>
-        <a class="leg-alt" href="${gmapsDirUrl(s, nextStop, altMode)}" target="_blank" rel="noopener">
+        <a class="leg-alt" href="${gmapsDirUrl(s, nextStop, altMode, d.city)}" target="_blank" rel="noopener">
           ${isTransit ? "Walk" : "Transit"}
         </a>
       `;
@@ -561,7 +569,7 @@ function renderOptionals(d) {
   opts.forEach(o => {
     const el = document.createElement("div");
     el.className = "opt-card";
-    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${o.lat},${o.lon}`;
+    const mapsUrl = gmapsPlaceUrl(o, d.city);
     el.innerHTML = `
       <div>
         <div class="opt-badge">${o.near}</div>
