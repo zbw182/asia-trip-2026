@@ -91,9 +91,16 @@
     padding: 8px 12px;
     cursor: pointer;
     min-width: 108px;
+    text-align: left;
+    font-family: inherit;
+    touch-action: manipulation;
+    user-select: none;
+    transition: border-color 0.12s, background-color 0.12s, transform 0.08s;
   }
+  .day-pill:active { transform: scale(0.96); }
   .day-pill.active {
     border-color: var(--text);
+    background: #f1f5f9;
     box-shadow: 0 1px 4px rgba(0,0,0,0.08);
   }
   .dp-date { font-size: 11px; color: var(--muted); font-weight: 600; }
@@ -128,6 +135,7 @@
     border-color: var(--text);
   }
   .map-wrap {
+    position: relative;
     border-radius: 16px;
     overflow: hidden;
     border: 1px solid var(--border);
@@ -138,7 +146,24 @@
     display: block;
     width: 100%;
     height: auto;
+    transition: opacity 0.18s ease;
   }
+  .map-wrap img.loading { opacity: 0.3; }
+  .map-loader {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(17, 24, 39, 0.82);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+  }
+  .map-loader.show { opacity: 1; }
   .split-bar {
     display: none;
     gap: 6px;
@@ -363,6 +388,7 @@
     <button class="btn" id="nextBtn">Next &rarr;</button>
   </div>
   <div class="map-wrap">
+    <div class="map-loader" id="mapLoader">Loading map...</div>
     <img id="mapImg" alt="Daily route map" />
   </div>
   <div id="briefWrap"></div>
@@ -392,6 +418,7 @@ const KIND_COLORS = {
   solo: "#db2777"
 };
 
+const ASSET_VER = "v3";
 let allDays = [];
 let filtered = [];
 let currentCity = "All";
@@ -458,11 +485,12 @@ function renderStrip() {
   const strip = document.getElementById("dayStrip");
   strip.innerHTML = "";
   filtered.forEach((d, idx) => {
-    const el = document.createElement("div");
+    const el = document.createElement("button");
+    el.type = "button";
     el.className = "day-pill" + (idx === currentIdx ? " active" : "");
     const shortDate = d.date_label.split(" · ")[0];
     el.innerHTML = `<div class="dp-date">${shortDate}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK").replace(" (WORKDAY)", "").replace(" (WEEKEND)", "")}</div>`;
-    el.onclick = () => showDay(idx);
+    el.addEventListener("click", () => showDay(idx));
     strip.appendChild(el);
   });
 }
@@ -471,8 +499,15 @@ function showDay(idx) {
   currentIdx = Math.max(0, Math.min(filtered.length - 1, idx));
   currentWho = "all";
   const d = filtered[currentIdx];
-  document.querySelectorAll(".day-pill").forEach((el, i) => el.classList.toggle("active", i === currentIdx));
-  document.getElementById("mapImg").src = `maps/${d.id}.png?v=${Date.now()}`;
+  const pills = document.querySelectorAll(".day-pill");
+  pills.forEach((el, i) => {
+    el.classList.toggle("active", i === currentIdx);
+    if (i === currentIdx && el.scrollIntoView) {
+      el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    }
+  });
+
+  // Update text content immediately so taps feel instant!
   const dl = document.getElementById("downloadBtn");
   dl.href = `maps/${d.id}.png`;
   dl.download = `${d.id}.png`;
@@ -483,6 +518,18 @@ function showDay(idx) {
   renderBrief(d);
   renderStops(d);
   renderOptionals(d);
+
+  // Load cached PNG cleanly with instant visual loading feedback
+  const img = document.getElementById("mapImg");
+  const loader = document.getElementById("mapLoader");
+  const nextSrc = `maps/${d.id}.png?${ASSET_VER}`;
+  if (!img.src.endsWith(nextSrc)) {
+    img.classList.add("loading");
+    loader.classList.add("show");
+    img.onload = () => { img.classList.remove("loading"); loader.classList.remove("show"); };
+    img.onerror = () => { img.classList.remove("loading"); loader.classList.remove("show"); };
+    img.src = nextSrc;
+  }
 }
 
 function renderBrief(d) {
