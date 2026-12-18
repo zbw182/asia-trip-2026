@@ -392,35 +392,35 @@
       {
         "num": 6,
         "who": "together",
-        "lat": 22.2837,
-        "lon": 114.1524,
+        "lat": 22.2841,
+        "lon": 114.1526,
         "kind": "food",
-        "label": "Bar Leone / SoHo",
-        "dx": -170,
+        "label": "Kau Kee Beef / Yardbird",
+        "dx": -190,
         "dy": -10,
         "time": "7:15 PM",
-        "title": "Bar Leone & SoHo Dinner",
-        "tag": "TOGETHER",
-        "tip": "Asia's #1 Bar · Mortadella focaccia & negronis",
-        "place": "Bar Leone, 11-15 Bridges St, Central, Hong Kong"
+        "title": "Kau Kee Beef Brisket (or Yardbird)",
+        "tag": "DINNER PICK",
+        "tip": "Beef: Kau Kee brisket noodles (cash) · Chicken: Yardbird below!",
+        "place": "Kau Kee Restaurant, 21 Gough St, Central, Hong Kong"
       }
     ],
     "optionals": [
+      {
+        "title": "Yardbird (Chicken Yakitori Dinner Swap)",
+        "near": "Dinner Alt · 8m walk",
+        "lat": 22.2855,
+        "lon": 114.1496,
+        "tip": "Iconic modern Japanese chicken yakitori, rice bowls & crispy cauliflower",
+        "place": "Yardbird, 154-158 Wing Lok St, Sheung Wan, Hong Kong"
+      },
       {
         "title": "Graham St Mural & Peel St (Michelle)",
         "near": "Near Stop 2/5 · +15m",
         "lat": 22.2827,
         "lon": 114.1536,
         "tip": "2m off the escalator — famous colorful wall mural & indie coffee",
-        "place": "Graham St Mural & Peel St, Hong Kong"
-      },
-      {
-        "title": "Fringe Club & Lan Kwai Fong (Night)",
-        "near": "Near Stop 6 · +30m",
-        "lat": 22.2809,
-        "lon": 114.1558,
-        "tip": "4m from Bar Leone — red-brick heritage corner & lively nightcap",
-        "place": "Fringe Club & Lan Kwai Fong, Hong Kong"
+        "place": "Graham Street Mural, Central, Hong Kong"
       }
     ],
     "shoot_brief": {
@@ -433,7 +433,7 @@
       "photo_lens": "A1 II + 70-180mm G2 & 35mm GM",
       "photo_shots": [
         "Des Voeux Rd: 70-180mm tight compression of vintage tram slicing between futuristic glass towers",
-        "SoHo / Bar Leone: 35mm f/1.4 shallow-DOF cinematic street & cocktail bar frames"
+        "SoHo / Gough St: 35mm f/1.4 shallow-DOF neon alley & classic noodle-shop frames"
       ]
     }
   },
