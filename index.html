@@ -456,6 +456,23 @@ function gmapsFullDayUrl(stops, city) {
   return url;
 }
 
+function getLocalTodayISO() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function findTodayIndex(list) {
+  const today = getLocalTodayISO();
+  let exact = list.findIndex(d => d.date && today >= d.date && today <= (d.end_date || d.date));
+  if (exact !== -1) return exact;
+  let upcoming = list.findIndex(d => d.date && d.date > today);
+  if (upcoming !== -1) return upcoming;
+  return 0;
+}
+
 async function init() {
   const res = await fetch("days.json?v=" + Date.now());
   allDays = await res.json();
@@ -469,8 +486,10 @@ async function init() {
     tabsEl.appendChild(b);
   });
   filtered = allDays;
+  const startIdx = findTodayIndex(filtered);
+  currentIdx = startIdx;
   renderStrip();
-  showDay(0);
+  showDay(startIdx);
 }
 
 function selectCity(city) {
@@ -484,12 +503,15 @@ function selectCity(city) {
 function renderStrip() {
   const strip = document.getElementById("dayStrip");
   strip.innerHTML = "";
+  const today = getLocalTodayISO();
   filtered.forEach((d, idx) => {
     const el = document.createElement("button");
     el.type = "button";
+    const isToday = d.date && today >= d.date && today <= (d.end_date || d.date);
     el.className = "day-pill" + (idx === currentIdx ? " active" : "");
     const shortDate = d.date_label.split(" · ")[0];
-    el.innerHTML = `<div class="dp-date">${shortDate}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK").replace(" (WORKDAY)", "").replace(" (WEEKEND)", "")}</div>`;
+    const todayTag = isToday ? ' <span style="color:#0284c7">· TODAY</span>' : "";
+    el.innerHTML = `<div class="dp-date">${shortDate}${todayTag}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK").replace(" (WORKDAY)", "").replace(" (WEEKEND)", "")}</div>`;
     el.addEventListener("click", () => showDay(idx));
     strip.appendChild(el);
   });
