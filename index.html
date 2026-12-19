@@ -456,16 +456,34 @@ function gmapsFullDayUrl(stops, city) {
   return url;
 }
 
-function getLocalTodayISO() {
+function getTripTodayISO() {
   const now = new Date();
-  const y = now.getFullYear();
-  const m = String(now.getMonth() + 1).padStart(2, "0");
-  const day = String(now.getDate()).padStart(2, "0");
-  return `${y}-${m}-${day}`;
+  // Tokyo (UTC+9) from Dec 24 22:45 JST through Dec 29 17:00 JST; HK & China (UTC+8) otherwise
+  const tokyoStart = Date.UTC(2026, 11, 24, 13, 45);
+  const tokyoEnd   = Date.UTC(2026, 11, 29, 8, 0);
+  const tz = (now.getTime() >= tokyoStart && now.getTime() < tokyoEnd)
+    ? "Asia/Tokyo"
+    : "Asia/Hong_Kong";
+  try {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: tz,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(now);
+    const y = parts.find(p => p.type === "year").value;
+    const m = parts.find(p => p.type === "month").value;
+    const d = parts.find(p => p.type === "day").value;
+    return `${y}-${m}-${d}`;
+  } catch (e) {
+    const offsetHrs = tz === "Asia/Tokyo" ? 9 : 8;
+    const shifted = new Date(now.getTime() + offsetHrs * 3600 * 1000);
+    return shifted.toISOString().slice(0, 10);
+  }
 }
 
 function findTodayIndex(list) {
-  const today = getLocalTodayISO();
+  const today = getTripTodayISO();
   let exact = list.findIndex(d => d.date && today >= d.date && today <= (d.end_date || d.date));
   if (exact !== -1) return exact;
   let upcoming = list.findIndex(d => d.date && d.date > today);
@@ -496,14 +514,17 @@ function selectCity(city) {
   currentCity = city;
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.textContent === city));
   filtered = city === "All" ? allDays : allDays.filter(d => d.city === city);
+  const today = getTripTodayISO();
+  const todayInCity = filtered.findIndex(d => d.date && today >= d.date && today <= (d.end_date || d.date));
+  currentIdx = todayInCity !== -1 ? todayInCity : 0;
   renderStrip();
-  showDay(0);
+  showDay(currentIdx);
 }
 
 function renderStrip() {
   const strip = document.getElementById("dayStrip");
   strip.innerHTML = "";
-  const today = getLocalTodayISO();
+  const today = getTripTodayISO();
   filtered.forEach((d, idx) => {
     const el = document.createElement("button");
     el.type = "button";
