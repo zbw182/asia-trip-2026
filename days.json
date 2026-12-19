@@ -446,14 +446,14 @@
     "city": "Hong Kong",
     "workday": false,
     "city_tag": "HONG KONG · DAY 3 (WEEKEND)",
-    "date_label": "SAT DEC 19 · MONSTER BLDG, CHOI HUNG & PEAK SUNSET",
+    "date_label": "SAT DEC 19 · MONSTER BLDG & RAINY MONG KOK NEON",
     "sunset": "5:42 PM",
-    "gimbal_time": "1:30 - 2:00 PM",
-    "gimbal_loc": "Monster Building (Yick Cheong) Courtyard:",
-    "gimbal_tip": "Walk through entry tunnel, then slow 90-deg upward vortex reveal on 16-35mm.",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "Mong Kok — Portland St & Nathan Rd (Rainy Neon):",
+    "gimbal_tip": "Low-angle tracking over wet neon pavement + red-light RM 40C portraits.",
     "center": [
-      22.303,
-      114.181
+      22.304,
+      114.188
     ],
     "zoom": 13,
     "segments": [
@@ -512,22 +512,22 @@
             114.2054
           ],
           [
-            22.2777,
-            114.1592
+            22.3186,
+            114.1695
           ]
         ]
       },
       {
-        "type": "transit",
+        "type": "walk",
         "who": "together",
         "pts": [
           [
-            22.2777,
-            114.1592
+            22.3186,
+            114.1695
           ],
           [
-            22.2747,
-            114.1455
+            22.3228,
+            114.1695
           ]
         ]
       }
@@ -545,7 +545,7 @@
         "time": "11:00 AM",
         "title": "Move: The Hari -> AKI",
         "tag": "HOTEL MOVE",
-        "tip": "Checkout -> 5m walk to AKI + Hashtag B tarts",
+        "tip": "Checkout -> 5m walk to AKI + Hashtag B tarts · Dress warm (drops to 13C!)",
         "place": "AKI Hong Kong - MGallery, Wan Chai, Hong Kong"
       },
       {
@@ -553,14 +553,14 @@
         "who": "together",
         "lat": 22.2843,
         "lon": 114.2121,
-        "kind": "gimbal",
+        "kind": "photo",
         "label": "Monster Building",
         "dx": -190,
         "dy": -58,
         "time": "1:30 PM",
         "title": "Monster Bldg (Quarry Bay)",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "16-35mm ultra-wide courtyard tilt · Be quiet!",
+        "tag": "HERO PHOTO",
+        "tip": "Rainy courtyard reflections + 16-35mm vertical symmetry · Be quiet!",
         "place": "Yick Cheong Building (Monster Building), Quarry Bay, Hong Kong"
       },
       {
@@ -569,75 +569,75 @@
         "lat": 22.3352,
         "lon": 114.2054,
         "kind": "photo",
-        "label": "Choi Hung Estate",
+        "label": "Choi Hung (If Dry)",
         "dx": -175,
         "dy": -58,
-        "time": "2:45 PM",
-        "title": "Choi Hung Pastel Court",
+        "time": "3:00 PM",
+        "title": "Choi Hung Estate (Weather Flex)",
         "tag": "PHOTO SPOT",
-        "tip": "Rainbow mid-century basketball court symmetry",
+        "tip": "Hit if rain pauses — otherwise skip straight to Mong Kok / cafes",
         "place": "Choi Hung Estate Basketball Court, Hong Kong"
       },
       {
         "num": 4,
         "who": "together",
-        "lat": 22.2777,
-        "lon": 114.1592,
-        "kind": "transit",
-        "label": "Peak Tram",
-        "dx": 22,
-        "dy": -40,
-        "time": "4:00 PM",
-        "title": "Peak Tram Up",
-        "tag": "TRANSIT",
-        "tip": "Head up for golden hour & blue hour skyline",
-        "place": "Peak Tram Lower Terminus, Garden Rd, Central, Hong Kong"
+        "lat": 22.3186,
+        "lon": 114.1695,
+        "kind": "gimbal",
+        "label": "Mong Kok Rain Neon",
+        "dx": -200,
+        "dy": -10,
+        "time": "5:45 PM",
+        "title": "Portland St & Nathan Rd Neon",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Rain-swapped from Mon! Wet pavement neon + covered Argyle footbridge",
+        "place": "Portland Street, Mong Kok, Hong Kong"
       },
       {
         "num": 5,
         "who": "together",
-        "lat": 22.2747,
-        "lon": 114.1455,
+        "lat": 22.3228,
+        "lon": 114.1695,
         "kind": "photo",
-        "label": "Lugard Rd Sunset",
-        "dx": -25,
-        "dy": 28,
-        "time": "4:45 PM",
-        "title": "Lugard Rd Lookout",
-        "tag": "HERO PHOTO",
-        "tip": "Sunset 5:42 PM · 16-35 & 70-200mm panorama!",
-        "place": "Lugard Road Lookout, The Peak, Hong Kong"
+        "label": "Goldfish Market",
+        "dx": -190,
+        "dy": -58,
+        "time": "7:00 PM",
+        "title": "Goldfish Market & MK Dinner",
+        "tag": "NIGHT PHOTO",
+        "tip": "Glowing fish bags in the rain + Mong Kok dinner (Peak moved to Mon!)",
+        "place": "Goldfish Market, Tung Choi St N, Mong Kok, Hong Kong"
       }
     ],
     "optionals": [
       {
-        "title": "Quarry Bay Waterfront Park",
-        "near": "Near Stop 2 · +20m",
-        "lat": 22.2896,
-        "lon": 114.2155,
-        "tip": "6m walk from Monster Bldg — quick waterfront breather before MTR",
-        "place": "Quarry Bay Waterfront Park, Hong Kong"
+        "title": "Argyle St Covered Footbridge (Mong Kok)",
+        "near": "Near Stop 4 · +15m",
+        "lat": 22.3193,
+        "lon": 114.1696,
+        "tip": "Dry overhead vantage point for 70-180mm compressed rainy traffic & neon signs",
+        "place": "Mong Kok Road Footbridge, Mong Kok, Hong Kong"
       },
       {
-        "title": "Peak Circle Walk (Harlech Rd Loop)",
-        "near": "Near Stop 5 · +30m",
-        "lat": 22.2712,
-        "lon": 114.1445,
-        "tip": "Continue past Lugard Rd for a flat shaded loop with south-island views",
-        "place": "Peak Circle Walk (Harlech Rd Loop), Hong Kong"
+        "title": "Langham Place (Indoor Rain Escape)",
+        "near": "Near Stop 4 · +30m",
+        "lat": 22.3181,
+        "lon": 114.1686,
+        "tip": "Right off Portland St — warm indoor cafes, shopping & massive atrium escalators",
+        "place": "Langham Place, Mong Kok, Hong Kong"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow + Upward Tilt",
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + RM 40C",
       "gimbal_shots": [
-        "Monster Bldg tunnel entry: walk forward from dark corridor into the towering courtyard",
-        "90-degree vertical vortex reveal: start low at feet, boom up straight toward the narrow strip of sky",
-        "Slow 180-deg lateral slide along the courtyard walls to show sheer urban density (stay quiet!)"
+        "Portland St wet neon push-in: low-angle glide skimming rain reflections & glowing signs",
+        "Wong Kar-wai red-light orbit: clip SmallRig RM 40C (Hue 4 deg red) on Michelle under rain umbrella",
+        "Monster Bldg tunnel entry: walk from covered corridor into wet courtyard + 90-deg upward tilt"
       ],
-      "photo_lens": "A1 II + 16-35mm GM II & 70-180mm G2",
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
       "photo_shots": [
-        "Choi Hung Estate: 35mm symmetrical frame of pastel rainbow balconies behind the basketball court",
-        "Lugard Rd Sunset (5:42 PM): 16-35mm wide skyline + 70-180mm compressed IFC & ICC towers at blue hour"
+        "Argyle / MK Footbridge: 70-180mm telephoto stacking rainy red taxis, umbrellas & glowing neon signs",
+        "Goldfish Market & Mong Kok: 35mm f/1.4 rainy moody portraits with RM 40C crimson key light"
       ]
     },
     "date": "2026-12-19",
@@ -844,14 +844,14 @@
     "city": "Hong Kong",
     "workday": true,
     "city_tag": "HONG KONG · DAY 5 (WORKDAY)",
-    "date_label": "MON DEC 21 · GOOGLE HK / MICHELLE NAN LIAN -> MONG KOK",
+    "date_label": "MON DEC 21 · GOOGLE HK / NAN LIAN -> PEAK BLUE HOUR",
     "sunset": "5:43 PM",
-    "gimbal_time": "7:00 - 7:30 PM",
-    "gimbal_loc": "Mong Kok — Portland St & Nathan Rd Neon:",
-    "gimbal_tip": "Low-angle tracking through glowing signs + red-light SmallRig RM 40C portraits.",
+    "gimbal_time": "5:45 - 6:15 PM",
+    "gimbal_loc": "Victoria Peak — Lugard Road Lookout (Clear Post-Front):",
+    "gimbal_tip": "Smooth lateral reveal emerging from Lugard Rd trees into razor-sharp blue-hour skyline.",
     "center": [
-      22.309,
-      114.184
+      22.304,
+      114.175
     ],
     "zoom": 13,
     "segments": [
@@ -900,8 +900,12 @@
             114.1822
           ],
           [
-            22.3186,
-            114.1695
+            22.2777,
+            114.1592
+          ],
+          [
+            22.2747,
+            114.1455
           ]
         ]
       }
@@ -919,7 +923,7 @@
         "time": "9:00 AM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "Workday ~9 AM - 5 PM · MTR north to Mong Kok",
+        "tip": "Wrap by ~4:45-5:00 PM -> 10m taxi/MTR to Peak Tram",
         "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
@@ -961,26 +965,41 @@
         "label": "Nan Lian Garden (M)",
         "dx": -185,
         "dy": -52,
-        "time": "3:00 PM",
+        "time": "2:45 PM",
         "title": "Nan Lian Zen Garden",
         "tag": "MICHELLE SOLO",
-        "tip": "Open daily! Golden Tang pavilion & bonsai garden",
+        "tip": "Open daily! Golden Tang pavilion -> meet Daniel at Peak Tram ~5:05 PM",
         "place": "Nan Lian Garden, Diamond Hill, Hong Kong"
       },
       {
         "num": 5,
         "who": "together",
-        "lat": 22.3186,
-        "lon": 114.1695,
-        "kind": "gimbal",
-        "label": "Mong Kok Neon",
-        "dx": -180,
-        "dy": -58,
-        "time": "7:00 PM",
-        "title": "Portland St & Night Markets",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "Meetup -> dinner + 30m neon & RM 40C portraits!",
-        "place": "Portland Street, Mong Kok, Hong Kong"
+        "lat": 22.2777,
+        "lon": 114.1592,
+        "kind": "transit",
+        "label": "Peak Tram Up",
+        "dx": 22,
+        "dy": -40,
+        "time": "5:10 PM",
+        "title": "Peak Tram Lower Terminus",
+        "tag": "TOGETHER",
+        "tip": "Moved from rainy Sat! Buy tickets Mon AM (Bilt 8288) · Zero-haze night!",
+        "place": "Peak Tram Lower Terminus, Garden Rd, Central, Hong Kong"
+      },
+      {
+        "num": 6,
+        "who": "together",
+        "lat": 22.2747,
+        "lon": 114.1455,
+        "kind": "photo",
+        "label": "Lugard Rd Skyline",
+        "dx": -25,
+        "dy": 28,
+        "time": "5:45 PM",
+        "title": "Lugard Rd Blue Hour & Night",
+        "tag": "HERO PHOTO",
+        "tip": "50% humidity post-front air! 16-35mm wide + 70-180mm compressed skyline",
+        "place": "Lugard Road Lookout, The Peak, Hong Kong"
       }
     ],
     "optionals": [
@@ -993,25 +1012,25 @@
         "place": "Chi Lin Nunnery, Hong Kong"
       },
       {
-        "title": "Goldfish Market (Tung Choi St N)",
-        "near": "Near Stop 5 · +20m",
-        "lat": 22.3228,
-        "lon": 114.1695,
-        "tip": "3m walk in Mong Kok — glowing bags of fish at night, wild photo texture",
-        "place": "Goldfish Market (Tung Choi St N), Hong Kong"
+        "title": "Peak Circle Walk (Harlech Rd Loop)",
+        "near": "Near Stop 6 · +30m",
+        "lat": 22.2712,
+        "lon": 114.1445,
+        "tip": "Continue past Lugard Rd for a quiet flat loop with south-island night views",
+        "place": "Peak Circle Walk (Harlech Rd Loop), Hong Kong"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + RM 40C",
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
       "gimbal_shots": [
-        "Portland St neon push-in: walk slowly through dense overhanging signs & pedestrian flow",
-        "Wong Kar-wai red-light orbit: clip SmallRig RM 40C (Hue 4 deg red) on Michelle against green fluorescent alley",
-        "Overhead footbridge slide: smooth lateral pan over rushing double-decker buses on Nathan Rd"
+        "Peak Tram window POV: stabilized climb watching skyscrapers tilt at 45-degree angles",
+        "Lugard Rd tree-gap reveal: glide sideways along the railing as Victoria Harbour skyline opens up",
+        "Slow push-in along Lugard Rd parapet at blue hour (5:45-6:15 PM) as tower lights ignite"
       ],
-      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_lens": "A1 II + 16-35mm GM II & 70-180mm G2",
       "photo_shots": [
-        "Mong Kok night portraits: 35mm f/1.4 + RM 40C crimson key light vs cyan/green street ambient",
-        "Nathan Rd: 70-180mm telephoto stacking glowing signs, red taxis & crowds from across the street"
+        "Lugard Rd Blue Hour: 16-35mm crisp post-front panorama of HK Island, Harbour & Kowloon",
+        "IFC & ICC Compression: 70-180mm tight vertical stacks of lit skyscrapers in crystal-clear air"
       ]
     },
     "date": "2026-12-21",
