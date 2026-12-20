@@ -844,16 +844,16 @@
     "city": "Hong Kong",
     "workday": true,
     "city_tag": "HONG KONG · DAY 5 (WORKDAY)",
-    "date_label": "MON DEC 21 · GOOGLE HK / NAN LIAN -> PEAK BLUE HOUR",
+    "date_label": "MON DEC 21 · GOOGLE HK / NAN LIAN -> KENNEDY TOWN SUNSET",
     "sunset": "5:43 PM",
     "gimbal_time": "5:45 - 6:15 PM",
-    "gimbal_loc": "Victoria Peak — Lugard Road Lookout (Clear Post-Front):",
-    "gimbal_tip": "Smooth lateral reveal emerging from Lugard Rd trees into razor-sharp blue-hour skyline.",
+    "gimbal_loc": "Kennedy Town — Catchick St Trams & New Praya Seafront:",
+    "gimbal_tip": "Blue-hour tram terminus glide & waterfront walk (Peak + Lion Rock already done!).",
     "center": [
       22.304,
-      114.175
+      114.165
     ],
-    "zoom": 13,
+    "zoom": 12,
     "segments": [
       {
         "type": "walk",
@@ -900,12 +900,12 @@
             114.1822
           ],
           [
-            22.2777,
-            114.1592
+            22.2816,
+            114.1277
           ],
           [
-            22.2747,
-            114.1455
+            22.2836,
+            114.1282
           ]
         ]
       }
@@ -923,7 +923,7 @@
         "time": "9:00 AM",
         "title": "Google HK (Times Sq)",
         "tag": "DANIEL WORK",
-        "tip": "Wrap by ~4:45-5:00 PM -> 10m taxi/MTR to Peak Tram",
+        "tip": "Wrap by ~5:00 PM -> 12m direct Island Line MTR to Kennedy Town",
         "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
       },
       {
@@ -968,38 +968,38 @@
         "time": "2:45 PM",
         "title": "Nan Lian Zen Garden",
         "tag": "MICHELLE SOLO",
-        "tip": "Open daily! Golden Tang pavilion -> meet Daniel at Peak Tram ~5:05 PM",
+        "tip": "Open daily! Golden Tang pavilion -> meet Daniel at Kennedy Town MTR ~5:15 PM",
         "place": "Nan Lian Garden, Diamond Hill, Hong Kong"
       },
       {
         "num": 5,
         "who": "together",
-        "lat": 22.2777,
-        "lon": 114.1592,
-        "kind": "transit",
-        "label": "Peak Tram Up",
+        "lat": 22.2816,
+        "lon": 114.1277,
+        "kind": "photo",
+        "label": "Kennedy Town Court",
         "dx": 22,
-        "dy": -40,
-        "time": "5:10 PM",
-        "title": "Peak Tram Lower Terminus",
-        "tag": "TOGETHER",
-        "tip": "Moved from rainy Sat! Buy tickets Mon AM (Bilt 8288) · Zero-haze night!",
-        "place": "Peak Tram Lower Terminus, Garden Rd, Central, Hong Kong"
+        "dy": 16,
+        "time": "5:20 PM",
+        "title": "Kennedy Town Basketball Court",
+        "tag": "HERO PHOTO",
+        "tip": "Iconic 70-180mm compressed street-to-ocean sunset frame through the mesh fence!",
+        "place": "Kennedy Town Basketball Court, Forbes St, Hong Kong"
       },
       {
         "num": 6,
         "who": "together",
-        "lat": 22.2747,
-        "lon": 114.1455,
-        "kind": "photo",
-        "label": "Lugard Rd Skyline",
-        "dx": -25,
-        "dy": 28,
-        "time": "5:45 PM",
-        "title": "Lugard Rd Blue Hour & Night",
-        "tag": "HERO PHOTO",
-        "tip": "50% humidity post-front air! 16-35mm wide + 70-180mm compressed skyline",
-        "place": "Lugard Road Lookout, The Peak, Hong Kong"
+        "lat": 22.2836,
+        "lon": 114.1282,
+        "kind": "gimbal",
+        "label": "New Praya & Dinner",
+        "dx": 22,
+        "dy": -40,
+        "time": "6:00 PM",
+        "title": "New Praya Seafront & Dinner",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Blue-hour tram terminus + harbor walk -> Catchick St / % Arabica / dinner!",
+        "place": "New Praya, Kennedy Town, Hong Kong"
       }
     ],
     "optionals": [
@@ -1012,25 +1012,25 @@
         "place": "Chi Lin Nunnery, Hong Kong"
       },
       {
-        "title": "Peak Circle Walk (Harlech Rd Loop)",
-        "near": "Near Stop 6 · +30m",
-        "lat": 22.2712,
-        "lon": 114.1445,
-        "tip": "Continue past Lugard Rd for a quiet flat loop with south-island night views",
-        "place": "Peak Circle Walk (Harlech Rd Loop), Hong Kong"
+        "title": "Forbes Street Stone Wall Trees",
+        "near": "Near Stop 5 · +15m",
+        "lat": 22.282,
+        "lon": 114.1284,
+        "tip": "2m walk from the court — massive banyan roots growing straight out of an old stone wall",
+        "place": "Forbes Street Stone Wall Trees, Kennedy Town, Hong Kong"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow",
       "gimbal_shots": [
-        "Peak Tram window POV: stabilized climb watching skyscrapers tilt at 45-degree angles",
-        "Lugard Rd tree-gap reveal: glide sideways along the railing as Victoria Harbour skyline opens up",
-        "Slow push-in along Lugard Rd parapet at blue hour (5:45-6:15 PM) as tower lights ignite"
+        "Catchick St tram loop: smooth low-angle side-track as vintage Ding Ding trams turn into blue-hour glow",
+        "New Praya waterfront: slow sunset-to-blue-hour glide along the seawall past warm cafe windows",
+        "Forbes St stone wall trees: upward gimbal reveal tracing giant banyan roots against old tenement blocks"
       ],
-      "photo_lens": "A1 II + 16-35mm GM II & 70-180mm G2",
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm GM",
       "photo_shots": [
-        "Lugard Rd Blue Hour: 16-35mm crisp post-front panorama of HK Island, Harbour & Kowloon",
-        "IFC & ICC Compression: 70-180mm tight vertical stacks of lit skyscrapers in crystal-clear air"
+        "Kennedy Town Basketball Court (Exit C -> walk up hill): 70-180mm telephoto stacking trams, glowing signs & ocean!",
+        "New Praya Promenade: 35mm f/1.4 blue-hour portraits of Michelle with harbor lights & % Arabica glow"
       ]
     },
     "date": "2026-12-21",
