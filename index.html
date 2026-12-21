@@ -370,6 +370,46 @@
   }
   .brief-list li { margin-bottom: 4px; }
   .brief-list li:last-child { margin-bottom: 0; }
+  .meal-card {
+    background: var(--card);
+    border: 1px solid #fed7aa;
+    border-left: 4px solid #ea580c;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 1px 2px rgba(15,23,42,.03);
+  }
+  .meal-badges {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+  .meal-tag {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #c2410c;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 999px;
+    padding: 2px 8px;
+    text-transform: uppercase;
+  }
+  .meal-res {
+    font-size: 10px;
+    font-weight: 700;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 999px;
+    padding: 2px 8px;
+  }
 </style>
 </head>
 <body>
@@ -392,6 +432,8 @@
     <img id="mapImg" alt="Daily route map" />
   </div>
   <div id="briefWrap"></div>
+  <div class="section-title" id="mealsTitle">Meals · Chicken / Pork / Beef / Sushi</div>
+  <div id="mealsList"></div>
   <div class="split-bar" id="splitBar">
     <button class="split-btn all active" data-who="all">All</button>
     <button class="split-btn michelle" data-who="michelle">Michelle Solo</button>
@@ -559,6 +601,7 @@ function showDay(idx) {
   document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b.dataset.who === "all"));
 
   renderBrief(d);
+  renderMeals(d);
   renderStops(d);
   renderOptionals(d);
 
@@ -599,6 +642,31 @@ function renderBrief(d) {
       </div>
     </div>
   `;
+}
+
+function renderMeals(d) {
+  const meals = d.meals || [];
+  const titleEl = document.getElementById("mealsTitle");
+  const listEl = document.getElementById("mealsList");
+  listEl.innerHTML = "";
+  titleEl.style.display = meals.length ? "block" : "none";
+  meals.forEach(m => {
+    const el = document.createElement("div");
+    el.className = "meal-card";
+    const mapsUrl = gmapsPlaceUrl(m, d.city);
+    el.innerHTML = `
+      <div>
+        <div class="meal-badges">
+          <span class="meal-tag">${m.meal}</span>
+          ${m.res ? `<span class="meal-res">${m.res}</span>` : ""}
+        </div>
+        <div class="s-title">${m.title}</div>
+        <div class="s-meta">${m.tip}</div>
+      </div>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
+    `;
+    listEl.appendChild(el);
+  });
 }
 
 function renderStops(d) {

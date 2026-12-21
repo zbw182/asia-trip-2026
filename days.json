@@ -218,7 +218,23 @@
       ]
     },
     "date": "2026-12-17",
-    "end_date": "2026-12-17"
+    "end_date": "2026-12-17",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Bakehouse (Wan Chai)",
+        "tip": "Sourdough egg tarts, pastries & coffee (Michelle solo) · Google HK cafe (Daniel)",
+        "place": "Bakehouse, 14 Tai Wong St E, Wan Chai, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Joy Hing's Roasted Meat (Wan Chai)",
+        "tip": "Famous char siu BBQ pork & crispy roast pork over rice (skip goose/duck)",
+        "place": "Joy Hing's Roasted Meat, 265 Hennessy Rd, Wan Chai, Hong Kong"
+      }
+    ]
   },
   {
     "id": "02_dec18_hk_work_central",
@@ -439,7 +455,23 @@
       ]
     },
     "date": "2026-12-18",
-    "end_date": "2026-12-18"
+    "end_date": "2026-12-18",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Tsim Chai Kee Noodle (Central)",
+        "tip": "Michelin Bib Gourmand beef & king prawn wonton noodles",
+        "place": "Tsim Chai Kee Noodle, 98 Wellington St, Central, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in / Tock",
+        "title": "Yardbird (Sheung Wan) or Kau Kee (Central)",
+        "tip": "Yardbird: chicken yakitori (tsukune, thigh, oyster, KFC, corn tempura) · Kau Kee: beef brisket noodles (cash)",
+        "place": "Yardbird, 154-158 Wing Lok St, Sheung Wan, Hong Kong"
+      }
+    ]
   },
   {
     "id": "03_dec19_hk_weekend_peak",
@@ -641,7 +673,23 @@
       ]
     },
     "date": "2026-12-19",
-    "end_date": "2026-12-19"
+    "end_date": "2026-12-19",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Hashtag B + Quarry Bay / Tai Koo Cafes",
+        "tip": "Napoleon egg tarts near AKI + casual lunch near Monster Building",
+        "place": "Hashtag B, Causeway Bay, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Dim Sum Here (Jordan/YMT) or Kam Wah Cafe (Mong Kok)",
+        "tip": "All-day dim sum (har gow, siu mai, crispy rice rolls, lava buns) or classic HK pineapple bun & pork chop rice",
+        "place": "Dim Sum Here, 286-298 Temple St, Jordan, Hong Kong"
+      }
+    ]
   },
   {
     "id": "04_dec20_hk_taio",
@@ -837,7 +885,23 @@
       ]
     },
     "date": "2026-12-20",
-    "end_date": "2026-12-20"
+    "end_date": "2026-12-20",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Tai O Lookout (Tai O Heritage Hotel)",
+        "tip": "Glass-roofed colonial veranda — pork chop bun, fried chicken, fried rice & views",
+        "place": "Tai O Lookout, Tai O Heritage Hotel, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in / Call",
+        "title": "Lung Dim Sum (Wan Chai)",
+        "tip": "5m walk from AKI · Modern all-day dim sum open till 11 PM (+852 2338 2318)",
+        "place": "Lung Dim Sum, 216-218 Hennessy Rd, Wan Chai, Hong Kong"
+      }
+    ]
   },
   {
     "id": "05_dec21_hk_work_mongkok",
@@ -1034,7 +1098,30 @@
       ]
     },
     "date": "2026-12-21",
-    "end_date": "2026-12-21"
+    "end_date": "2026-12-21",
+    "meals": [
+      {
+        "meal": "LUNCH (MICHELLE)",
+        "res": "Walk-in · Cash",
+        "title": "Australia Dairy Company (Jordan)",
+        "tip": "Famous silky scrambled eggs on toast, ham macaroni soup & steamed milk pudding",
+        "place": "Australia Dairy Company, 47 Parkes St, Jordan, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in · Cash",
+        "title": "Sun Hing Restaurant (Kennedy Town)",
+        "tip": "Iconic old-school dim sum 5m from Kennedy Town MTR — molten lava buns, siu mai, har gow, steamed pork ribs",
+        "place": "Sun Hing Restaurant, 8 Smithfield, Kennedy Town, Hong Kong"
+      },
+      {
+        "meal": "DINNER ALT",
+        "res": "Walk-in",
+        "title": "Shing Kee / Catchick St Local Eats",
+        "tip": "Casual Kennedy Town beef brisket noodles, BBQ pork rice & % Arabica seafront coffee",
+        "place": "Catchick Street, Kennedy Town, Hong Kong"
+      }
+    ]
   },
   {
     "id": "06_dec22_hk_work_westkowloon",
@@ -1222,7 +1309,23 @@
       ]
     },
     "date": "2026-12-22",
-    "end_date": "2026-12-22"
+    "end_date": "2026-12-22",
+    "meals": [
+      {
+        "meal": "LUNCH (MICHELLE)",
+        "res": "Walk-in",
+        "title": "ADD+ at M+ Museum (West Kowloon)",
+        "tip": "Stylish all-day museum dining right inside M+ — char siu, noodles, chicken & western mains",
+        "place": "ADD+, M+ Museum, West Kowloon Cultural District, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in · Cash",
+        "title": "Hing Kee Claypot Rice (Temple St)",
+        "tip": "Sizzling charcoal claypot rice — order Chicken + Chinese Sausage or Minced Beef + Egg!",
+        "place": "Hing Kee Claypot Rice, 15 Temple St, Yau Ma Tei, Hong Kong"
+      }
+    ]
   },
   {
     "id": "07_dec23_hk_work_bridges",
@@ -1404,7 +1507,23 @@
       ]
     },
     "date": "2026-12-23",
-    "end_date": "2026-12-23"
+    "end_date": "2026-12-23",
+    "meals": [
+      {
+        "meal": "LUNCH (MICHELLE)",
+        "res": "Walk-in",
+        "title": "Stanley Plaza / Waterfront Cafes",
+        "tip": "Breezy seaside lunch after Repulse Bay — burgers, chicken, pasta & bakery stops",
+        "place": "Stanley Plaza, Stanley, Hong Kong"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Sister Wah Beef Brisket (Tin Hau) or Joy Hing (Wan Chai)",
+        "tip": "Sister Wah: Michelin Bib Gourmand clear-broth beef brisket noodles (1 stop from CWB) · Joy Hing: farewell BBQ pork",
+        "place": "Sister Wah, 13A Electric Rd, Tin Hau, Hong Kong"
+      }
+    ]
   },
   {
     "id": "08_dec25_tokyo_christmas",
@@ -1595,13 +1714,29 @@
       ]
     },
     "date": "2026-12-25",
-    "end_date": "2026-12-25"
+    "end_date": "2026-12-25",
+    "meals": [
+      {
+        "meal": "LUNCH · PORK KATSU",
+        "res": "Walk-in (15-25m)",
+        "title": "Tonkatsu Maisen Aoyama (Omotesando)",
+        "tip": "Legendary Tokyo Kurobuta pork katsu in a converted 1965 bathhouse! Huge hall seats 5 easily (no early res needed)",
+        "place": "Tonkatsu Maisen Aoyama, 4-8-5 Jingumae, Shibuya, Tokyo, Japan"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Butagumi Shokudo (Roppongi Hills) or Afuri Roppongi",
+        "tip": "Right off Keyakizaka! Heritage pork katsu at Butagumi OR yuzu shio chicken/pork ramen at Afuri (Yakiniku Toraji nearby for wagyu)",
+        "place": "Butagumi Shokudo, Roppongi Hills, Minato, Tokyo, Japan"
+      }
+    ]
   },
   {
     "id": "09_dec26_tokyo_fuji",
     "city": "Tokyo",
     "city_tag": "MT. FUJI · DAY 2",
-    "date_label": "SAT DEC 26 · KAWAGUCHIKO DAY TRIP (4 ADULTS)",
+    "date_label": "SAT DEC 26 · KAWAGUCHIKO DAY TRIP (5 ADULTS)",
     "sunset": "4:38 PM",
     "gimbal_time": "2:00 - 2:30 PM",
     "gimbal_loc": "Oishi Park Lakeside Boardwalk (North Shore):",
@@ -1769,7 +1904,23 @@
       ]
     },
     "date": "2026-12-26",
-    "end_date": "2026-12-26"
+    "end_date": "2026-12-26",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Hoto Fudou (Kawaguchiko Station)",
+        "tip": "Steaming hot Yamanashi miso noodle stew in iron pots (hearty & warming in 5C!) — huge hall handles 5 easily",
+        "place": "Hoto Fudou Ekimae, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "meal": "DINNER · PORK/BEEF KATSU",
+        "res": "Walk-in",
+        "title": "Katsukura (Shinjuku Takashimaya 14F) or Gyukatsu Motomura",
+        "tip": "Katsukura: crispy Kyoto Berkshire pork katsu open till 10 PM, great for 5! Motomura: sizzling hot-stone beef katsu",
+        "place": "Katsukura Shinjuku Takashimaya, 5-24-2 Sendagaya, Shibuya, Tokyo, Japan"
+      }
+    ]
   },
   {
     "id": "10_dec27_tokyo_teamlab_odaiba",
@@ -1836,7 +1987,7 @@
         "dx": -10,
         "dy": -60,
         "time": "8:30 AM",
-        "title": "teamLab Borderless (4 pax)",
+        "title": "teamLab Borderless (5 pax)",
         "tag": "BOOKED 8:30",
         "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0001",
         "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
@@ -1916,7 +2067,23 @@
       ]
     },
     "date": "2026-12-27",
-    "end_date": "2026-12-27"
+    "end_date": "2026-12-27",
+    "meals": [
+      {
+        "meal": "LUNCH · SUSHI & WAGYU",
+        "res": "Walk-in",
+        "title": "Toyosu Senkyaku Banrai (Toyosu Market)",
+        "tip": "Edo-style food hall with fresh nigiri sushi, wagyu beef skewers, tonkatsu & chicken karaage — great for all 5!",
+        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Tokyo Ramen Kokugikan (Aqua City Odaiba)",
+        "tip": "6 famous Japanese ramen shops in one hall (tonkotsu pork & chicken paitan) right by Rainbow Bridge, super easy for 5",
+        "place": "Aqua City Odaiba, Minato, Tokyo, Japan"
+      }
+    ]
   },
   {
     "id": "11_dec28_tokyo_shibuyasky",
@@ -2103,7 +2270,30 @@
       ]
     },
     "date": "2026-12-28",
-    "end_date": "2026-12-28"
+    "end_date": "2026-12-28",
+    "meals": [
+      {
+        "meal": "BREAKFAST",
+        "res": "Morning Ticket",
+        "title": "Benitsuru (Asakusa) or Asakusa Gyukatsu",
+        "tip": "Fluffy souffle pancakes (grab ticket early) OR crispy Asakusa Gyukatsu beef katsu right across from Senso-ji",
+        "place": "Asakusa Gyukatsu, 2-17-10 Kaminarimon, Taito, Tokyo, Japan"
+      },
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in (Go 11:30 AM)",
+        "title": "Mutekiya Ramen (Ikebukuro)",
+        "tip": "Rich, iconic tonkotsu pork chashu ramen — go right before noon to beat the queue",
+        "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
+      },
+      {
+        "meal": "DINNER · SUSHI / YAKITORI",
+        "res": "Walk-in",
+        "title": "Uobei Shibuya (Sushi) or Omoide Yokocho (Shinjuku)",
+        "tip": "Uobei: fun bullet-train conveyor sushi (fast & cheap) · Omoide Yokocho: chicken thigh, tsukune & pork belly skewers (skip offal)",
+        "place": "Uobei Shibuya Dogenzaka, Shibuya, Tokyo, Japan"
+      }
+    ]
   },
   {
     "id": "12_jan04_huangshan_day1",
@@ -2281,7 +2471,23 @@
       ]
     },
     "date": "2027-01-04",
-    "end_date": "2027-01-04"
+    "end_date": "2027-01-04",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Tangkou Town (South Gate Transfer Ctr)",
+        "tip": "Fuel up before Yungu Cable Car — Anhui braised chicken, stir-fried pork with bamboo shoots & rice",
+        "place": "Huangshan South Gate Transfer Center, Tangkou, Huangshan, China"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Hotel Dining",
+        "title": "Huangshan Baiyun Hotel Restaurant",
+        "tip": "Warm summit dinner right at your hotel after sunset — hot soup, braised pork, chicken & stir-fried beef",
+        "place": "Huangshan Baiyun Hotel, Huangshan, Anhui, China"
+      }
+    ]
   },
   {
     "id": "13_jan05_huangshan_day2",
@@ -2450,7 +2656,30 @@
       ]
     },
     "date": "2027-01-05",
-    "end_date": "2027-01-05"
+    "end_date": "2027-01-05",
+    "meals": [
+      {
+        "meal": "BREAKFAST",
+        "res": "Included",
+        "title": "Huangshan Baiyun Hotel Breakfast",
+        "tip": "Included with your room! Warm up right after 6:30 AM Bright Summit sunrise",
+        "place": "Huangshan Baiyun Hotel, Huangshan, Anhui, China"
+      },
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Beihai / Xihai Hotel Summit Cafe",
+        "tip": "Mid-hike hot noodle soup, fried rice & coffee along the ridge trail",
+        "place": "Xihai Hotel, Huangshan, Anhui, China"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Hotel Dining",
+        "title": "Huangshan Baiyun Hotel Restaurant",
+        "tip": "Cozy second night summit dinner — chicken, pork & hot tea",
+        "place": "Huangshan Baiyun Hotel, Huangshan, Anhui, China"
+      }
+    ]
   },
   {
     "id": "14_jan06_hongcun",
@@ -2628,7 +2857,23 @@
       ]
     },
     "date": "2027-01-06",
-    "end_date": "2027-01-07"
+    "end_date": "2027-01-07",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "De Yue Lou (Moon Pond, Hongcun)",
+        "tip": "Iconic lakeside Anhui spot — bamboo-shoot pork, native braised chicken & stir-fried greens",
+        "place": "Moon Pond, Hongcun, Yi County, Huangshan, China"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Ju Shan Tang / Courtyard Kitchen (Near She De Yuan)",
+        "tip": "Home-style Anhui dinner steps from your homestay — braised pork belly, stir-fried beef & egg fried rice",
+        "place": "Hongcun Scenic Area, Yi County, Huangshan, China"
+      }
+    ]
   },
   {
     "id": "15_jan08_wulong",
@@ -2797,7 +3042,30 @@
       ]
     },
     "date": "2027-01-08",
-    "end_date": "2027-01-08"
+    "end_date": "2027-01-08",
+    "meals": [
+      {
+        "meal": "BREAKFAST",
+        "res": "Included",
+        "title": "Niccolo Kitchen Breakfast (Niccolo Chongqing)",
+        "tip": "Included with your stay! Big river-view buffet before 7:30 AM Wulong pickup",
+        "place": "Niccolo Chongqing, Jiangbei, Chongqing, China"
+      },
+      {
+        "meal": "LUNCH",
+        "res": "With Guide",
+        "title": "Wulong Fairy Town Local Sichuan Restaurant",
+        "tip": "Tell your Legend Tour guide: chicken, pork & beef dishes only (no offal/tripe/lamb)",
+        "place": "Wulong Karst Tourist Center, Chongqing, China"
+      },
+      {
+        "meal": "DINNER",
+        "res": "Walk-in",
+        "title": "Chongqing IFS Mall (Attached to Niccolo)",
+        "tip": "Easy upscale dinner right below your hotel after the long Wulong day — Sichuan chicken, beef noodles or Cantonese",
+        "place": "Chongqing IFS, Jiangbei, Chongqing, China"
+      }
+    ]
   },
   {
     "id": "16_jan09_chongqing_cyberpunk",
@@ -2979,6 +3247,22 @@
       ]
     },
     "date": "2027-01-09",
-    "end_date": "2027-01-10"
+    "end_date": "2027-01-10",
+    "meals": [
+      {
+        "meal": "LUNCH",
+        "res": "Walk-in",
+        "title": "Huashi Wanzamian (Chongqing Xiaomian)",
+        "tip": "Famous Chongqing spicy pea & minced-pork noodles right near Jiefangbei / Shibati",
+        "place": "Huashi Wanzamian, Yuzhong, Chongqing, China"
+      },
+      {
+        "meal": "DINNER · HOTPOT (NO OFFAL)",
+        "res": "Walk-in / Queue",
+        "title": "Peijie Hotpot (佩姐老火锅) or Zhou Shixiong",
+        "tip": "Order Yuanyang (half-spicy / half-bone broth) + sliced Angus beef, pork belly, tender chicken & veggies (skip tripe/duck!)",
+        "place": "Peijie Old Hotpot, Jiefangbei, Yuzhong, Chongqing, China"
+      }
+    ]
   }
 ]
