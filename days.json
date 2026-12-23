@@ -1735,8 +1735,171 @@
   {
     "id": "09_dec26_tokyo_fuji",
     "city": "Tokyo",
-    "city_tag": "MT. FUJI · DAY 2",
-    "date_label": "SAT DEC 26 · KAWAGUCHIKO DAY TRIP (5 ADULTS)",
+    "city_tag": "TOKYO · DAY 2",
+    "date_label": "SAT DEC 26 · ASAKUSA, TOYOSU, ODAIBA & HYOKI DINNER",
+    "sunset": "4:34 PM",
+    "gimbal_time": "4:15 - 4:45 PM",
+    "gimbal_loc": "Odaiba Seaside Boardwalk (Rainbow Bridge):",
+    "gimbal_tip": "Wide-open waterfront hyperlapse & smooth tracking as Rainbow Bridge lights up!",
+    "center": [
+      35.665,
+      139.765
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.7148,
+            139.7967
+          ],
+          [
+            35.6456,
+            139.7845
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6456,
+            139.7845
+          ],
+          [
+            35.6298,
+            139.7745
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6298,
+            139.7745
+          ],
+          [
+            35.6619,
+            139.7235
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.7148,
+        "lon": 139.7967,
+        "kind": "photo",
+        "label": "Senso-ji Temple",
+        "dx": -175,
+        "dy": -56,
+        "time": "9:30 AM",
+        "title": "Senso-ji Temple & Asakusa",
+        "tag": "PHOTO SPOT",
+        "tip": "Classic Tokyo morning with Mom & Dad (Aimee lands today!)",
+        "place": "Senso-ji Temple, Asakusa, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6456,
+        "lon": 139.7845,
+        "kind": "food",
+        "label": "Toyosu Senkyaku",
+        "dx": -165,
+        "dy": -58,
+        "time": "12:30 PM",
+        "title": "Toyosu Senkyaku Banrai",
+        "tag": "LUNCH",
+        "tip": "Edo food hall (sushi, wagyu skewers, tonkatsu, karaage)",
+        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.6298,
+        "lon": 139.7745,
+        "kind": "gimbal",
+        "label": "Odaiba Sunset",
+        "dx": -210,
+        "dy": -58,
+        "time": "4:00 PM",
+        "title": "Odaiba Rainbow Bridge",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Sunset 4:34 PM · Waterfront skyline & Unicorn Gundam",
+        "place": "Odaiba Marine Park, Minato, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6619,
+        "lon": 139.7235,
+        "kind": "food",
+        "label": "Kyoto Hyoki 7 PM",
+        "dx": -180,
+        "dy": 22,
+        "time": "7:00 PM",
+        "title": "Kyoto Hyoki Nishiazabu (5 pax)",
+        "tag": "BOOKED 7:00",
+        "tip": "Welcome Aimee! Conf #3S75JH · Private room Pork & Wagyu Shabu-Shabu",
+        "place": "Kyoto Hyoki Nishiazabu, 1-10-6 Nishiazabu, Minato, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Unicorn Gundam Statue (DiverCity)",
+        "near": "Near Stop 4 · +20m",
+        "lat": 35.6244,
+        "lon": 139.7755,
+        "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!",
+        "place": "Unicorn Gundam Statue, Tokyo"
+      },
+      {
+        "title": "Shiba Park / Tokyo Tower Daytime",
+        "near": "Near Stop 2 · +25m",
+        "lat": 35.6586,
+        "lon": 139.7454,
+        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab",
+        "place": "Shiba Park / Tokyo Tower Daytime, Tokyo"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Odaiba Seaside Boardwalk: wide-open sunset hyperlapse/walk with Rainbow Bridge & Tokyo skyline igniting",
+        "Waterfront parallax glide past the Statue of Liberty replica with golden bay reflections",
+        "Blue-hour slow walk tracking Michelle along the lit promenade before dinner"
+      ],
+      "photo_lens": "A1 II + 16mm f/1.8 & 35mm f/1.4 GM",
+      "photo_shots": [
+        "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 fast wide shots of crystal universe & flower rooms while empty",
+        "Azabudai Hills: 16-35mm geometric curves of Heatherwick architecture framing Tokyo Tower"
+      ]
+    },
+    "date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "meals": [
+      {
+        "meal": "LUNCH · SUSHI & WAGYU",
+        "res": "Walk-in",
+        "title": "Toyosu Senkyaku Banrai (Toyosu Market)",
+        "tip": "Edo-style food hall with fresh nigiri sushi, wagyu beef skewers, tonkatsu & chicken karaage",
+        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
+      },
+      {
+        "meal": "DINNER · BOOKED 7:00 PM",
+        "res": "Confirmed #3S75JH",
+        "title": "Kyoto Hyoki Nishiazabu (5 pax · Private Room)",
+        "tip": "Kyoto Dashi Pork & Wagyu Shabu-Shabu (Suimei course, ¥57,750/5, cashless, free cancel through Dec 25)",
+        "place": "Kyoto Hyoki Nishiazabu, 1-10-6 Nishiazabu, Minato, Tokyo, Japan"
+      }
+    ]
+  },
+  {
+    "id": "10_dec27_tokyo_teamlab_odaiba",
+    "city": "Tokyo",
+    "city_tag": "MT. FUJI · DAY 3",
+    "date_label": "SUN DEC 27 · KAWAGUCHIKO DAY TRIP (5 ADULTS)",
     "sunset": "4:38 PM",
     "gimbal_time": "2:00 - 2:30 PM",
     "gimbal_loc": "Oishi Park Lakeside Boardwalk (North Shore):",
@@ -1809,10 +1972,10 @@
         "label": "Kawaguchiko Stn",
         "dx": -175,
         "dy": 28,
-        "time": "9:15 AM",
+        "time": "10:10 AM",
         "title": "Kawaguchiko Station",
-        "tag": "BUS 7:25 AM",
-        "tip": "7:25 AM Busta Shinjuku bus (ref 3483816, 4 pax)",
+        "tag": "BUS 8:25 AM",
+        "tip": "8:25 AM Bus 1105 Car 2 (Seats 01A-01D, 02C) · Ref 3603788 (all 5!)",
         "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
       },
       {
@@ -1823,7 +1986,7 @@
         "label": "Chureito Pagoda",
         "dx": -170,
         "dy": -58,
-        "time": "10:15 AM",
+        "time": "10:45 AM",
         "title": "Chureito Pagoda",
         "tag": "HERO PHOTO",
         "tip": "Iconic red pagoda + snow-capped Mt. Fuji",
@@ -1837,7 +2000,7 @@
         "label": "Honcho St Fuji",
         "dx": -155,
         "dy": 26,
-        "time": "12:00 PM",
+        "time": "12:30 PM",
         "title": "Honcho Street + Lunch",
         "tag": "PHOTO SPOT",
         "tip": "70-200mm telephoto compression + Hoto noodles",
@@ -1851,7 +2014,7 @@
         "label": "Oishi Park Lake",
         "dx": 28,
         "dy": -24,
-        "time": "2:00 PM",
+        "time": "2:30 PM",
         "title": "Oishi Park Promenade",
         "tag": "RS4 GIMBAL 30m",
         "tip": "30-min lakeside gimbal glide + soft serve",
@@ -1868,7 +2031,7 @@
         "time": "6:20 PM",
         "title": "Return Bus to Shinjuku",
         "tag": "BUS BACK",
-        "tip": "Departs 6:20 PM -> arrives Shinjuku 8:05 PM",
+        "tip": "6:20 PM Bus 1124 Car 1 (Seats 02A-02D, 03C) -> Shinjuku 8:05 PM",
         "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
       }
     ],
@@ -1903,8 +2066,8 @@
         "Honcho Street: 70-180mm dramatic telephoto compression making Mt. Fuji look massive behind Japanese street signs"
       ]
     },
-    "date": "2026-12-26",
-    "end_date": "2026-12-26",
+    "date": "2026-12-27",
+    "end_date": "2026-12-27",
     "meals": [
       {
         "meal": "LUNCH",
@@ -1923,173 +2086,10 @@
     ]
   },
   {
-    "id": "10_dec27_tokyo_teamlab_odaiba",
-    "city": "Tokyo",
-    "city_tag": "TOKYO · DAY 3",
-    "date_label": "SUN DEC 27 · TEAMLAB, TOYOSU & ODAIBA SUNSET",
-    "sunset": "4:34 PM",
-    "gimbal_time": "4:15 - 4:45 PM",
-    "gimbal_loc": "Odaiba Seaside Boardwalk (Rainbow Bridge):",
-    "gimbal_tip": "Wide-open waterfront hyperlapse & smooth tracking as Rainbow Bridge lights up!",
-    "center": [
-      35.646,
-      139.766
-    ],
-    "zoom": 13,
-    "segments": [
-      {
-        "type": "walk",
-        "pts": [
-          [
-            35.6612,
-            139.7405
-          ],
-          [
-            35.6606,
-            139.7418
-          ]
-        ]
-      },
-      {
-        "type": "transit",
-        "pts": [
-          [
-            35.6606,
-            139.7418
-          ],
-          [
-            35.6456,
-            139.7845
-          ]
-        ]
-      },
-      {
-        "type": "transit",
-        "pts": [
-          [
-            35.6456,
-            139.7845
-          ],
-          [
-            35.6298,
-            139.7745
-          ]
-        ]
-      }
-    ],
-    "stops": [
-      {
-        "num": 1,
-        "lat": 35.6612,
-        "lon": 139.7405,
-        "kind": "photo",
-        "label": "teamLab 8:30 AM",
-        "dx": -10,
-        "dy": -60,
-        "time": "8:30 AM",
-        "title": "teamLab Borderless (5 pax)",
-        "tag": "BOOKED 8:30",
-        "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0001",
-        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
-      },
-      {
-        "num": 2,
-        "lat": 35.6606,
-        "lon": 139.7418,
-        "kind": "food",
-        "label": "Azabudai Market",
-        "dx": 28,
-        "dy": 14,
-        "time": "11:45 AM",
-        "title": "Azabudai Hills Lunch",
-        "tag": "CAFE / ARCH",
-        "tip": "Heatherwick architecture + gourmet food hall",
-        "place": "Azabudai Hills Market, Minato, Tokyo, Japan"
-      },
-      {
-        "num": 3,
-        "lat": 35.6456,
-        "lon": 139.7845,
-        "kind": "food",
-        "label": "Toyosu Senkyaku",
-        "dx": -165,
-        "dy": -58,
-        "time": "1:45 PM",
-        "title": "Toyosu Senkyaku Banrai",
-        "tag": "NEW 2025 SPOT",
-        "tip": "Edo food hall (wagyu, ramen, seafood) + bay footbath",
-        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
-      },
-      {
-        "num": 4,
-        "lat": 35.6298,
-        "lon": 139.7745,
-        "kind": "gimbal",
-        "label": "Odaiba Sunset",
-        "dx": -230,
-        "dy": -58,
-        "time": "4:15 PM",
-        "title": "Odaiba Rainbow Bridge",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "Sunset 4:34 PM · Skyline & bridge blue hour",
-        "place": "Odaiba Marine Park, Minato, Tokyo, Japan"
-      }
-    ],
-    "optionals": [
-      {
-        "title": "Unicorn Gundam Statue (DiverCity)",
-        "near": "Near Stop 4 · +20m",
-        "lat": 35.6244,
-        "lon": 139.7755,
-        "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!",
-        "place": "Unicorn Gundam Statue, Tokyo"
-      },
-      {
-        "title": "Shiba Park / Tokyo Tower Daytime",
-        "near": "Near Stop 2 · +25m",
-        "lat": 35.6586,
-        "lon": 139.7454,
-        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab",
-        "place": "Shiba Park / Tokyo Tower Daytime, Tokyo"
-      }
-    ],
-    "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
-      "gimbal_shots": [
-        "Odaiba Seaside Boardwalk: wide-open sunset hyperlapse/walk with Rainbow Bridge & Tokyo skyline igniting",
-        "Waterfront parallax glide past the Statue of Liberty replica with golden bay reflections",
-        "Blue-hour slow walk tracking Michelle along the lit promenade before dinner"
-      ],
-      "photo_lens": "A1 II + 16mm f/1.8 & 35mm f/1.4 GM",
-      "photo_shots": [
-        "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 fast wide shots of crystal universe & flower rooms while empty",
-        "Azabudai Hills: 16-35mm geometric curves of Heatherwick architecture framing Tokyo Tower"
-      ]
-    },
-    "date": "2026-12-27",
-    "end_date": "2026-12-27",
-    "meals": [
-      {
-        "meal": "LUNCH · SUSHI & WAGYU",
-        "res": "Walk-in",
-        "title": "Toyosu Senkyaku Banrai (Toyosu Market)",
-        "tip": "Edo-style food hall with fresh nigiri sushi, wagyu beef skewers, tonkatsu & chicken karaage — great for all 5!",
-        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
-      },
-      {
-        "meal": "DINNER · BOOKED 7:00 PM",
-        "res": "Confirmed #DWN29M",
-        "title": "Kyoto Hyoki Nishiazabu (5 pax · Private Room)",
-        "tip": "Kyoto Dashi Pork & Wagyu Shabu-Shabu (Suimei course, ¥57,750/5, cashless, free cancel through Dec 26 · tablecheck.com/en/reservation/DWN29M)",
-        "place": "Kyoto Hyoki Nishiazabu, 1-10-6 Nishiazabu, Minato, Tokyo, Japan"
-      }
-    ]
-  },
-  {
     "id": "11_dec28_tokyo_shibuyasky",
     "city": "Tokyo",
     "city_tag": "TOKYO · DAY 4",
-    "date_label": "MON DEC 28 · ASAKUSA, ANIME & SHIBUYA SKY SUNSET",
+    "date_label": "MON DEC 28 · TEAMLAB 8:30 AM, SHIBUYA SKY & TORAJI",
     "sunset": "4:35 PM",
     "gimbal_time": "6:30 - 7:00 PM",
     "gimbal_loc": "Shibuya Center-Gai -> Omoide Yokocho Alleys:",
@@ -2101,15 +2101,15 @@
     "zoom": 12,
     "segments": [
       {
-        "type": "walk",
+        "type": "transit",
         "pts": [
           [
-            35.7148,
-            139.7967
+            35.6612,
+            139.7405
           ],
           [
-            35.713,
-            139.7928
+            35.6984,
+            139.7731
           ]
         ]
       },
@@ -2169,17 +2169,17 @@
     "stops": [
       {
         "num": 1,
-        "lat": 35.7148,
-        "lon": 139.7967,
+        "lat": 35.6612,
+        "lon": 139.7405,
         "kind": "photo",
-        "label": "Senso-ji 7:30 AM",
-        "dx": -190,
-        "dy": -56,
-        "time": "7:30 AM",
-        "title": "Senso-ji & Benitsuru",
-        "tag": "PHOTO / FOOD",
-        "tip": "Empty temple light + soufflé pancake ticket",
-        "place": "Senso-ji Temple, Asakusa, Tokyo, Japan"
+        "label": "teamLab 8:30 AM",
+        "dx": -10,
+        "dy": -60,
+        "time": "8:30 AM",
+        "title": "teamLab Borderless (5 pax)",
+        "tag": "BOOKED 8:30",
+        "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0002 & AFLNHCHTJJN3",
+        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
       },
       {
         "num": 2,
@@ -2189,7 +2189,7 @@
         "label": "Akihabara",
         "dx": 28,
         "dy": 10,
-        "time": "10:15 AM",
+        "time": "11:15 AM",
         "title": "Akihabara Electric Town",
         "tag": "PHOTO SPOT",
         "tip": "Retro games, anime billboards & Chuo-dori",
@@ -2203,7 +2203,7 @@
         "label": "Ikebukuro",
         "dx": -140,
         "dy": -56,
-        "time": "12:00 PM",
+        "time": "12:30 PM",
         "title": "Ikebukuro & Mutekiya",
         "tag": "Ramen / ANIME",
         "tip": "Mutekiya ramen, Animate & Sunshine City",
@@ -2273,17 +2273,10 @@
     "end_date": "2026-12-28",
     "meals": [
       {
-        "meal": "BREAKFAST",
-        "res": "Morning Ticket",
-        "title": "Benitsuru (Asakusa) or Asakusa Gyukatsu",
-        "tip": "Fluffy souffle pancakes (grab ticket early) OR crispy Asakusa Gyukatsu beef katsu right across from Senso-ji",
-        "place": "Asakusa Gyukatsu, 2-17-10 Kaminarimon, Taito, Tokyo, Japan"
-      },
-      {
-        "meal": "LUNCH",
-        "res": "Walk-in (Go 11:30 AM)",
-        "title": "Mutekiya Ramen (Ikebukuro)",
-        "tip": "Rich, iconic tonkotsu pork chashu ramen — go right before noon to beat the queue",
+        "meal": "LUNCH · RAMEN",
+        "res": "Walk-in",
+        "title": "Azabudai Hills Market or Mutekiya Ramen (Ikebukuro)",
+        "tip": "Quick lunch right after teamLab at Azabudai Hills OR tonkotsu pork ramen at Mutekiya before 3:20 PM Shibuya Sky",
         "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
       },
       {
