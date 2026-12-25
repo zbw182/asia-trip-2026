@@ -1529,7 +1529,7 @@
     "id": "08_dec25_tokyo_christmas",
     "city": "Tokyo",
     "city_tag": "TOKYO · DAY 1 (CHRISTMAS)",
-    "date_label": "FRI DEC 25 · HARAJUKU, TOKYO TOWER & KEYAKIZAKA",
+    "date_label": "FRI DEC 25 · RAINY CHRISTMAS, TOKYO TOWER & KEYAKIZAKA",
     "sunset": "4:33 PM",
     "gimbal_time": "6:00 - 6:30 PM",
     "gimbal_loc": "Roppongi Keyakizaka Christmas Illuminations:",
@@ -1636,7 +1636,7 @@
         "time": "10:45 AM",
         "title": "Meiji Jingu Forest",
         "tag": "PHOTO SPOT",
-        "tip": "Giant torii gates & peaceful cedar forest path",
+        "tip": "Giant torii gates & misty cedar forest (or skip in rain -> Omotesando Hills / Map Camera)",
         "place": "Meiji Jingu, Shibuya, Tokyo, Japan"
       },
       {
@@ -1650,7 +1650,7 @@
         "time": "12:15 PM",
         "title": "Harajuku & I'm Donut?",
         "tag": "VIRAL FOOD",
-        "tip": "Nama donuts + Koffee Mameya in Omotesando",
+        "tip": "Nama donuts + indoor Omotesando Hills / Tokyu Plaza Harakado & Koffee Mameya",
         "place": "I'm donut? Harajuku, Shibuya, Tokyo, Japan"
       },
       {
@@ -1664,7 +1664,7 @@
         "time": "4:00 PM",
         "title": "Zojo-ji & Tokyo Tower",
         "tag": "HERO PHOTO",
-        "tip": "Meet Aimee & Mom · Temple framed w/ red tower!",
+        "tip": "Daniel & Michelle · Rain tapers off late afternoon — wet pavement reflections + red tower! (Indoor backup: Tokyo City View 52F)",
         "place": "Zojo-ji Temple, Minato, Tokyo, Japan"
       },
       {
@@ -1678,26 +1678,34 @@
         "time": "6:00 PM",
         "title": "Roppongi Keyakizaka",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "LAST NIGHT of Christmas illuminations + dinner",
+        "tip": "FINAL NIGHT of Christmas illuminations! Wet streets = mirror reflections · Dinner for 2 (Mom & Dad land 7 PM, Aimee arrives Dec 26)",
         "place": "Roppongi Keyakizaka Dori, Minato, Tokyo, Japan"
       }
     ],
     "optionals": [
       {
-        "title": "Cat Street (Ura-Harajuku)",
-        "near": "Near Stop 3 · +30m",
-        "lat": 35.6675,
-        "lon": 139.7068,
-        "tip": "3m from I'm Donut? — quiet boutique & coffee backstreet to Shibuya",
-        "place": "Cat Street (Ura-Harajuku), Tokyo"
+        "title": "Rainy Backup: Mori Art Museum & Tokyo City View (52F)",
+        "near": "Near Stop 5 · 100% Indoor",
+        "lat": 35.6604,
+        "lon": 139.7292,
+        "tip": "Indoor Roppongi Hills 52F observatory facing Tokyo Tower — great if rain lingers before Keyakizaka lights",
+        "place": "Tokyo City View, Roppongi Hills Mori Tower, Tokyo"
       },
       {
-        "title": "Azabudai Hills Christmas Market",
+        "title": "Rainy Backup: Map Camera & Shinjuku Underground",
+        "near": "Near Stop 1 · 5m walk",
+        "lat": 35.6908,
+        "lon": 139.6968,
+        "tip": "5m walk from Nishitetsu Inn — legendary used camera shop + Yodobashi Camera & dry indoor shopping",
+        "place": "Map Camera, Nishishinjuku, Shinjuku, Tokyo"
+      },
+      {
+        "title": "Azabudai Hills Christmas Market & Mall",
         "near": "Near Stop 4 · +30m",
         "lat": 35.6606,
         "lon": 139.7418,
-        "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls!",
-        "place": "Azabudai Hills Christmas Market, Tokyo"
+        "tip": "8m walk from Tokyo Tower — FINAL NIGHT (Dec 25) for festive stalls + huge dry indoor mall!",
+        "place": "Azabudai Hills, Minato, Tokyo, Japan"
       }
     ],
     "shoot_brief": {
@@ -1726,8 +1734,8 @@
       {
         "meal": "DINNER (FLEXIBLE · LATE ARRIVAL)",
         "res": "Walk-in · Open Late",
-        "title": "Afuri Roppongi (3 pax w/ Aimee) or Shinjuku Late-Night Ramen/Izakaya",
-        "tip": "Mom & Dad land 7 PM (~9-9:30 PM at hotel)! Grab casual dinner w/ Aimee after Keyakizaka OR welcome meal near Shinjuku hotels (Ichiran 24h / Torikizoku / Omoide Yokocho)",
+        "title": "Afuri Roppongi (2 pax) or Shinjuku Late-Night Ramen/Izakaya",
+        "tip": "Just Daniel & Michelle for dinner (Mom & Dad land 7 PM -> ~9-9:30 PM at hotel; Aimee arrives tomorrow Dec 26)! Casual dinner after Keyakizaka OR welcome meal near Shinjuku (Ichiran 24h / Torikizoku / Omoide Yokocho)",
         "place": "Ichiran Shinjuku Central East, Tokyo, Japan"
       }
     ]
