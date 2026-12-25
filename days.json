@@ -1744,14 +1744,14 @@
     "id": "09_dec26_tokyo_fuji",
     "city": "Tokyo",
     "city_tag": "TOKYO · DAY 2",
-    "date_label": "SAT DEC 26 · ASAKUSA, TOYOSU, ODAIBA & HYOKI DINNER",
+    "date_label": "SAT DEC 26 · MEIJI JINGU, TOYOSU, ODAIBA & HYOKI DINNER",
     "sunset": "4:34 PM",
     "gimbal_time": "4:15 - 4:45 PM",
     "gimbal_loc": "Odaiba Seaside Boardwalk (Rainbow Bridge):",
     "gimbal_tip": "Wide-open waterfront hyperlapse & smooth tracking as Rainbow Bridge lights up!",
     "center": [
-      35.665,
-      139.765
+      35.654,
+      139.74
     ],
     "zoom": 12,
     "segments": [
@@ -1759,8 +1759,8 @@
         "type": "transit",
         "pts": [
           [
-            35.7148,
-            139.7967
+            35.6764,
+            139.6993
           ],
           [
             35.6456,
@@ -1798,17 +1798,17 @@
     "stops": [
       {
         "num": 1,
-        "lat": 35.7148,
-        "lon": 139.7967,
+        "lat": 35.6764,
+        "lon": 139.6993,
         "kind": "photo",
-        "label": "Senso-ji Temple",
-        "dx": -175,
-        "dy": -56,
-        "time": "9:30 AM",
-        "title": "Senso-ji Temple & Asakusa",
+        "label": "Meiji Jingu",
+        "dx": -145,
+        "dy": -36,
+        "time": "10:00 AM",
+        "title": "Meiji Jingu Shrine & Forest",
         "tag": "PHOTO SPOT",
-        "tip": "Classic Tokyo morning with Mom & Dad (Aimee lands today!)",
-        "place": "Senso-ji Temple, Asakusa, Tokyo, Japan"
+        "tip": "Giant torii gates, sake barrels & peaceful cedar forest with Mom & Dad (Aimee lands today!)",
+        "place": "Meiji Jingu, Shibuya, Tokyo, Japan"
       },
       {
         "num": 2,
@@ -1855,20 +1855,20 @@
     ],
     "optionals": [
       {
+        "title": "Harajuku, I'm Donut? & Omotesando",
+        "near": "Near Stop 1 · +30m",
+        "lat": 35.6702,
+        "lon": 139.7027,
+        "tip": "Right outside Meiji Jingu south entrance — nama donuts, Koffee Mameya & Tonkatsu Maisen Aoyama",
+        "place": "I'm donut? Harajuku, Shibuya, Tokyo, Japan"
+      },
+      {
         "title": "Unicorn Gundam Statue (DiverCity)",
-        "near": "Near Stop 4 · +20m",
+        "near": "Near Stop 3 · +20m",
         "lat": 35.6244,
         "lon": 139.7755,
         "tip": "6m walk from Odaiba Boardwalk — 20m tall lit Gundam evening show!",
         "place": "Unicorn Gundam Statue, Tokyo"
-      },
-      {
-        "title": "Shiba Park / Tokyo Tower Daytime",
-        "near": "Near Stop 2 · +25m",
-        "lat": 35.6586,
-        "lon": 139.7454,
-        "tip": "6m walk from Azabudai Hills — crisp daytime framing right after teamLab",
-        "place": "Shiba Park / Tokyo Tower Daytime, Tokyo"
       }
     ],
     "shoot_brief": {
@@ -1880,8 +1880,8 @@
       ],
       "photo_lens": "A1 II + 16mm f/1.8 & 35mm f/1.4 GM",
       "photo_shots": [
-        "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 fast wide shots of crystal universe & flower rooms while empty",
-        "Azabudai Hills: 16-35mm geometric curves of Heatherwick architecture framing Tokyo Tower"
+        "Meiji Jingu morning: 35mm f/1.4 GM serene cedar forest paths, giant wooden torii gates & colorful sake barrel wall",
+        "Odaiba sunset: 16mm / 35mm wide framing of Rainbow Bridge & glowing Tokyo skyline across the bay"
       ]
     },
     "date": "2026-12-26",
