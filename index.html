@@ -432,8 +432,6 @@
     <img id="mapImg" alt="Daily route map" />
   </div>
   <div id="briefWrap"></div>
-  <div class="section-title" id="mealsTitle">Meals · Chicken / Pork / Beef / Sushi</div>
-  <div id="mealsList"></div>
   <div class="split-bar" id="splitBar">
     <button class="split-btn all active" data-who="all">All</button>
     <button class="split-btn michelle" data-who="michelle">Michelle Solo</button>
@@ -460,7 +458,7 @@ const KIND_COLORS = {
   solo: "#db2777"
 };
 
-const ASSET_VER = "v7";
+const ASSET_VER = "v8";
 let allDays = [];
 let filtered = [];
 let currentCity = "All";
@@ -601,7 +599,6 @@ function showDay(idx) {
   document.querySelectorAll(".split-btn").forEach(b => b.classList.toggle("active", b.dataset.who === "all"));
 
   renderBrief(d);
-  renderMeals(d);
   renderStops(d);
   renderOptionals(d);
 
