@@ -218,7 +218,21 @@
       ]
     },
     "date": "2026-12-17",
-    "end_date": "2026-12-17"
+    "end_date": "2026-12-17",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini",
+        "70-180mm G2 (TST skyline)"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "02_dec18_hk_work_central",
@@ -439,7 +453,21 @@
       ]
     },
     "date": "2026-12-18",
-    "end_date": "2026-12-18"
+    "end_date": "2026-12-18",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "RS4 Mini",
+        "70-180mm G2 (trams)"
+      ],
+      "leave": [
+        "16mm f/1.8",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "03_dec19_hk_weekend_peak",
@@ -641,7 +669,21 @@
       ]
     },
     "date": "2026-12-19",
-    "end_date": "2026-12-19"
+    "end_date": "2026-12-19",
+    "gear": {
+      "rs4_rating": 9,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "70-180mm G2 (Mong Kok bridge)",
+        "RS4 Mini",
+        "SmallRig RM 40C"
+      ],
+      "leave": [
+        "16-35mm GM II"
+      ]
+    }
   },
   {
     "id": "04_dec20_hk_taio",
@@ -837,7 +879,21 @@
       ]
     },
     "date": "2026-12-20",
-    "end_date": "2026-12-20"
+    "end_date": "2026-12-20",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "WORTH BRINGING",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "70-180mm G2",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16mm f/1.8",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "05_dec21_hk_work_mongkok",
@@ -1034,7 +1090,21 @@
       ]
     },
     "date": "2026-12-21",
-    "end_date": "2026-12-21"
+    "end_date": "2026-12-21",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "WORTH BRINGING",
+      "bring": [
+        "A1 II + 70-180mm G2 (Kennedy Town court!)",
+        "35mm GM",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "06_dec22_hk_work_westkowloon",
@@ -1222,7 +1292,21 @@
       ]
     },
     "date": "2026-12-22",
-    "end_date": "2026-12-22"
+    "end_date": "2026-12-22",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 16-35mm GM II",
+        "35mm GM",
+        "FX5",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "70-180mm G2",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "07_dec23_hk_work_bridges",
@@ -1404,7 +1488,21 @@
       ]
     },
     "date": "2026-12-23",
-    "end_date": "2026-12-23"
+    "end_date": "2026-12-23",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 70-180mm G2",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "35mm GM",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "08_dec25_tokyo_christmas",
@@ -1603,7 +1701,22 @@
       ]
     },
     "date": "2026-12-25",
-    "end_date": "2026-12-25"
+    "end_date": "2026-12-25",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "70-180mm G2 (Tokyo Tower)",
+        "RS4 Mini",
+        "JetMag Mist"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "09_dec26_tokyo_fuji",
@@ -1750,7 +1863,21 @@
       ]
     },
     "date": "2026-12-26",
-    "end_date": "2026-12-26"
+    "end_date": "2026-12-26",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "RS4 Mini (Odaiba sunset)",
+        "JetMag ND"
+      ],
+      "leave": [
+        "70-180mm G2",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "10_dec27_tokyo_teamlab_odaiba",
@@ -1952,7 +2079,23 @@
       ]
     },
     "date": "2026-12-27",
-    "end_date": "2026-12-27"
+    "end_date": "2026-12-27",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "WORTH BRINGING",
+      "bring": [
+        "A1 II + 70-180mm G2 (MUST for Honcho St!)",
+        "16-35mm GM II (or 35mm GM)",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini (Oishi Park glide)",
+        "JetMag ND",
+        "Extra batteries (cold!)"
+      ],
+      "leave": [
+        "SmallRig RM 40C",
+        "DJI Mic 3"
+      ]
+    }
   },
   {
     "id": "11_dec28_tokyo_shibuyasky",
@@ -2139,7 +2282,23 @@
       ]
     },
     "date": "2026-12-28",
-    "end_date": "2026-12-28"
+    "end_date": "2026-12-28",
+    "gear": {
+      "rs4_rating": 2,
+      "rs4_label": "LEAVE AT HOTEL!",
+      "bring": [
+        "A1 II",
+        "16mm f/1.8 G (teamLab low-light!)",
+        "35mm f/1.4 GM",
+        "70-180mm G2 (Shibuya Sky skyline + Fuji)",
+        "FX5 (optional handheld only)"
+      ],
+      "leave": [
+        "RS4 Mini (BANNED at BOTH teamLab & Shibuya Sky!)",
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "12_jan04_huangshan_day1",
@@ -2317,7 +2476,24 @@
       ]
     },
     "date": "2027-01-04",
-    "end_date": "2027-01-04"
+    "end_date": "2027-01-04",
+    "gear": {
+      "rs4_rating": 4,
+      "rs4_label": "LEAVE AT TANGKOU",
+      "bring": [
+        "A1 II",
+        "16-35mm GM II",
+        "70-180mm G2 (MUST for sea-of-clouds peaks!)",
+        "FX5 (handheld optional)",
+        "Extra batteries in warm pocket"
+      ],
+      "leave": [
+        "RS4 Mini (heavy on steep icy stairs!)",
+        "35mm GM",
+        "16mm f/1.8",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "13_jan05_huangshan_day2",
@@ -2486,7 +2662,23 @@
       ]
     },
     "date": "2027-01-05",
-    "end_date": "2027-01-05"
+    "end_date": "2027-01-05",
+    "gear": {
+      "rs4_rating": 3,
+      "rs4_label": "LEAVE AT TANGKOU",
+      "bring": [
+        "A1 II",
+        "16-35mm GM II",
+        "70-180mm G2",
+        "Extra batteries in inside jacket pocket"
+      ],
+      "leave": [
+        "RS4 Mini (full ridge hike + wind)",
+        "FX5 (or handheld only)",
+        "35mm GM",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "14_jan06_hongcun",
@@ -2664,7 +2856,22 @@
       ]
     },
     "date": "2027-01-06",
-    "end_date": "2027-01-07"
+    "end_date": "2027-01-07",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT",
+      "bring": [
+        "A1 II + 35mm f/1.4 GM",
+        "FX5 + 16mm f/1.8 G",
+        "RS4 Mini (flat stone alleys & Moon Pond!)",
+        "JetMag Mist"
+      ],
+      "leave": [
+        "70-180mm G2",
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "15_jan08_wulong",
@@ -2833,7 +3040,21 @@
       ]
     },
     "date": "2027-01-08",
-    "end_date": "2027-01-08"
+    "end_date": "2027-01-08",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "WORTH BRINGING",
+      "bring": [
+        "A1 II + 16-35mm GM II",
+        "FX5 + 16mm f/1.8 G",
+        "RS4 Mini (huge arch reveals; stash in private car!)"
+      ],
+      "leave": [
+        "35mm GM",
+        "70-180mm G2",
+        "SmallRig RM 40C"
+      ]
+    }
   },
   {
     "id": "16_jan09_chongqing_cyberpunk",
@@ -3015,6 +3236,21 @@
       ]
     },
     "date": "2027-01-09",
-    "end_date": "2027-01-10"
+    "end_date": "2027-01-10",
+    "gear": {
+      "rs4_rating": 10,
+      "rs4_label": "MUST-BRING! (10/10)",
+      "bring": [
+        "A1 II + 35mm GM",
+        "70-180mm G2 (8D skyline compression)",
+        "FX5 + 16mm f/1.8 G",
+        "RS4 Mini (#1 video city of trip!)",
+        "SmallRig RM 40C (neon portraits!)",
+        "JetMag Mist"
+      ],
+      "leave": [
+        "16-35mm GM II (16 + 35 primes are faster at night)"
+      ]
+    }
   }
 ]

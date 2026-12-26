@@ -370,6 +370,36 @@
   }
   .brief-list li { margin-bottom: 4px; }
   .brief-list li:last-child { margin-bottom: 0; }
+  .gear-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+  }
+  .gear-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .gear-title { font-size: 11px; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #334155; }
+  .rs4-pill {
+    font-size: 11px;
+    font-weight: 800;
+    border-radius: 999px;
+    padding: 3px 10px;
+  }
+  .rs4-high { background: #f3e8ff; color: #7e22ce; border: 1px solid #d8b4fe; }
+  .rs4-mid  { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+  .rs4-low  { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+  .gear-row { font-size: 12px; line-height: 1.45; margin-bottom: 4px; color: #0f172a; }
+  .gear-row:last-child { margin-bottom: 0; }
+  .gear-k { font-weight: 700; margin-right: 4px; }
+  .gear-k.bring { color: #047857; }
+  .gear-k.leave { color: #64748b; }
   .meal-card {
     background: var(--card);
     border: 1px solid #fed7aa;
@@ -621,12 +651,30 @@ function renderBrief(d) {
   if (!b) { wrap.innerHTML = ""; return; }
   const gItems = (b.gimbal_shots || []).map(x => `<li>${x}</li>`).join("");
   const pItems = (b.photo_shots || []).map(x => `<li>${x}</li>`).join("");
+  let gearHtml = "";
+  if (d.gear) {
+    const r = d.gear.rs4_rating;
+    const cls = r >= 8 ? "rs4-high" : (r >= 6 ? "rs4-mid" : "rs4-low");
+    const bringTxt = (d.gear.bring || []).join(" · ");
+    const leaveTxt = (d.gear.leave || []).join(" · ");
+    gearHtml = `
+      <div class="gear-box">
+        <div class="gear-top">
+          <div class="gear-title">Today's Camera Pack List</div>
+          <div class="rs4-pill ${cls}">RS4 Mini: ${r}/10 · ${d.gear.rs4_label}</div>
+        </div>
+        <div class="gear-row"><span class="gear-k bring">Bring:</span>${bringTxt}</div>
+        <div class="gear-row"><span class="gear-k leave">Leave:</span>${leaveTxt}</div>
+      </div>
+    `;
+  }
   wrap.innerHTML = `
     <div class="brief-card">
       <div class="brief-header">
         <div class="brief-title">Photo &amp; Gimbal Shot Brief</div>
         <div class="brief-pill">RS4 Mini · ${d.gimbal_time}</div>
       </div>
+      ${gearHtml}
       <div class="brief-block gimbal">
         <div class="brief-sub">DJI RS4 Mini · 30-Min Video Shots (${d.gimbal_loc.replace(/:$/, "")})</div>
         <div class="brief-lens">${b.gimbal_lens}</div>
