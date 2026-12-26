@@ -807,14 +807,6 @@ document.querySelectorAll(".split-btn").forEach(btn => {
 document.getElementById("prevBtn").onclick = () => showDay(currentIdx - 1);
 document.getElementById("nextBtn").onclick = () => showDay(currentIdx + 1);
 
-let touchStartX = 0;
-const wrap = document.querySelector(".map-wrap");
-wrap.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, {passive: true});
-wrap.addEventListener("touchend", e => {
-  const dx = e.changedTouches[0].screenX - touchStartX;
-  if (Math.abs(dx) > 50) showDay(dx < 0 ? currentIdx + 1 : currentIdx - 1);
-}, {passive: true});
-
 init();
 </script>
 </body>
