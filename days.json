@@ -2081,20 +2081,20 @@
     "date": "2026-12-27",
     "end_date": "2026-12-27",
     "gear": {
-      "rs4_rating": 7,
-      "rs4_label": "WORTH BRINGING",
+      "rs4_rating": 5,
+      "rs4_label": "OPTIONAL (5/10)",
       "bring": [
-        "A1 II + 70-180mm G2 (MUST for Honcho St!)",
-        "16-35mm GM II (or 35mm GM)",
-        "FX5 + 16mm f/1.8",
-        "RS4 Mini (Oishi Park glide)",
-        "JetMag ND",
-        "Extra batteries (cold!)"
+        "A1 II + 35mm f/1.4 GM (Chureito & family) + 70-180mm G2 (MUST for Honcho St!)",
+        "FX5 + 16mm f/1.8 G (Oishi Park lakeside video)",
+        "Single JetMag ND (bright 10/10 sun)",
+        "Spare NP-SA100 & FZ100 in warm inner pocket"
       ],
       "leave": [
-        "SmallRig RM 40C",
-        "DJI Mic 3"
-      ]
+        "16-35mm GM II (redundant w/ 16+35, saves 547g)",
+        "RS4 Mini (optional: 400 Chureito stairs + packed deck make FX5 Active IS smarter unless you want a dedicated Oishi glide)",
+        "SmallRig RM 40C · DJI Mic 3"
+      ],
+      "dp_tip": "Single JetMag ND only on 16mm (no Mist stacking -> avoids vignette); FX5 ISO 800 + 180-deg shutter in 10/10 AM sun."
     }
   },
   {
@@ -2284,20 +2284,21 @@
     "date": "2026-12-28",
     "end_date": "2026-12-28",
     "gear": {
-      "rs4_rating": 2,
-      "rs4_label": "LEAVE AT HOTEL!",
+      "rs4_rating": 1,
+      "rs4_label": "LEAVE AT HOTEL (1/10)",
       "bring": [
-        "A1 II",
-        "16mm f/1.8 G (teamLab low-light!)",
-        "35mm f/1.4 GM",
-        "70-180mm G2 (Shibuya Sky skyline + Fuji)",
-        "FX5 (optional handheld only)"
+        "A1 II (WITH NECK/WRIST STRAP for Shibuya Sky!)",
+        "16mm f/1.8 G (teamLab dark rooms — f/1.8 is huge!)",
+        "35mm f/1.4 GM (street & family)",
+        "70-180mm G2 (Shibuya Sky sunset Mt. Fuji + Tokyo Tower)",
+        "FX5 (optional handheld only for teamLab 12,800 ISO video)"
       ],
       "leave": [
-        "RS4 Mini (BANNED at BOTH teamLab & Shibuya Sky!)",
-        "16-35mm GM II",
-        "SmallRig RM 40C"
-      ]
+        "RS4 Mini (STRICTLY BANNED at BOTH teamLab & Shibuya Sky!)",
+        "16-35mm GM II (f/2.8 too slow for teamLab)",
+        "SmallRig RM 40C · JetMag ND"
+      ],
+      "dp_tip": "Shibuya Sky forces ALL bags/caps/loose hoods into lockers — only a strapped camera goes on the roof! No filter on 16mm inside teamLab."
     }
   },
   {
@@ -2478,21 +2479,20 @@
     "date": "2027-01-04",
     "end_date": "2027-01-04",
     "gear": {
-      "rs4_rating": 4,
-      "rs4_label": "LEAVE AT TANGKOU",
+      "rs4_rating": 3,
+      "rs4_label": "LEAVE AT TANGKOU (3/10)",
       "bring": [
-        "A1 II",
-        "16-35mm GM II",
-        "70-180mm G2 (MUST for sea-of-clouds peaks!)",
-        "FX5 (handheld optional)",
-        "Extra batteries in warm pocket"
+        "A1 II + 16-35mm f/2.8 GM II (weather-sealed zoom -> zero risky sensor swaps in mist!)",
+        "70-180mm f/2.8 G2 (MUST for sea-of-clouds peak layering)",
+        "Microfiber cloths + zip bag (prevents indoor fogging)",
+        "All spare batteries in warm inner jacket pocket"
       ],
       "leave": [
-        "RS4 Mini (heavy on steep icy stairs!)",
-        "35mm GM",
-        "16mm f/1.8",
-        "SmallRig RM 40C"
-      ]
+        "RS4 Mini (summit wind + steep icy stairs = micro-jitter & dead weight)",
+        "FX5 (A1 II 8.5-stop IBIS 4K60/120p daylight saves ~1 kg climbing to Baiyun!)",
+        "35mm GM · 16mm f/1.8 · SmallRig RM 40C"
+      ],
+      "dp_tip": "Seal camera in a zip bag BEFORE entering heated Baiyun Hotel so cold glass doesn't condense internally. Stash big bags at Tangkou."
     }
   },
   {
@@ -2664,20 +2664,18 @@
     "date": "2027-01-05",
     "end_date": "2027-01-05",
     "gear": {
-      "rs4_rating": 3,
-      "rs4_label": "LEAVE AT TANGKOU",
+      "rs4_rating": 2,
+      "rs4_label": "LEAVE AT TANGKOU (2/10)",
       "bring": [
-        "A1 II",
-        "16-35mm GM II",
-        "70-180mm G2",
-        "Extra batteries in inside jacket pocket"
+        "A1 II + 16-35mm f/2.8 GM II (6:30 AM Bright Summit sunrise)",
+        "70-180mm f/2.8 G2 (90% of your best Huangshan hero frames!)",
+        "JetMag ND (optional slow-shutter clouds)",
+        "Warm spare batteries in inner pocket (-6C dawn!)"
       ],
       "leave": [
-        "RS4 Mini (full ridge hike + wind)",
-        "FX5 (or handheld only)",
-        "35mm GM",
-        "SmallRig RM 40C"
-      ]
+        "RS4 Mini · FX5 · 35mm GM · 16mm f/1.8 · SmallRig RM 40C"
+      ],
+      "dp_tip": "Keep lens hood on as a wind/frost shield; shoot A1 II handheld 4K60/120p for quick ridge clips and save your shoulders for 10 hrs of stairs."
     }
   },
   {
@@ -2858,19 +2856,19 @@
     "date": "2027-01-06",
     "end_date": "2027-01-07",
     "gear": {
-      "rs4_rating": 8,
-      "rs4_label": "BRING IT",
+      "rs4_rating": 9,
+      "rs4_label": "BRING IT (9/10)",
       "bring": [
-        "A1 II + 35mm f/1.4 GM",
-        "FX5 + 16mm f/1.8 G",
-        "RS4 Mini (flat stone alleys & Moon Pond!)",
-        "JetMag Mist"
+        "FX5 + 16mm f/1.8 G on RS4 Mini (flat stone alleys & Moon Pond mirror glides!)",
+        "A1 II + 35mm f/1.4 GM (wooden doors, alleys & blue-hour lantern portraits)",
+        "Single JetMag Black Mist (dreamy lantern halation)"
       ],
       "leave": [
-        "70-180mm G2",
-        "16-35mm GM II",
+        "16-35mm GM II (16 + 35 primes are faster & lighter)",
+        "70-180mm G2 (leave at She De Yuan; only grab 10m for South Lake dawn)",
         "SmallRig RM 40C"
-      ]
+      ],
+      "dp_tip": "Turn Active IS ON (~1.1x) on FX5 + 16mm with JetMag Mist to crop out 16mm corner vignetting; Base ISO 4000 at Moon Pond blue hour."
     }
   },
   {
@@ -3043,17 +3041,17 @@
     "end_date": "2027-01-08",
     "gear": {
       "rs4_rating": 7,
-      "rs4_label": "WORTH BRINGING",
+      "rs4_label": "BRING · STASH IN CAR (7/10)",
       "bring": [
-        "A1 II + 16-35mm GM II",
-        "FX5 + 16mm f/1.8 G",
-        "RS4 Mini (huge arch reveals; stash in private car!)"
+        "FX5 + 16mm f/1.8 G + RS4 Mini (dramatic 200m limestone arch upward reveals!)",
+        "A1 II + 16-35mm f/2.8 GM II (weather-sealed against waterfall spray)",
+        "Microfiber cloth (gorge mist/spray)"
       ],
       "leave": [
-        "35mm GM",
-        "70-180mm G2",
-        "SmallRig RM 40C"
-      ]
+        "35mm f/1.4 GM · 70-180mm G2 (canyon walls are way too tight/tall for tele)",
+        "SmallRig RM 40C · JetMag Mist (natural gorge mist does the work!)"
+      ],
+      "dp_tip": "You have a private Legend Tour car — bring RS4 Mini and leave it in the car if heavy rain/spray hits the gorge floor."
     }
   },
   {
@@ -3241,16 +3239,15 @@
       "rs4_rating": 10,
       "rs4_label": "MUST-BRING! (10/10)",
       "bring": [
-        "A1 II + 35mm GM",
-        "70-180mm G2 (8D skyline compression)",
-        "FX5 + 16mm f/1.8 G",
-        "RS4 Mini (#1 video city of trip!)",
-        "SmallRig RM 40C (neon portraits!)",
-        "JetMag Mist"
+        "FX5 + 16mm f/1.8 G + RS4 Mini (#1 cyberpunk gimbal city of the entire trip!)",
+        "A1 II + 35mm f/1.4 GM (neon street & portraits)",
+        "70-180mm f/2.8 G2 (compressed 8D bridges, Liziba monorail & Hongya Cave)",
+        "SmallRig RM 40C (Hue 4 deg crimson/cyan portraits!) + single JetMag Mist"
       ],
       "leave": [
-        "16-35mm GM II (16 + 35 primes are faster at night)"
-      ]
+        "16-35mm GM II (f/2.8 too slow at night; 16mm f/1.8 + 35mm f/1.4 are 1.3-2 stops faster!)"
+      ],
+      "dp_tip": "FX5 at f/2.0-2.8 + Base ISO 4000/12,800 + Active IS (kills 16mm Mist vignette) + 1/50 (24p) or 1/250 (4K120p). Use IBIS Off/Standard on RS4 Mini."
     }
   }
 ]

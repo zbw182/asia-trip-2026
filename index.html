@@ -400,6 +400,15 @@
   .gear-k { font-weight: 700; margin-right: 4px; }
   .gear-k.bring { color: #047857; }
   .gear-k.leave { color: #64748b; }
+  .gear-k.dptip { color: #7e22ce; }
+  .gear-tip {
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px dashed #cbd5e1;
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: #334155;
+  }
   .meal-card {
     background: var(--card);
     border: 1px solid #fed7aa;
@@ -657,6 +666,7 @@ function renderBrief(d) {
     const cls = r >= 8 ? "rs4-high" : (r >= 6 ? "rs4-mid" : "rs4-low");
     const bringTxt = (d.gear.bring || []).join(" · ");
     const leaveTxt = (d.gear.leave || []).join(" · ");
+    const tipHtml = d.gear.dp_tip ? `<div class="gear-tip"><span class="gear-k dptip">DP Tip:</span>${d.gear.dp_tip}</div>` : "";
     gearHtml = `
       <div class="gear-box">
         <div class="gear-top">
@@ -665,6 +675,7 @@ function renderBrief(d) {
         </div>
         <div class="gear-row"><span class="gear-k bring">Bring:</span>${bringTxt}</div>
         <div class="gear-row"><span class="gear-k leave">Leave:</span>${leaveTxt}</div>
+        ${tipHtml}
       </div>
     `;
   }
