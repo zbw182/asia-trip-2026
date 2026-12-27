@@ -2117,16 +2117,16 @@
     "id": "11_dec28_tokyo_shibuyasky",
     "city": "东京",
     "city_tag": "东京 · 第4天",
-    "date_label": "12月28日 周一 · teamLab、涩谷Sky日落与和牛烧肉",
+    "date_label": "12月28日 周一 · teamLab、明治神宫、涩谷Sky与和牛烧肉",
     "sunset": "4:35 PM",
-    "gimbal_time": "6:30 - 7:00 PM",
-    "gimbal_loc": "涩谷夜景与新宿回忆横丁（禁用稳定器场馆外）",
-    "gimbal_tip": "After Shibuya Sky, deploy RS4 Mini for neon street tracking & steamy yakitori alleys.",
+    "gimbal_time": "稳定器留酒店",
+    "gimbal_loc": "纯手持拍摄日（teamLab 与 Shibuya Sky 均禁用稳定器）",
+    "gimbal_tip": "RS4 Mini 留酒店！teamLab 内可用 FX5 纯手持 16mm f/1.8（ISO 12800），全天主力 A1 II 拍大片。",
     "center": [
-      35.695,
-      139.745
+      35.676,
+      139.718
     ],
-    "zoom": 12,
+    "zoom": 13,
     "segments": [
       {
         "type": "transit",
@@ -2136,21 +2136,21 @@
             139.7405
           ],
           [
-            35.6984,
-            139.7731
+            35.6764,
+            139.6993
           ]
         ]
       },
       {
-        "type": "transit",
+        "type": "walk",
         "pts": [
           [
-            35.713,
-            139.7928
+            35.6764,
+            139.6993
           ],
           [
-            35.6984,
-            139.7731
+            35.6673,
+            139.7107
           ]
         ]
       },
@@ -2158,21 +2158,8 @@
         "type": "transit",
         "pts": [
           [
-            35.6984,
-            139.7731
-          ],
-          [
-            35.7295,
-            139.7109
-          ]
-        ]
-      },
-      {
-        "type": "transit",
-        "pts": [
-          [
-            35.7295,
-            139.7109
+            35.6673,
+            139.7107
           ],
           [
             35.6584,
@@ -2188,8 +2175,8 @@
             139.7022
           ],
           [
-            35.6929,
-            139.6995
+            35.6945,
+            139.7015
           ]
         ]
       }
@@ -2211,44 +2198,44 @@
       },
       {
         "num": 2,
-        "lat": 35.6984,
-        "lon": 139.7731,
+        "lat": 35.6764,
+        "lon": 139.6993,
         "kind": "photo",
-        "label": "Akihabara",
-        "dx": 28,
-        "dy": 10,
+        "label": "明治神宫",
+        "dx": -185,
+        "dy": -52,
         "time": "11:15 AM",
-        "title": "秋叶原电器动漫街",
+        "title": "明治神宫与森林步道",
         "tag": "PHOTO SPOT",
-        "tip": "复古游戏、动漫招牌与中央通",
-        "place": "Akihabara Electric Town, Chiyoda, Tokyo, Japan"
+        "tip": "距麻布台仅15分钟 · 巨大鸟居、清酒墙与静谧雪松林（全家5人！）",
+        "place": "Meiji Jingu Shrine, Shibuya, Tokyo, Japan"
       },
       {
         "num": 3,
-        "lat": 35.7295,
-        "lon": 139.7109,
+        "lat": 35.6673,
+        "lon": 139.7107,
         "kind": "food",
-        "label": "Lunch: Mutekiya",
-        "dx": -140,
-        "dy": -56,
-        "time": "12:30 PM",
-        "title": "午餐：无敌家拉面（池袋）",
+        "label": "午餐：迈泉炸猪排",
+        "dx": 24,
+        "dy": 14,
+        "time": "12:45 PM",
+        "title": "午餐：迈泉炸猪排 青山本店（或原宿）",
         "tag": "LUNCH · WALK-IN",
-        "tip": "招牌浓厚豚骨叉烧拉面 + 逛动漫城（或在麻布台吃午餐）",
-        "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
+        "tip": "传奇黑豚炸猪排（老澡堂改造大厅，5人好坐）+ 表参道 / I'm Donut?",
+        "place": "Tonkatsu Maisen Aoyama, 4-8-5 Jingumae, Shibuya, Tokyo, Japan"
       },
       {
         "num": 4,
         "lat": 35.6584,
         "lon": 139.7022,
         "kind": "photo",
-        "label": "Shibuya Sky 3:20 PM",
+        "label": "Shibuya Sky 3:20",
         "dx": 28,
         "dy": -14,
         "time": "3:20 PM",
         "title": "Shibuya Sky 涩谷天空日落（4人已订）",
         "tag": "BOOKED 3:20",
-        "tip": "15:20入场！务必带护照！包包/稳定器需存柜，相机需挂绳",
+        "tip": "务必带护照+相机挂绳！所有包包存柜，天台看日落与富士山",
         "place": "SHIBUYA SKY, Shibuya Scramble Square, Tokyo, Japan"
       },
       {
@@ -2256,11 +2243,11 @@
         "lat": 35.6945,
         "lon": 139.7015,
         "kind": "food",
-        "label": "Toraji BBQ 7 PM",
+        "label": "Toraji 烧肉 7 PM",
         "dx": -190,
         "dy": -18,
         "time": "7:00 PM",
-        "title": "晚餐：叙叙苑/Toraji 新宿和牛烧肉（5人已订）",
+        "title": "晚餐：Toraji 新宿和牛烧肉（5人已订）",
         "tag": "BOOKED #45442",
         "tip": "19:00 已订桌 #45442！厚切日式和牛烧肉，就在酒店附近",
         "place": "Yakiniku Toraji Shinjuku, Kabukicho, Shinjuku, Tokyo, Japan"
@@ -2268,33 +2255,34 @@
     ],
     "optionals": [
       {
-        "title": "合羽桥道具街",
-        "near": "浅草附近 · +30分钟",
-        "lat": 35.7124,
-        "lon": 139.7888,
-        "tip": "日本厨刀与逼真食物模型一条街",
-        "place": "Kappabashi Kitchen Street, Tokyo"
+        "title": "原宿猫街与表参道",
+        "near": "第2/3站之间 · +30分钟",
+        "lat": 35.6702,
+        "lon": 139.7068,
+        "tip": "明治神宫到迈泉顺路逛潮店、Koffee Mameya 咖啡与甜品",
+        "place": "Cat Street, Harajuku, Shibuya, Tokyo, Japan"
       },
       {
         "title": "涩谷 MEGA 唐吉诃德",
         "near": "第4站步行4分钟",
-        "lat": 35.6602,
-        "lon": 139.6975,
-        "tip": "免税零食、药妆与伴手礼一站购齐",
-        "place": "MEGA Don Quijote Shibuya, Tokyo"
+        "lat": 35.6604,
+        "lon": 139.6967,
+        "tip": "涩谷十字路口旁，免税零食、药妆与伴手礼一站购齐",
+        "place": "MEGA Don Quijote Shibuya, Tokyo, Japan"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_lens": "稳定器留酒店 · 可选 FX5 纯手持 + 16mm f/1.8",
       "gimbal_shots": [
-        "Shibuya Crossing (after Shibuya Sky!): walk right through the center of the scramble in wide 16mm POV",
-        "Center-Gai neon push-in: fast-paced energetic glide past glowing kanji signs & arcade fronts",
-        "Omoide Yokocho: slow intimate low-mode walk through steamy yakitori smoke & red lanterns"
+        "teamLab Borderless（禁用稳定器）：FX5 基准 ISO 12800 + 16mm f/1.8 开 Active 防抖纯手持漫游水晶宇宙与花海",
+        "明治神宫森林步道：阳光穿过参天雪松与巨大木鸟居的手持推进镜头",
+        "涩谷十字路口（下楼后）：霓虹人潮中手持 4K60 穿行片段"
       ],
-      "photo_lens": "A1 II + 35mm GM & 16-35mm GM II",
+      "photo_lens": "A1 II + 16mm f/1.8 G、35mm f/1.4 GM 与 70-180mm G2",
       "photo_shots": [
-        "Senso-ji (7:30 AM): 16-35mm empty Kaminarimon gate & Nakamise-dori before crowds arrive",
-        "Shibuya Sky (3:20 PM — NO gimbal/tripod on roof! Neck-strap camera only): sunset over Shibuya Crossing & Mt. Fuji silhouette"
+        "teamLab（8:30首场人最少！）：16mm f/1.8 超广角拍光影剪影与镜面空间",
+        "明治神宫：35mm f/1.4 经典清酒墙、巨型鸟居与林荫大道",
+        "Shibuya Sky 日落（16:35）：70-180mm G2 长焦压缩富士山剪影与亮灯的东京塔！"
       ]
     },
     "date": "2026-12-28",
