@@ -2116,8 +2116,8 @@
   {
     "id": "11_dec28_tokyo_shibuyasky",
     "city": "东京",
-    "city_tag": "东京 · 第4天",
-    "date_label": "12月28日 周一 · teamLab、明治神宫、涩谷Sky与和牛烧肉",
+    "city_tag": "东京 · 第4天（路线A）",
+    "date_label": "12月28日 (路线A) · teamLab、明治神宫与涩谷Sky",
     "sunset": "4:35 PM",
     "gimbal_time": "稳定器留酒店",
     "gimbal_loc": "纯手持拍摄日（teamLab 与 Shibuya Sky 均禁用稳定器）",
@@ -2282,6 +2282,198 @@
       "photo_shots": [
         "teamLab（8:30首场人最少！）：16mm f/1.8 超广角拍光影剪影与镜面空间",
         "明治神宫：35mm f/1.4 经典清酒墙、巨型鸟居与林荫大道",
+        "Shibuya Sky 日落（16:35）：70-180mm G2 长焦压缩富士山剪影与亮灯的东京塔！"
+      ]
+    },
+    "date": "2026-12-28",
+    "end_date": "2026-12-28",
+    "gear": {
+      "rs4_rating": 1,
+      "rs4_label": "留酒店（1/10）",
+      "bring": [
+        "A1 II（务必装颈带/腕带，Shibuya Sky 硬性规定！）",
+        "16mm f/1.8 G（teamLab 暗光大光圈神器）",
+        "35mm f/1.4 GM（街拍与人像）",
+        "70-180mm G2（涩谷天空拍富士山日落与东京塔）",
+        "FX5（可选纯手持，利用12800基准ISO拍teamLab）"
+      ],
+      "leave": [
+        "RS4 Mini（teamLab 与 Shibuya Sky 均严格禁用稳定器！）",
+        "16-35mm GM II（f/2.8在teamLab太暗）",
+        "SmallRig RM 40C · JetMag ND"
+      ],
+      "dp_tip": "Shibuya Sky 天台禁止带包/帽子/松动镜头盖，只能带挂绳相机！teamLab内不装滤镜。"
+    }
+  },
+  {
+    "id": "11b_dec28_tokyo_akihabara_alt",
+    "city": "东京",
+    "city_tag": "东京 · 第4天（路线B）",
+    "date_label": "12月28日 (路线B) · teamLab、秋叶原、池袋与涩谷Sky",
+    "sunset": "4:35 PM",
+    "gimbal_time": "稳定器留酒店",
+    "gimbal_loc": "纯手持拍摄日（teamLab 与 Shibuya Sky 均禁用稳定器）",
+    "gimbal_tip": "RS4 Mini 留酒店！teamLab 内可用 FX5 纯手持 16mm f/1.8（ISO 12800），全天主力 A1 II 拍大片。",
+    "center": [
+      35.695,
+      139.735
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6612,
+            139.7405
+          ],
+          [
+            35.6984,
+            139.7731
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6984,
+            139.7731
+          ],
+          [
+            35.7295,
+            139.7109
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.7295,
+            139.7109
+          ],
+          [
+            35.6584,
+            139.7022
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6584,
+            139.7022
+          ],
+          [
+            35.6945,
+            139.7015
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.6612,
+        "lon": 139.7405,
+        "kind": "photo",
+        "label": "teamLab 8:30 AM",
+        "dx": -10,
+        "dy": -60,
+        "time": "8:30 AM",
+        "title": "teamLab Borderless 麻布台（5人已订）",
+        "tag": "BOOKED 8:30",
+        "tip": "7:50酒店出发 · 8:30首场入园！确认号 AWRCV3VTKCTJ-0002 & AFLNHCHTJJN3",
+        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6984,
+        "lon": 139.7731,
+        "kind": "photo",
+        "label": "秋叶原电器街",
+        "dx": 24,
+        "dy": 10,
+        "time": "11:15 AM",
+        "title": "秋叶原电器动漫街",
+        "tag": "ANIME / GEAR",
+        "tip": "无线电会馆、Super Potato 复古游戏、友都八喜与动漫招牌",
+        "place": "Akihabara Electric Town, Chiyoda, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.7295,
+        "lon": 139.7109,
+        "kind": "food",
+        "label": "午餐：无敌家拉面",
+        "dx": -155,
+        "dy": -54,
+        "time": "12:30 PM",
+        "title": "午餐：无敌家拉面（池袋）",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "招牌浓厚豚骨叉烧拉面 + Animate 动漫总店 / 太阳城",
+        "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6584,
+        "lon": 139.7022,
+        "kind": "photo",
+        "label": "Shibuya Sky 3:20",
+        "dx": 28,
+        "dy": -14,
+        "time": "3:20 PM",
+        "title": "Shibuya Sky 涩谷天空日落（4人已订）",
+        "tag": "BOOKED 3:20",
+        "tip": "务必带护照+相机挂绳！所有包包存柜，天台看日落与富士山",
+        "place": "SHIBUYA SKY, Shibuya Scramble Square, Tokyo, Japan"
+      },
+      {
+        "num": 5,
+        "lat": 35.6945,
+        "lon": 139.7015,
+        "kind": "food",
+        "label": "Toraji 烧肉 7 PM",
+        "dx": -190,
+        "dy": -18,
+        "time": "7:00 PM",
+        "title": "晚餐：Toraji 新宿和牛烧肉（5人已订）",
+        "tag": "BOOKED #45442",
+        "tip": "19:00 已订桌 #45442！厚切日式和牛烧肉，就在酒店附近",
+        "place": "Yakiniku Toraji Shinjuku, Kabukicho, Shinjuku, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "原宿猫街与表参道",
+        "near": "第2/3站之间 · +30分钟",
+        "lat": 35.6702,
+        "lon": 139.7068,
+        "tip": "明治神宫到迈泉顺路逛潮店、Koffee Mameya 咖啡与甜品",
+        "place": "Cat Street, Harajuku, Shibuya, Tokyo, Japan"
+      },
+      {
+        "title": "涩谷 MEGA 唐吉诃德",
+        "near": "第4站步行4分钟",
+        "lat": 35.6604,
+        "lon": 139.6967,
+        "tip": "涩谷十字路口旁，免税零食、药妆与伴手礼一站购齐",
+        "place": "MEGA Don Quijote Shibuya, Tokyo, Japan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "稳定器留酒店 · 可选 FX5 纯手持 + 16mm f/1.8",
+      "gimbal_shots": [
+        "teamLab Borderless（禁用稳定器）：FX5 基准 ISO 12800 + 16mm f/1.8 开 Active 防抖纯手持漫游水晶宇宙与花海",
+        "明治神宫森林步道：阳光穿过参天雪松与巨大木鸟居的手持推进镜头",
+        "涩谷十字路口（下楼后）：霓虹人潮中手持 4K60 穿行片段"
+      ],
+      "photo_lens": "A1 II + 16mm f/1.8 G、35mm f/1.4 GM 与 70-180mm G2",
+      "photo_shots": [
+        "teamLab（8:30首场人最少！）：16mm f/1.8 超广角拍光影剪影与镜面空间",
+        "秋叶原与池袋：35mm f/1.4 拍密集动漫广告牌、复古游戏厅与街头氛围",
         "Shibuya Sky 日落（16:35）：70-180mm G2 长焦压缩富士山剪影与亮灯的东京塔！"
       ]
     },

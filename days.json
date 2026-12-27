@@ -2116,8 +2116,8 @@
   {
     "id": "11_dec28_tokyo_shibuyasky",
     "city": "Tokyo",
-    "city_tag": "TOKYO · DAY 4",
-    "date_label": "MON DEC 28 · TEAMLAB, MEIJI SHRINE, SHIBUYA SKY & TORAJI",
+    "city_tag": "TOKYO · DAY 4 (ROUTE A)",
+    "date_label": "MON DEC 28 (A) · TEAMLAB, MEIJI SHRINE & SHIBUYA SKY",
     "sunset": "4:35 PM",
     "gimbal_time": "LEAVE RS4 AT HOTEL",
     "gimbal_loc": "Handheld Day (Gimbals banned at teamLab & Shibuya Sky):",
@@ -2283,6 +2283,198 @@
         "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 ultra-wide silhouettes of Michelle & family in empty mirror/lantern rooms",
         "Meiji Jingu Shrine: 35mm f/1.4 iconic sake-barrel wall, giant torii gate & sunlit cedar forest path",
         "Shibuya Sky Sunset (3:20 PM, 4:35 PM sunset): 70-180mm G2 compressed snow-capped Mt. Fuji silhouette & Tokyo Tower glow from the roof!"
+      ]
+    },
+    "date": "2026-12-28",
+    "end_date": "2026-12-28",
+    "gear": {
+      "rs4_rating": 1,
+      "rs4_label": "LEAVE AT HOTEL (1/10)",
+      "bring": [
+        "A1 II (WITH NECK/WRIST STRAP for Shibuya Sky!)",
+        "16mm f/1.8 G (teamLab dark rooms — f/1.8 is huge!)",
+        "35mm f/1.4 GM (street & family)",
+        "70-180mm G2 (Shibuya Sky sunset Mt. Fuji + Tokyo Tower)",
+        "FX5 (optional handheld only for teamLab 12,800 ISO video)"
+      ],
+      "leave": [
+        "RS4 Mini (STRICTLY BANNED at BOTH teamLab & Shibuya Sky!)",
+        "16-35mm GM II (f/2.8 too slow for teamLab)",
+        "SmallRig RM 40C · JetMag ND"
+      ],
+      "dp_tip": "Shibuya Sky forces ALL bags/caps/loose hoods into lockers — only a strapped camera goes on the roof! No filter on 16mm inside teamLab."
+    }
+  },
+  {
+    "id": "11b_dec28_tokyo_akihabara_alt",
+    "city": "Tokyo",
+    "city_tag": "TOKYO · DAY 4 (ROUTE B)",
+    "date_label": "MON DEC 28 (B) · TEAMLAB, AKIHABARA, IKEBUKURO & SHIBUYA SKY",
+    "sunset": "4:35 PM",
+    "gimbal_time": "LEAVE RS4 AT HOTEL",
+    "gimbal_loc": "Handheld Day (Gimbals banned at teamLab & Shibuya Sky):",
+    "gimbal_tip": "Leave RS4 Mini at hotel — shoot FX5 handheld 16mm f/1.8 (12,800 ISO) inside teamLab & A1 II stills all day.",
+    "center": [
+      35.695,
+      139.735
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6612,
+            139.7405
+          ],
+          [
+            35.6984,
+            139.7731
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6984,
+            139.7731
+          ],
+          [
+            35.7295,
+            139.7109
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.7295,
+            139.7109
+          ],
+          [
+            35.6584,
+            139.7022
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6584,
+            139.7022
+          ],
+          [
+            35.6945,
+            139.7015
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.6612,
+        "lon": 139.7405,
+        "kind": "photo",
+        "label": "teamLab 8:30 AM",
+        "dx": -10,
+        "dy": -60,
+        "time": "8:30 AM",
+        "title": "teamLab Borderless (5 pax)",
+        "tag": "BOOKED 8:30",
+        "tip": "Leave hotel 7:50 AM · Ref AWRCV3VTKCTJ-0002 & AFLNHCHTJJN3",
+        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6984,
+        "lon": 139.7731,
+        "kind": "photo",
+        "label": "Akihabara",
+        "dx": 24,
+        "dy": 10,
+        "time": "11:15 AM",
+        "title": "Akihabara Electric Town",
+        "tag": "ANIME / GEAR",
+        "tip": "Radio Kaikan, Super Potato, Yodobashi-Akiba & anime billboards",
+        "place": "Akihabara Electric Town, Chiyoda, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.7295,
+        "lon": 139.7109,
+        "kind": "food",
+        "label": "Lunch: Mutekiya",
+        "dx": -155,
+        "dy": -54,
+        "time": "12:30 PM",
+        "title": "Lunch: Mutekiya Ramen (Ikebukuro)",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "Rich tonkotsu pork chashu ramen + Animate / Sunshine City",
+        "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6584,
+        "lon": 139.7022,
+        "kind": "photo",
+        "label": "Shibuya Sky 3:20 PM",
+        "dx": 28,
+        "dy": -14,
+        "time": "3:20 PM",
+        "title": "Shibuya Sky Sunset (4 pax)",
+        "tag": "BOOKED 3:20",
+        "tip": "BRING PASSPORTS + camera neck/wrist strap! Lockers for all bags",
+        "place": "SHIBUYA SKY, Shibuya Scramble Square, Tokyo, Japan"
+      },
+      {
+        "num": 5,
+        "lat": 35.6945,
+        "lon": 139.7015,
+        "kind": "food",
+        "label": "Toraji BBQ 7 PM",
+        "dx": -190,
+        "dy": -18,
+        "time": "7:00 PM",
+        "title": "Dinner: Yakiniku Toraji Shinjuku (5 pax)",
+        "tag": "BOOKED #45442",
+        "tip": "Confirmed table for 5! Thick-cut Japanese Wagyu BBQ right near your hotels",
+        "place": "Yakiniku Toraji Shinjuku, Kabukicho, Shinjuku, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Takeshita St & Cat Street (Harajuku)",
+        "near": "Near Stop 2/3 · +30m",
+        "lat": 35.6702,
+        "lon": 139.7068,
+        "tip": "Right between Meiji Jingu & Maisen — trendy boutiques, Koffee Mameya & street snacks",
+        "place": "Cat Street, Harajuku, Shibuya, Tokyo, Japan"
+      },
+      {
+        "title": "MEGA Don Quijote Shibuya",
+        "near": "Near Stop 4 · +30m",
+        "lat": 35.6604,
+        "lon": 139.6967,
+        "tip": "4m from Shibuya Crossing — tax-free Japanese snacks & souvenirs before Shinjuku dinner",
+        "place": "MEGA Don Quijote Shibuya, Tokyo, Japan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "LEAVE RS4 MINI AT HOTEL · Optional FX5 Handheld + 16mm f/1.8",
+      "gimbal_shots": [
+        "teamLab Borderless (handheld, NO gimbal allowed): FX5 Base ISO 12,800 + 16mm f/1.8 Active IS slow walks through Crystal Universe & Flower rooms",
+        "Meiji Jingu cedar forest: slow handheld walk under towering wooden torii gates in dappled morning light",
+        "Shibuya Crossing (after Shibuya Sky): quick handheld 4K60 clip crossing in neon crowd before heading to Shinjuku"
+      ],
+      "photo_lens": "A1 II + 16mm f/1.8 G, 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "teamLab Borderless (8:30 AM first slot!): 16mm f/1.8 ultra-wide silhouettes in empty mirror/lantern rooms",
+        "Akihabara & Ikebukuro: 35mm f/1.4 GM dense anime billboards, retro game arcades & Chuo-dori street frames",
+        "Shibuya Sky Sunset (3:20 PM, 4:35 PM sunset): 70-180mm G2 compressed snow-capped Mt. Fuji silhouette & Tokyo Tower glow!"
       ]
     },
     "date": "2026-12-28",

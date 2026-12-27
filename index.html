@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
 <meta name="theme-color" content="#ffffff" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -479,6 +479,73 @@
     border-radius: 999px;
     padding: 2px 8px;
   }
+  .map-wrap {
+    position: relative;
+    cursor: zoom-in;
+  }
+  .zoom-hint {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    z-index: 4;
+    background: rgba(17, 24, 39, 0.78);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    backdrop-filter: blur(6px);
+    pointer-events: none;
+  }
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.94);
+    flex-direction: column;
+  }
+  .lightbox.open { display: flex; }
+  .lb-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: rgba(15, 23, 42, 0.9);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    gap: 10px;
+  }
+  .lb-btn {
+    background: rgba(255,255,255,0.14);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lb-body {
+    flex: 1;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 12px;
+    touch-action: pan-x pan-y pinch-zoom;
+  }
+  .lb-body img {
+    width: 100%;
+    max-width: 1080px;
+    height: auto;
+    border-radius: 10px;
+    transition: width 0.2s ease;
+  }
+  .lb-body img.zoomed {
+    width: 190%;
+    max-width: none;
+  }
 </style>
 </head>
 <body>
@@ -501,9 +568,10 @@
     <a class="btn btn-primary" id="downloadBtn" download>Save PNG</a>
     <button class="btn" id="nextBtn">Next &rarr;</button>
   </div>
-  <div class="map-wrap">
+  <div class="map-wrap" id="mapWrap">
     <div class="map-loader" id="mapLoader">Loading map...</div>
     <img id="mapImg" alt="Daily route map" />
+    <div class="zoom-hint" id="zoomHint">Tap to enlarge</div>
   </div>
   <div class="split-bar" id="splitBar">
     <button class="split-btn all active" data-who="all">All</button>
@@ -521,6 +589,16 @@
   <div id="briefWrap"></div>
 </main>
 
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lb-bar">
+    <button type="button" class="lb-btn" id="lbZoomBtn">Zoom 2x</button>
+    <button type="button" class="lb-btn" id="lbCloseBtn">Close ✕</button>
+  </div>
+  <div class="lb-body" id="lbBody">
+    <img id="lbImg" alt="Enlarged route map" />
+  </div>
+</div>
+
 <script>
 const KIND_COLORS = {
   start: "#0284c7",
@@ -532,10 +610,14 @@ const KIND_COLORS = {
   solo: "#db2777"
 };
 
-const ASSET_VER = "v9";
+const ASSET_VER = "v10";
 const I18N = {
   en: {
     toggle: "中文",
+    zoomHint: "Tap to enlarge",
+    zoomIn: "Zoom 2x",
+    zoomOut: "Fit 1x",
+    close: "Close ✕",
     title: "Asia Trip 2026",
     sub: "Daniel & Michelle · Daily Routes, Photo Spots & RS4 Mini",
     all: "All",
@@ -561,6 +643,10 @@ const I18N = {
   },
   zh: {
     toggle: "EN",
+    zoomHint: "点击放大地图",
+    zoomIn: "放大 2x",
+    zoomOut: "还原 1x",
+    close: "关闭 ✕",
     title: "2026 亚洲之旅",
     sub: "Daniel & Michelle · 每日路线、摄影机位与 RS4 Mini",
     all: "全部",
@@ -671,6 +757,10 @@ function applyChrome() {
   document.getElementById("mapLoader").textContent = t.loading;
   document.getElementById("itinTitle").textContent = t.itin;
   document.getElementById("optTitle").textContent = t.opt;
+  document.getElementById("zoomHint").textContent = t.zoomHint;
+  document.getElementById("lbCloseBtn").textContent = t.close;
+  const lbImg = document.getElementById("lbImg");
+  document.getElementById("lbZoomBtn").textContent = (lbImg && lbImg.classList.contains("zoomed")) ? t.zoomOut : t.zoomIn;
 }
 
 function saveLangPref(lang) {
@@ -734,6 +824,32 @@ async function init() {
   document.getElementById("langToggle").addEventListener("click", () => {
     const curId = filtered[currentIdx] ? filtered[currentIdx].id : null;
     loadLang(currentLang === "en" ? "zh" : "en", curId);
+  });
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const lbZoomBtn = document.getElementById("lbZoomBtn");
+  document.getElementById("mapWrap").addEventListener("click", () => {
+    const src = document.getElementById("mapImg").src;
+    if (!src) return;
+    lbImg.src = src;
+    lbImg.classList.remove("zoomed");
+    lbZoomBtn.textContent = I18N[currentLang].zoomIn;
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  });
+  function closeLb() {
+    lb.classList.remove("open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+  document.getElementById("lbCloseBtn").addEventListener("click", closeLb);
+  lbZoomBtn.addEventListener("click", () => {
+    const z = lbImg.classList.toggle("zoomed");
+    lbZoomBtn.textContent = z ? I18N[currentLang].zoomOut : I18N[currentLang].zoomIn;
+  });
+  document.getElementById("lbBody").addEventListener("click", (e) => {
+    if (e.target.id === "lbBody") closeLb();
   });
   await loadLang(saved, null);
 }
