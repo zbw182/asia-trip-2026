@@ -7,8 +7,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <title>Asia Trip 2026 — Daily Maps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700&display=swap" rel="stylesheet" />
 <style>
   :root {
+    --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
     --bg: #fafafa;
     --surface: #ffffff;
     --border: #e5e7eb;
@@ -25,12 +29,38 @@
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+    font-family: var(--font-body);
     background: var(--bg);
     color: var(--text);
     padding-bottom: 56px;
     -webkit-font-smoothing: antialiased;
   }
+  body[data-font="serif"] {
+    --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  }
+  body[data-font="mono"] {
+    --font-body: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  button { font-family: inherit; }
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .font-toggle {
+    flex: 0 0 auto;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .font-toggle:active { background: #f3f4f6; }
   header {
     position: sticky;
     top: 0;
@@ -453,8 +483,13 @@
 </head>
 <body>
 <header>
-  <h1>Asia Trip 2026</h1>
-  <div class="subtitle">Daniel &amp; Michelle · Daily Routes, Photo Spots &amp; RS4 Mini</div>
+  <div class="header-top">
+    <div>
+      <h1>Asia Trip 2026</h1>
+      <div class="subtitle">Daniel &amp; Michelle · Daily Routes, Photo Spots &amp; RS4 Mini</div>
+    </div>
+    <button type="button" class="font-toggle" id="fontToggle" aria-label="Change font">Aa · Sans</button>
+  </div>
   <div class="city-tabs" id="cityTabs"></div>
 </header>
 
@@ -498,6 +533,29 @@ const KIND_COLORS = {
 };
 
 const ASSET_VER = "v8";
+const FONTS = [
+  { id: "sans", label: "Aa · Sans" },
+  { id: "serif", label: "Aa · Serif" },
+  { id: "mono", label: "Aa · Mono" }
+];
+let fontIdx = 0;
+function applyFont(idx) {
+  fontIdx = ((idx % FONTS.length) + FONTS.length) % FONTS.length;
+  const f = FONTS[fontIdx];
+  document.body.setAttribute("data-font", f.id);
+  const btn = document.getElementById("fontToggle");
+  if (btn) btn.textContent = f.label;
+  try { localStorage.setItem("asia_trip_font", f.id); } catch (e) {}
+}
+(function initFont() {
+  try {
+    const saved = localStorage.getItem("asia_trip_font");
+    const i = FONTS.findIndex(f => f.id === saved);
+    applyFont(i >= 0 ? i : 0);
+  } catch (e) { applyFont(0); }
+  const btn = document.getElementById("fontToggle");
+  if (btn) btn.addEventListener("click", () => applyFont(fontIdx + 1));
+})();
 let allDays = [];
 let filtered = [];
 let currentCity = "All";
