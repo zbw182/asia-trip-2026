@@ -2049,20 +2049,36 @@
     ],
     "optionals": [
       {
+        "title": "Mt. Fuji Panoramic Ropeway (Kachi Kachi Yama)",
+        "near": "Lakeshore · 10m walk from Station",
+        "lat": 35.5042,
+        "lon": 138.7717,
+        "tip": "3-min cable car up Mt. Tenjo for sweeping elevated views of Mt. Fuji & Lake Kawaguchiko (easy for 5 adults)",
+        "place": "Mt. Fuji Panoramic Ropeway, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "title": "Kubota Itchiku Art Museum & Gardens",
+        "near": "Near Stop 5 (Oishi Park) · 5m drive",
+        "lat": 35.5293,
+        "lon": 138.758,
+        "tip": "Serene forested kimono art museum, coral-limestone architecture & teahouse — top warm indoor backup if chilly",
+        "place": "Itchiku Kubota Art Museum, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "title": "Lake Kawaguchiko Sightseeing Boat (Appare)",
+        "near": "Lakeshore Pier · next to Ropeway",
+        "lat": 35.5036,
+        "lon": 138.7707,
+        "tip": "20-min open-deck cruise on Lake Kawaguchiko with crisp unobstructed Mt. Fuji water reflections",
+        "place": "Lake Kawaguchiko Pleasure Boat Appare, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
         "title": "Dinner Backup (Shinjuku): Gyukatsu Motomura / Tonkatsu Wako",
         "near": "After 8:05 PM bus · Shinjuku",
         "lat": 35.6915,
         "lon": 139.7012,
-        "tip": "If you skip Kawaguchiko dinner — sizzling hot-stone beef katsu or crispy pork katsu back in Shinjuku",
+        "tip": "If you skip Kawaguchiko dinner — sizzling hot-stone beef katsu or crispy pork katsu back in Shinjuku (or Ramen Hachiyo near station)",
         "place": "Gyukatsu Motomura Shinjuku, Tokyo, Japan"
-      },
-      {
-        "title": "Fuji Tempura Idaten / Ramen Hachiyo (Kawaguchiko Alts)",
-        "near": "Near Stop 6 · 4m walk",
-        "lat": 35.4998,
-        "lon": 138.7652,
-        "tip": "Alt Kawaguchiko dinners: crispy Mt. Fuji tendon bowls (Idaten) or rich chicken paitan ramen (Hachiyo)",
-        "place": "Fuji Tempura Idaten, Fujikawaguchiko, Yamanashi, Japan"
       }
     ],
     "shoot_brief": {
