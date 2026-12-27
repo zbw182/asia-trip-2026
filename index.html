@@ -485,10 +485,10 @@
 <header>
   <div class="header-top">
     <div>
-      <h1>Asia Trip 2026</h1>
-      <div class="subtitle">Daniel &amp; Michelle · Daily Routes, Photo Spots &amp; RS4 Mini</div>
+      <h1 id="siteTitle">Asia Trip 2026</h1>
+      <div class="subtitle" id="siteSub">Daniel &amp; Michelle · Daily Routes, Photo Spots &amp; RS4 Mini</div>
     </div>
-    <button type="button" class="font-toggle" id="fontToggle" aria-label="Change font">Aa · Sans</button>
+    <button type="button" class="font-toggle" id="langToggle" aria-label="Switch language">中文</button>
   </div>
   <div class="city-tabs" id="cityTabs"></div>
 </header>
@@ -514,7 +514,7 @@
   <div class="full-route-bar">
     <a class="full-route-btn" id="fullRouteBtn" target="_blank" rel="noopener">Open Full Day Route in Google Maps &rarr;</a>
   </div>
-  <div class="section-title">Itinerary &amp; Directions</div>
+  <div class="section-title" id="itinTitle">Itinerary &amp; Directions</div>
   <div id="stopsList"></div>
   <div class="section-title" id="optTitle">Optional (If You Have Extra Time)</div>
   <div id="optList"></div>
@@ -533,29 +533,60 @@ const KIND_COLORS = {
 };
 
 const ASSET_VER = "v8";
-const FONTS = [
-  { id: "sans", label: "Aa · Sans" },
-  { id: "serif", label: "Aa · Serif" },
-  { id: "mono", label: "Aa · Mono" }
-];
-let fontIdx = 0;
-function applyFont(idx) {
-  fontIdx = ((idx % FONTS.length) + FONTS.length) % FONTS.length;
-  const f = FONTS[fontIdx];
-  document.body.setAttribute("data-font", f.id);
-  const btn = document.getElementById("fontToggle");
-  if (btn) btn.textContent = f.label;
-  try { localStorage.setItem("asia_trip_font", f.id); } catch (e) {}
-}
-(function initFont() {
-  try {
-    const saved = localStorage.getItem("asia_trip_font");
-    const i = FONTS.findIndex(f => f.id === saved);
-    applyFont(i >= 0 ? i : 0);
-  } catch (e) { applyFont(0); }
-  const btn = document.getElementById("fontToggle");
-  if (btn) btn.addEventListener("click", () => applyFont(fontIdx + 1));
-})();
+const I18N = {
+  en: {
+    toggle: "中文",
+    title: "Asia Trip 2026",
+    sub: "Daniel & Michelle · Daily Routes, Photo Spots & RS4 Mini",
+    all: "All",
+    prev: "← Prev",
+    save: "Save PNG",
+    next: "Next →",
+    loading: "Loading map...",
+    itin: "Itinerary & Directions",
+    opt: "Optional (If You Have Extra Time)",
+    maps: "Maps",
+    walk: "Walk",
+    transit: "Transit",
+    today: "· TODAY",
+    briefTitle: "Photo & Gimbal Shot Brief",
+    packTitle: "Today's Camera Pack List",
+    bring: "Bring:",
+    leave: "Leave:",
+    dptip: "DP Tip:",
+    gimbalSub: "DJI RS4 Mini · 30-Min Video Shots",
+    photoSub: "Sony A1 II · Hero Stills Shots",
+    routeLabels: { all: "Full Day", michelle: "Michelle Solo", daniel: "Daniel Work", together: "Together Evening" },
+    routeFmt: lbl => `Open ${lbl} Route in Google Maps ->`
+  },
+  zh: {
+    toggle: "EN",
+    title: "2026 亚洲之旅",
+    sub: "Daniel & Michelle · 每日路线、摄影机位与 RS4 Mini",
+    all: "全部",
+    prev: "← 上一天",
+    save: "保存地图",
+    next: "下一天 →",
+    loading: "地图加载中...",
+    itin: "行程与导航",
+    opt: "可选景点（时间充裕时）",
+    maps: "导航",
+    walk: "步行",
+    transit: "公交/地铁",
+    today: "· 今天",
+    briefTitle: "摄影与稳定器拍摄指南",
+    packTitle: "今日器材清单",
+    bring: "携带：",
+    leave: "留酒店：",
+    dptip: "摄影提示：",
+    gimbalSub: "DJI RS4 Mini · 30分钟视频运镜",
+    photoSub: "Sony A1 II · 必拍静态机位",
+    routeLabels: { all: "当天完整", michelle: "Michelle 独自", daniel: "Daniel 办公", together: "傍晚合体" },
+    routeFmt: lbl => `在 Google Maps 打开${lbl}路线 →`
+  }
+};
+let currentLang = "en";
+const daysCache = {};
 let allDays = [];
 let filtered = [];
 let currentCity = "All";
@@ -628,29 +659,65 @@ function findTodayIndex(list) {
   return 0;
 }
 
-async function init() {
-  const res = await fetch("days.json?v=" + Date.now());
-  allDays = await res.json();
-  const cities = ["All", ...new Set(allDays.map(d => d.city))];
+function applyChrome() {
+  const t = I18N[currentLang];
+  document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
+  document.getElementById("langToggle").textContent = t.toggle;
+  document.getElementById("siteTitle").textContent = t.title;
+  document.getElementById("siteSub").textContent = t.sub;
+  document.getElementById("prevBtn").textContent = t.prev;
+  document.getElementById("downloadBtn").textContent = t.save;
+  document.getElementById("nextBtn").textContent = t.next;
+  document.getElementById("mapLoader").textContent = t.loading;
+  document.getElementById("itinTitle").textContent = t.itin;
+  document.getElementById("optTitle").textContent = t.opt;
+}
+
+async function loadLang(lang, keepDayId) {
+  currentLang = lang === "zh" ? "zh" : "en";
+  try { localStorage.setItem("asia_trip_lang", currentLang); } catch (e) {}
+  applyChrome();
+  const file = currentLang === "zh" ? "days_zh.json" : "days.json";
+  if (!daysCache[currentLang]) {
+    const res = await fetch(file + "?v=" + Date.now());
+    daysCache[currentLang] = await res.json();
+  }
+  allDays = daysCache[currentLang];
+  const t = I18N[currentLang];
+  const cities = [t.all, ...new Set(allDays.map(d => d.city))];
   const tabsEl = document.getElementById("cityTabs");
+  tabsEl.innerHTML = "";
+  currentCity = t.all;
   cities.forEach(c => {
     const b = document.createElement("button");
-    b.className = "tab" + (c === "All" ? " active" : "");
+    b.className = "tab" + (c === t.all ? " active" : "");
     b.textContent = c;
     b.onclick = () => selectCity(c);
     tabsEl.appendChild(b);
   });
   filtered = allDays;
-  const startIdx = findTodayIndex(filtered);
+  let startIdx = keepDayId ? filtered.findIndex(d => d.id === keepDayId) : -1;
+  if (startIdx === -1) startIdx = findTodayIndex(filtered);
   currentIdx = startIdx;
   renderStrip();
   showDay(startIdx);
 }
 
+async function init() {
+  let saved = "en";
+  try { saved = localStorage.getItem("asia_trip_lang") || "en"; } catch (e) {}
+  document.getElementById("langToggle").addEventListener("click", () => {
+    const curId = filtered[currentIdx] ? filtered[currentIdx].id : null;
+    loadLang(currentLang === "en" ? "zh" : "en", curId);
+  });
+  await loadLang(saved, null);
+}
+
 function selectCity(city) {
   currentCity = city;
-  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.textContent === city));
-  filtered = city === "All" ? allDays : allDays.filter(d => d.city === city);
+  const t = I18N[currentLang];
+  document.querySelectorAll(".tab").forEach(tab => tab.classList.toggle("active", tab.textContent === city));
+  filtered = city === t.all ? allDays : allDays.filter(d => d.city === city);
   const today = getTripTodayISO();
   const todayInCity = filtered.findIndex(d => d.date && today >= d.date && today <= (d.end_date || d.date));
   currentIdx = todayInCity !== -1 ? todayInCity : 0;
@@ -662,13 +729,14 @@ function renderStrip() {
   const strip = document.getElementById("dayStrip");
   strip.innerHTML = "";
   const today = getTripTodayISO();
+  const t = I18N[currentLang];
   filtered.forEach((d, idx) => {
     const el = document.createElement("button");
     el.type = "button";
     const isToday = d.date && today >= d.date && today <= (d.end_date || d.date);
     el.className = "day-pill" + (idx === currentIdx ? " active" : "");
     const shortDate = d.date_label.split(" · ")[0];
-    const todayTag = isToday ? ' <span style="color:#0284c7">· TODAY</span>' : "";
+    const todayTag = isToday ? ` <span style="color:#0284c7">${t.today}</span>` : "";
     el.innerHTML = `<div class="dp-date">${shortDate}${todayTag}</div><div class="dp-city">${d.city_tag.replace("HONG KONG", "HK").replace(" (WORKDAY)", "").replace(" (WEEKEND)", "")}</div>`;
     el.addEventListener("click", () => showDay(idx));
     strip.appendChild(el);
@@ -715,6 +783,7 @@ function showDay(idx) {
 function renderBrief(d) {
   const wrap = document.getElementById("briefWrap");
   const b = d.shoot_brief;
+  const t = I18N[currentLang];
   if (!b) { wrap.innerHTML = ""; return; }
   const gItems = (b.gimbal_shots || []).map(x => `<li>${x}</li>`).join("");
   const pItems = (b.photo_shots || []).map(x => `<li>${x}</li>`).join("");
@@ -724,15 +793,15 @@ function renderBrief(d) {
     const cls = r >= 8 ? "rs4-high" : (r >= 6 ? "rs4-mid" : "rs4-low");
     const bringTxt = (d.gear.bring || []).join(" · ");
     const leaveTxt = (d.gear.leave || []).join(" · ");
-    const tipHtml = d.gear.dp_tip ? `<div class="gear-tip"><span class="gear-k dptip">DP Tip:</span>${d.gear.dp_tip}</div>` : "";
+    const tipHtml = d.gear.dp_tip ? `<div class="gear-tip"><span class="gear-k dptip">${t.dptip}</span>${d.gear.dp_tip}</div>` : "";
     gearHtml = `
       <div class="gear-box">
         <div class="gear-top">
-          <div class="gear-title">Today's Camera Pack List</div>
+          <div class="gear-title">${t.packTitle}</div>
           <div class="rs4-pill ${cls}">RS4 Mini: ${r}/10 · ${d.gear.rs4_label}</div>
         </div>
-        <div class="gear-row"><span class="gear-k bring">Bring:</span>${bringTxt}</div>
-        <div class="gear-row"><span class="gear-k leave">Leave:</span>${leaveTxt}</div>
+        <div class="gear-row"><span class="gear-k bring">${t.bring}</span>${bringTxt}</div>
+        <div class="gear-row"><span class="gear-k leave">${t.leave}</span>${leaveTxt}</div>
         ${tipHtml}
       </div>
     `;
@@ -740,17 +809,17 @@ function renderBrief(d) {
   wrap.innerHTML = `
     <div class="brief-card">
       <div class="brief-header">
-        <div class="brief-title">Photo &amp; Gimbal Shot Brief</div>
+        <div class="brief-title">${t.briefTitle}</div>
         <div class="brief-pill">RS4 Mini · ${d.gimbal_time}</div>
       </div>
       ${gearHtml}
       <div class="brief-block gimbal">
-        <div class="brief-sub">DJI RS4 Mini · 30-Min Video Shots (${d.gimbal_loc.replace(/:$/, "")})</div>
+        <div class="brief-sub">${t.gimbalSub} (${d.gimbal_loc.replace(/:$/, "")})</div>
         <div class="brief-lens">${b.gimbal_lens}</div>
         <ul class="brief-list">${gItems}</ul>
       </div>
       <div class="brief-block photo">
-        <div class="brief-sub">Sony A1 II · Hero Stills Shots</div>
+        <div class="brief-sub">${t.photoSub}</div>
         <div class="brief-lens">${b.photo_lens}</div>
         <ul class="brief-list">${pItems}</ul>
       </div>
@@ -784,13 +853,13 @@ function renderMeals(d) {
 }
 
 function renderStops(d) {
+  const t = I18N[currentLang];
   const stops = (!d.workday || currentWho === "all")
     ? d.stops
     : d.stops.filter(s => (s.who || "together") === currentWho || (currentWho === "michelle" && s.kind === "start") || (currentWho === "daniel" && s.kind === "start"));
 
   const routeBtn = document.getElementById("fullRouteBtn");
-  const labelMap = { all: "Full Day", michelle: "Michelle Solo", daniel: "Daniel Work", together: "Together Evening" };
-  routeBtn.textContent = `Open ${labelMap[currentWho]} Route in Google Maps ->`;
+  routeBtn.textContent = t.routeFmt(t.routeLabels[currentWho]);
   routeBtn.href = gmapsFullDayUrl(stops, d.city);
 
   const list = document.getElementById("stopsList");
@@ -807,7 +876,7 @@ function renderStops(d) {
           <div class="s-meta">${s.tip}</div>
         </div>
       </div>
-      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">${t.maps}</a>
     `;
     list.appendChild(card);
 
@@ -821,10 +890,10 @@ function renderStops(d) {
       conn.className = `leg-connector ${isTransit ? "transit" : "walk"}`;
       conn.innerHTML = `
         <a class="leg-btn ${isTransit ? "transit" : "walk"}" href="${gmapsDirUrl(s, nextStop, mode, d.city)}" target="_blank" rel="noopener">
-          ${isTransit ? "Transit" : "Walk"} ${s.num} &rarr; ${nextStop.num} (${distKm} km)
+          ${isTransit ? t.transit : t.walk} ${s.num} &rarr; ${nextStop.num} (${distKm} km)
         </a>
         <a class="leg-alt" href="${gmapsDirUrl(s, nextStop, altMode, d.city)}" target="_blank" rel="noopener">
-          ${isTransit ? "Walk" : "Transit"}
+          ${isTransit ? t.walk : t.transit}
         </a>
       `;
       list.appendChild(conn);
@@ -834,6 +903,7 @@ function renderStops(d) {
 
 function renderOptionals(d) {
   const opts = d.optionals || [];
+  const t = I18N[currentLang];
   const titleEl = document.getElementById("optTitle");
   const listEl = document.getElementById("optList");
   listEl.innerHTML = "";
@@ -848,7 +918,7 @@ function renderOptionals(d) {
         <div class="s-title">${o.title}</div>
         <div class="s-meta">${o.tip}</div>
       </div>
-      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">Maps</a>
+      <a class="map-link" href="${mapsUrl}" target="_blank" rel="noopener">${t.maps}</a>
     `;
     listEl.appendChild(el);
   });

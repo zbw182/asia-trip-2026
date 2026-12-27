@@ -1,0 +1,3269 @@
+[
+  {
+    "id": "01_dec17_hk_arrival",
+    "city": "香港",
+    "workday": true,
+    "city_tag": "香港 · 第1天（工作日）",
+    "date_label": "12月17日 周四 · 抵达香港、Google HK 与湾仔霓虹",
+    "sunset": "5:41 PM",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "湾仔庄士敦道与利东街（合体）",
+    "gimbal_tip": "Low-mode glide along wet tram tracks & glowing lantern alley at blue hour.",
+    "center": [
+      22.2835,
+      114.175
+    ],
+    "zoom": 14,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "daniel",
+        "pts": [
+          [
+            22.2788,
+            114.1768
+          ],
+          [
+            22.2783,
+            114.1822
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2788,
+            114.1768
+          ],
+          [
+            22.2757,
+            114.1718
+          ],
+          [
+            22.2798,
+            114.184
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2783,
+            114.1822
+          ],
+          [
+            22.2775,
+            114.1763
+          ],
+          [
+            22.2764,
+            114.1722
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2764,
+            114.1722
+          ],
+          [
+            22.2823,
+            114.1758
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2823,
+            114.1758
+          ],
+          [
+            22.2934,
+            114.1742
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "together",
+        "lat": 22.2788,
+        "lon": 114.1768,
+        "kind": "start",
+        "label": "The Hari HK",
+        "dx": -125,
+        "dy": -48,
+        "time": "11:00 AM",
+        "title": "香港夏利酒店 The Hari",
+        "tag": "HOTEL",
+        "tip": "上午9:15落地放行李 · 别睡回笼觉！",
+        "place": "The Hari Hong Kong, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "daniel",
+        "lat": 22.2783,
+        "lon": 114.1822,
+        "kind": "work",
+        "label": "Google HK (Daniel)",
+        "dx": 24,
+        "dy": -36,
+        "time": "12:30 PM",
+        "title": "Google HK（时代广场）",
+        "tag": "DANIEL WORK",
+        "tip": "步行5分钟 · 下午办公至约17:15",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "michelle",
+        "lat": 22.2757,
+        "lon": 114.1718,
+        "kind": "solo",
+        "label": "Bakehouse & Coma (M)",
+        "dx": -190,
+        "dy": 28,
+        "time": "1:00 PM",
+        "title": "Bakehouse 蛋挞 + 铜锣湾",
+        "tag": "MICHELLE SOLO",
+        "tip": "酸种蛋挞、Coma咖啡与SOGO逛街",
+        "place": "Bakehouse, 14 Tai Wong St E, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.2775,
+        "lon": 114.1763,
+        "kind": "food",
+        "label": "Joy Hing BBQ Pork",
+        "dx": 28,
+        "dy": 18,
+        "time": "5:15 PM",
+        "title": "合体 -> 再兴烧腊（叉烧/烧肉）",
+        "tag": "TOGETHER",
+        "tip": "经典叉烧饭与脆皮烧肉晚餐",
+        "place": "Joy Hing's Roasted Meat, 265 Hennessy Rd, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.2764,
+        "lon": 114.1722,
+        "kind": "gimbal",
+        "label": "Wan Chai & Lee Tung",
+        "dx": -230,
+        "dy": -56,
+        "time": "6:00 PM",
+        "title": "庄士敦道与利东街",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟 RS4 Mini 霓虹与叮叮车跟拍",
+        "place": "Lee Tung Avenue, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 6,
+        "who": "together",
+        "lat": 22.2934,
+        "lon": 114.1742,
+        "kind": "photo",
+        "label": "TST Skyline Promenade",
+        "dx": -130,
+        "dy": -60,
+        "time": "7:15 PM",
+        "title": "天星小轮 -> 尖沙咀维港夜景",
+        "tag": "HERO PHOTO",
+        "tip": "8分钟渡轮 -> 维港全景与20:00灯光秀",
+        "place": "Tsim Sha Tsui Star Ferry Pier, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "蓝屋建筑群（湾仔）",
+        "near": "第5站附近 · +20分钟",
+        "lat": 22.2742,
+        "lon": 114.1743,
+        "tip": "距利东街步行4分钟，经典蓝色历史唐楼",
+        "place": "Blue House Cluster (Wan Chai), Hong Kong"
+      },
+      {
+        "title": "湾仔海滨长廊",
+        "near": "第6站附近 · +20分钟",
+        "lat": 22.2845,
+        "lon": 114.1735,
+        "tip": "天星码头旁海风散步",
+        "place": "Wan Chai Harbourfront Promenade, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Low-angle forward push-in skimming wet Johnston Rd pavement as a Ding Ding tram glides past",
+        "Slow upward tilt reveal under Lee Tung Ave glowing lanterns at blue hour",
+        "Smooth follow-behind tracking shot of Michelle walking into the neon alley glow"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "TST Promenade: 70-180mm compressed HK Island skyline reflecting on Victoria Harbour at 8 PM",
+        "Star Ferry: 35mm f/1.4 moody window portrait of Michelle framed by harbor lights"
+      ]
+    },
+    "date": "2026-12-17",
+    "end_date": "2026-12-17",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini",
+        "70-180mm G2 (TST skyline)"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "02_dec18_hk_work_central",
+    "city": "香港",
+    "workday": true,
+    "city_tag": "香港 · 第2天（工作日）",
+    "date_label": "12月18日 周五 · 中环老街、扶手电梯与晚餐",
+    "sunset": "5:41 PM",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "中环半山扶手电梯与石板街",
+    "gimbal_tip": "FPV/Lock glide up the lit escalator past balconies, then low-mode Stone Slabs St!",
+    "center": [
+      22.2815,
+      114.167
+    ],
+    "zoom": 14,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "daniel",
+        "pts": [
+          [
+            22.2788,
+            114.1768
+          ],
+          [
+            22.2783,
+            114.1822
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2788,
+            114.1768
+          ],
+          [
+            22.2815,
+            114.1552
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2815,
+            114.1552
+          ],
+          [
+            22.2835,
+            114.1518
+          ],
+          [
+            22.2852,
+            114.1535
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2783,
+            114.1822
+          ],
+          [
+            22.2825,
+            114.1578
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2825,
+            114.1578
+          ],
+          [
+            22.2826,
+            114.1548
+          ],
+          [
+            22.2837,
+            114.1524
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "daniel",
+        "lat": 22.2783,
+        "lon": 114.1822,
+        "kind": "work",
+        "label": "Google HK (Daniel)",
+        "dx": -140,
+        "dy": -52,
+        "time": "9:00 AM",
+        "title": "Google HK（时代广场）",
+        "tag": "DANIEL WORK",
+        "tip": "上午9:00-17:00办公",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "michelle",
+        "lat": 22.2815,
+        "lon": 114.1552,
+        "kind": "solo",
+        "label": "Tai Kwun & PMQ (M)",
+        "dx": -185,
+        "dy": 26,
+        "time": "10:30 AM",
+        "title": "大馆 Tai Kwun 与 PMQ 元创方",
+        "tag": "MICHELLE SOLO",
+        "tip": "历史警署改造艺文空间与设计小店",
+        "place": "Tai Kwun, Central, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "michelle",
+        "lat": 22.2852,
+        "lon": 114.1535,
+        "kind": "solo",
+        "label": "Sheung Wan / Mason (M)",
+        "dx": 22,
+        "dy": -48,
+        "time": "1:30 PM",
+        "title": "荷李活道与中环咖啡馆",
+        "tag": "MICHELLE SOLO",
+        "tip": "古董街、网红涂鸦墙与精品咖啡",
+        "place": "Mason Pocket, Sheung Wan, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.2825,
+        "lon": 114.1578,
+        "kind": "photo",
+        "label": "Des Voeux Blue Hour",
+        "dx": 28,
+        "dy": -12,
+        "time": "5:30 PM",
+        "title": "合体 -> 德辅道中蓝调叮叮车",
+        "tag": "HERO PHOTO",
+        "tip": "长焦压缩复古电车与玻璃摩天楼",
+        "place": "Des Voeux Road Central, Central, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.2826,
+        "lon": 114.1548,
+        "kind": "gimbal",
+        "label": "Escalator + Pottinger",
+        "dx": -240,
+        "dy": -56,
+        "time": "6:00 PM",
+        "title": "半山扶手电梯与钵典乍街",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟 RS4 Mini 扶梯POV与石板街跟拍",
+        "place": "Central-Mid-Levels Escalator, Central, Hong Kong"
+      },
+      {
+        "num": 6,
+        "who": "together",
+        "lat": 22.2841,
+        "lon": 114.1526,
+        "kind": "food",
+        "label": "Kau Kee Beef / Yardbird",
+        "dx": -190,
+        "dy": -10,
+        "time": "7:15 PM",
+        "title": "九记牛腩 或 Yardbird 烧鸟",
+        "tag": "DINNER PICK",
+        "tip": "牛腩面（现金）或鸡肉烧鸟居酒屋",
+        "place": "Kau Kee Restaurant, 21 Gough St, Central, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Yardbird 鸡肉烧鸟居酒屋",
+        "near": "晚餐备选 · 步行8分钟",
+        "lat": 22.2855,
+        "lon": 114.1496,
+        "tip": "米其林推荐鸡肉烧鸟、玉米天妇罗与烤饭团",
+        "place": "Yardbird, 154-158 Wing Lok St, Sheung Wan, Hong Kong"
+      },
+      {
+        "title": "嘉咸街壁画与卑利街",
+        "near": "第2/5站附近 · +15分钟",
+        "lat": 22.2827,
+        "lon": 114.1536,
+        "tip": "扶梯旁2分钟，经典彩色壁画与独立咖啡",
+        "place": "Graham Street Mural, Central, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · FPV / Lock Mode",
+      "gimbal_shots": [
+        "Mid-Levels Escalator POV: ride upward in Lock mode gliding past balconies & glowing storefronts",
+        "Pottinger St (Stone Slabs): low-mode tracking down steep uneven steps with warm alley signage",
+        "Des Voeux Rd: side-tracking shot matching speed alongside a double-decker tram at blue hour"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm GM",
+      "photo_shots": [
+        "Des Voeux Rd: 70-180mm tight compression of vintage tram slicing between futuristic glass towers",
+        "SoHo / Gough St: 35mm f/1.4 shallow-DOF neon alley & classic noodle-shop frames"
+      ]
+    },
+    "date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "RS4 Mini",
+        "70-180mm G2 (trams)"
+      ],
+      "leave": [
+        "16mm f/1.8",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "03_dec19_hk_weekend_peak",
+    "city": "香港",
+    "workday": false,
+    "city_tag": "香港 · 第3天（周末）",
+    "date_label": "12月19日 周六 · 怪兽大厦与旺角雨夜霓虹",
+    "sunset": "5:42 PM",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "旺角钵兰街与弥敦道雨夜霓虹",
+    "gimbal_tip": "Low-angle tracking over wet neon pavement + red-light RM 40C portraits.",
+    "center": [
+      22.304,
+      114.188
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2788,
+            114.1768
+          ],
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2804,
+            114.1846
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2804,
+            114.1846
+          ],
+          [
+            22.2843,
+            114.2121
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2843,
+            114.2121
+          ],
+          [
+            22.3352,
+            114.2054
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.3352,
+            114.2054
+          ],
+          [
+            22.3186,
+            114.1695
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.3186,
+            114.1695
+          ],
+          [
+            22.3228,
+            114.1695
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "together",
+        "lat": 22.2788,
+        "lon": 114.1768,
+        "kind": "start",
+        "label": "Hari -> AKI Move",
+        "dx": -140,
+        "dy": 26,
+        "time": "11:00 AM",
+        "title": "换酒店：夏利 -> AKI 美憬阁",
+        "tag": "HOTEL MOVE",
+        "tip": "退房步行5分钟至AKI + Hashtag B 蛋挞 · 注意保暖降温",
+        "place": "AKI Hong Kong - MGallery, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "together",
+        "lat": 22.2843,
+        "lon": 114.2121,
+        "kind": "photo",
+        "label": "Monster Building",
+        "dx": -190,
+        "dy": -58,
+        "time": "1:30 PM",
+        "title": "怪兽大厦（鲗鱼涌）",
+        "tag": "HERO PHOTO",
+        "tip": "雨天地面积水倒影 + 16-35mm 仰拍构图 · 保持安静",
+        "place": "Yick Cheong Building (Monster Building), Quarry Bay, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "together",
+        "lat": 22.3352,
+        "lon": 114.2054,
+        "kind": "photo",
+        "label": "Choi Hung (If Dry)",
+        "dx": -175,
+        "dy": -58,
+        "time": "3:00 PM",
+        "title": "彩虹邨球场（视天气）",
+        "tag": "PHOTO SPOT",
+        "tip": "若停雨可去打卡，下雨可直接去旺角",
+        "place": "Choi Hung Estate Basketball Court, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.3186,
+        "lon": 114.1695,
+        "kind": "gimbal",
+        "label": "Mong Kok Rain Neon",
+        "dx": -200,
+        "dy": -10,
+        "time": "5:45 PM",
+        "title": "旺角钵兰街与弥敦道霓虹",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟 RS4 Mini 雨夜反光与天桥车流",
+        "place": "Portland Street, Mong Kok, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.3228,
+        "lon": 114.1695,
+        "kind": "photo",
+        "label": "Goldfish Market",
+        "dx": -190,
+        "dy": -58,
+        "time": "7:00 PM",
+        "title": "金鱼街与旺角晚餐",
+        "tag": "NIGHT PHOTO",
+        "tip": "夜晚发亮的金鱼袋 + 旺角地道美食",
+        "place": "Goldfish Market, Tung Choi St N, Mong Kok, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "亚皆老街有盖天桥（旺角）",
+        "near": "第4站附近 · +15分钟",
+        "lat": 22.3193,
+        "lon": 114.1696,
+        "tip": "避雨绝佳机位，70-180mm 压缩雨夜红的士与霓虹",
+        "place": "Mong Kok Road Footbridge, Mong Kok, Hong Kong"
+      },
+      {
+        "title": "朗豪坊（室内避雨）",
+        "near": "第4站附近 · +30分钟",
+        "lat": 22.3181,
+        "lon": 114.1686,
+        "tip": "钵兰街旁，室内咖啡、逛街与超长通天梯",
+        "place": "Langham Place, Mong Kok, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + RM 40C",
+      "gimbal_shots": [
+        "Portland St wet neon push-in: low-angle glide skimming rain reflections & glowing signs",
+        "Wong Kar-wai red-light orbit: clip SmallRig RM 40C (Hue 4 deg red) on Michelle under rain umbrella",
+        "Monster Bldg tunnel entry: walk from covered corridor into wet courtyard + 90-deg upward tilt"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "Argyle / MK Footbridge: 70-180mm telephoto stacking rainy red taxis, umbrellas & glowing neon signs",
+        "Goldfish Market & Mong Kok: 35mm f/1.4 rainy moody portraits with RM 40C crimson key light"
+      ]
+    },
+    "date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "gear": {
+      "rs4_rating": 9,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "70-180mm G2 (Mong Kok bridge)",
+        "RS4 Mini",
+        "SmallRig RM 40C"
+      ],
+      "leave": [
+        "16-35mm GM II"
+      ]
+    }
+  },
+  {
+    "id": "04_dec20_hk_taio",
+    "city": "香港",
+    "workday": false,
+    "city_tag": "香港 · 第4天（周末）",
+    "date_label": "12月20日 周日 · 大澳水乡渔村（大屿山）",
+    "sunset": "5:42 PM",
+    "gimbal_time": "1:30 - 2:00 PM",
+    "gimbal_loc": "大澳木棚屋水桥与市集小巷",
+    "gimbal_tip": "Smooth forward glide over canal footbridges & weathered stilt-house alleys.",
+    "center": [
+      22.255,
+      113.8645
+    ],
+    "zoom": 15,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2533,
+            113.8617
+          ],
+          [
+            22.2543,
+            113.8628
+          ],
+          [
+            22.2556,
+            113.8642
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2556,
+            113.8642
+          ],
+          [
+            22.2564,
+            113.8626
+          ],
+          [
+            22.2582,
+            113.862
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2582,
+            113.862
+          ],
+          [
+            22.2551,
+            113.8602
+          ],
+          [
+            22.2535,
+            113.8582
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2535,
+            113.8582
+          ],
+          [
+            22.2533,
+            113.8617
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "together",
+        "lat": 22.2533,
+        "lon": 113.8617,
+        "kind": "transit",
+        "label": "Tai O Bus Terminus",
+        "dx": 28,
+        "dy": 14,
+        "time": "11:00 AM",
+        "title": "抵达大澳（11路巴士）",
+        "tag": "TRANSIT",
+        "tip": "地铁至东涌 -> 45分钟风景巴士至大澳",
+        "place": "Tai O Bus Terminus, Lantau Island, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "together",
+        "lat": 22.2556,
+        "lon": 113.8642,
+        "kind": "food",
+        "label": "Tai O Market St",
+        "dx": 28,
+        "dy": -18,
+        "time": "12:00 PM",
+        "title": "大澳文物酒店餐厅与市集",
+        "tag": "LUNCH",
+        "tip": "玻璃屋午餐（鸡/猪/牛）+ 炭烧鸡蛋仔",
+        "place": "Tai O Lookout, Tai O Heritage Hotel, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "together",
+        "lat": 22.2564,
+        "lon": 113.8626,
+        "kind": "gimbal",
+        "label": "Stilt-House Bridges",
+        "dx": -230,
+        "dy": -60,
+        "time": "1:30 PM",
+        "title": "棚屋木桥与水上小巷",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟稳定器穿梭棚屋 + 乘小艇穿桥",
+        "place": "Tai O Stilt Houses, Lantau Island, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.2582,
+        "lon": 113.862,
+        "kind": "photo",
+        "label": "Fu Shan Viewing Pt",
+        "dx": 28,
+        "dy": -40,
+        "time": "3:30 PM",
+        "title": "虎山观景台 / 文物酒店",
+        "tag": "PHOTO SPOT",
+        "tip": "俯瞰海湾与红树林",
+        "place": "Fu Shan Viewing Point, Tai O, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.2535,
+        "lon": 113.8582,
+        "kind": "photo",
+        "label": "Sun Ki Bridge Sunset",
+        "dx": -220,
+        "dy": 28,
+        "time": "5:00 PM",
+        "title": "新基大桥日落",
+        "tag": "HERO PHOTO",
+        "tip": "17:42 日落 · 水乡棚屋金色倒影",
+        "place": "Sun Ki Bridge, Tai O, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "大澳传统木船游河",
+        "near": "第3站附近 · +25分钟",
+        "lat": 22.2545,
+        "lon": 113.8625,
+        "tip": "约30港币小艇穿过棚屋底部并出海看白海豚",
+        "place": "Tai O Wooden Boat Ride, Hong Kong"
+      },
+      {
+        "title": "昂坪360缆车与天坛大佛",
+        "near": "返程顺路 · +2小时",
+        "lat": 22.254,
+        "lon": 113.9049,
+        "tip": "大澳坐21路15分钟 -> 乘水晶缆车下山至东涌",
+        "place": "Ngong Ping 360 & Big Buddha, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Smooth forward glide across wooden stilt-house footbridges over the tidal canal",
+        "Slow tracking shot through weathered Tai O Market St alleys & hanging dried-seafood lanterns",
+        "Optional $4 boat ride: stabilized water-level glide passing right underneath the pang uk stilts"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 70-180mm G2",
+      "photo_shots": [
+        "Sun Ki Bridge at 5:42 PM sunset: golden-hour reflections of stilt houses on calm water",
+        "Tai O alleys: 35mm documentary portraits & textures of old wooden boats and fishermen"
+      ]
+    },
+    "date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "70-180mm G2",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16mm f/1.8",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "05_dec21_hk_work_mongkok",
+    "city": "香港",
+    "workday": true,
+    "city_tag": "香港 · 第5天（工作日）",
+    "date_label": "12月21日 周一 · 办公 / 南莲园池 -> 坚尼地城日落",
+    "sunset": "5:43 PM",
+    "gimbal_time": "5:45 - 6:15 PM",
+    "gimbal_loc": "坚尼地城吉席街电车与海旁蓝调",
+    "gimbal_tip": "Blue-hour tram terminus glide & waterfront walk (Peak + Lion Rock already done!).",
+    "center": [
+      22.304,
+      114.165
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "daniel",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2783,
+            114.1822
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.3049,
+            114.1704
+          ],
+          [
+            22.2943,
+            114.1743
+          ],
+          [
+            22.339,
+            114.2046
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2783,
+            114.1822
+          ],
+          [
+            22.2816,
+            114.1277
+          ],
+          [
+            22.2836,
+            114.1282
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "daniel",
+        "lat": 22.2783,
+        "lon": 114.1822,
+        "kind": "work",
+        "label": "Google HK (Daniel)",
+        "dx": 22,
+        "dy": -12,
+        "time": "9:00 AM",
+        "title": "Google HK（时代广场）",
+        "tag": "DANIEL WORK",
+        "tip": "17:00下班 -> 港岛线直达坚尼地城仅12分钟",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "michelle",
+        "lat": 22.3049,
+        "lon": 114.1704,
+        "kind": "solo",
+        "label": "Australia Dairy (M)",
+        "dx": 26,
+        "dy": -22,
+        "time": "10:30 AM",
+        "title": "澳洲牛奶公司（佐敦）",
+        "tag": "MICHELLE SOLO",
+        "tip": "招牌滑蛋多士、火腿通粉与炖奶（Michelle）",
+        "place": "Australia Dairy Company, 47 Parkes St, Jordan, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "michelle",
+        "lat": 22.2943,
+        "lon": 114.1743,
+        "kind": "solo",
+        "label": "K11 Musea (M)",
+        "dx": 26,
+        "dy": 14,
+        "time": "12:30 PM",
+        "title": "K11 MUSEA 与尖沙咀逛街",
+        "tag": "MICHELLE SOLO",
+        "tip": "维港艺术商场与精品店（Michelle）",
+        "place": "K11 MUSEA, Tsim Sha Tsui, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "michelle",
+        "lat": 22.339,
+        "lon": 114.2046,
+        "kind": "solo",
+        "label": "Nan Lian Garden (M)",
+        "dx": -185,
+        "dy": -52,
+        "time": "2:45 PM",
+        "title": "南莲园池（钻石山）",
+        "tag": "MICHELLE SOLO",
+        "tip": "唐代金色凉亭与禅意园林 -> 17:15坚尼地城合体",
+        "place": "Nan Lian Garden, Diamond Hill, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.2816,
+        "lon": 114.1277,
+        "kind": "photo",
+        "label": "Kennedy Town Court",
+        "dx": 22,
+        "dy": 16,
+        "time": "5:20 PM",
+        "title": "坚尼地城网红篮球场",
+        "tag": "HERO PHOTO",
+        "tip": "70-180mm 隔着铁丝网拍街景、电车直通大海日落！",
+        "place": "Kennedy Town Basketball Court, Forbes St, Hong Kong"
+      },
+      {
+        "num": 6,
+        "who": "together",
+        "lat": 22.2836,
+        "lon": 114.1282,
+        "kind": "gimbal",
+        "label": "New Praya & Dinner",
+        "dx": 22,
+        "dy": -40,
+        "time": "6:00 PM",
+        "title": "新海旁海滨与晚餐",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟蓝调稳定器 + 新兴食家点心 / % Arabica",
+        "place": "New Praya, Kennedy Town, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "志莲净苑（Michelle）",
+        "near": "第4站附近 · +25分钟",
+        "lat": 22.3407,
+        "lon": 114.2055,
+        "tip": "南莲园池天桥直通，仿唐木结构寺庙与荷花池",
+        "place": "Chi Lin Nunnery, Hong Kong"
+      },
+      {
+        "title": "科士街百年石墙树",
+        "near": "第5站附近 · +15分钟",
+        "lat": 22.282,
+        "lon": 114.1284,
+        "tip": "篮球场旁步行2分钟，巨型榕树根盘踞古石墙",
+        "place": "Forbes Street Stone Wall Trees, Kennedy Town, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow",
+      "gimbal_shots": [
+        "Catchick St tram loop: smooth low-angle side-track as vintage Ding Ding trams turn into blue-hour glow",
+        "New Praya waterfront: slow sunset-to-blue-hour glide along the seawall past warm cafe windows",
+        "Forbes St stone wall trees: upward gimbal reveal tracing giant banyan roots against old tenement blocks"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm GM",
+      "photo_shots": [
+        "Kennedy Town Basketball Court (Exit C -> walk up hill): 70-180mm telephoto stacking trams, glowing signs & ocean!",
+        "New Praya Promenade: 35mm f/1.4 blue-hour portraits of Michelle with harbor lights & % Arabica glow"
+      ]
+    },
+    "date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 70-180mm G2 (Kennedy Town court!)",
+        "35mm GM",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "06_dec22_hk_work_westkowloon",
+    "city": "香港",
+    "workday": true,
+    "city_tag": "香港 · 第6天（工作日）",
+    "date_label": "12月22日 周二 · 办公 / M+博物馆 -> 西九龙海滨",
+    "sunset": "5:43 PM",
+    "gimbal_time": "5:30 - 6:00 PM",
+    "gimbal_loc": "西九龙艺术公园海滨长廊",
+    "gimbal_tip": "Blue-hour parallax glide along the harbor lawn as HK Island skyscrapers glow!",
+    "center": [
+      22.293,
+      114.166
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "daniel",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2783,
+            114.1822
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2841,
+            114.1502
+          ],
+          [
+            22.3008,
+            114.1592
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "together",
+        "pts": [
+          [
+            22.2783,
+            114.1822
+          ],
+          [
+            22.3002,
+            114.1545
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.3002,
+            114.1545
+          ],
+          [
+            22.3065,
+            114.17
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "daniel",
+        "lat": 22.2783,
+        "lon": 114.1822,
+        "kind": "work",
+        "label": "Google HK (Daniel)",
+        "dx": 22,
+        "dy": -10,
+        "time": "9:00 AM",
+        "title": "Google HK（时代广场）",
+        "tag": "DANIEL WORK",
+        "tip": "17:00准时出发 -> 15分钟至西九龙合体",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "michelle",
+        "lat": 22.2841,
+        "lon": 114.1502,
+        "kind": "solo",
+        "label": "Man Mo Temple (M)",
+        "dx": -170,
+        "dy": -48,
+        "time": "10:30 AM",
+        "title": "文武庙与上环古董街",
+        "tag": "MICHELLE SOLO",
+        "tip": "百年盘香与荷李活道咖啡（Michelle）",
+        "place": "Man Mo Temple, 124 Hollywood Rd, Sheung Wan, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "michelle",
+        "lat": 22.3008,
+        "lon": 114.1592,
+        "kind": "solo",
+        "label": "M+ Museum (M)",
+        "dx": -150,
+        "dy": -52,
+        "time": "2:00 PM",
+        "title": "M+ 当代视觉文化博物馆",
+        "tag": "MICHELLE SOLO",
+        "tip": "周二开放！步行2分钟即达西九龙海滨（Michelle）",
+        "place": "M+ Museum, West Kowloon Cultural District, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.3002,
+        "lon": 114.1545,
+        "kind": "gimbal",
+        "label": "West Kowloon Lawn",
+        "dx": -25,
+        "dy": 32,
+        "time": "5:30 PM",
+        "title": "西九龙海滨蓝调日落",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟稳定器横移拍对岸港岛摩天楼群",
+        "place": "West Kowloon Art Park, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.3065,
+        "lon": 114.17,
+        "kind": "food",
+        "label": "Temple St Market",
+        "dx": 26,
+        "dy": -26,
+        "time": "7:15 PM",
+        "title": "庙街夜市与兴记煲仔饭",
+        "tag": "TOGETHER",
+        "tip": "炭火滑鸡腊肠 / 窝蛋牛肉煲仔饭 + 夜市霓虹",
+        "place": "Temple Street Night Market, Jordan, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "九龙公园与火烈鸟池",
+        "near": "第3站附近 · +25分钟",
+        "lat": 22.3005,
+        "lon": 114.1704,
+        "tip": "尖沙咀绿洲公园，轻松散步",
+        "place": "Kowloon Park & Flamingo Pond, Hong Kong"
+      },
+      {
+        "title": "油麻地百年果栏",
+        "near": "第5站附近 · +20分钟",
+        "lat": 22.3125,
+        "lon": 114.1687,
+        "tip": "距庙街5分钟，深夜霓虹批发市场极具电影感",
+        "place": "Yau Ma Tei Wholesale Fruit Market, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "West Kowloon Art Park: long smooth sideways parallax glide along the waterfront lawn at blue hour",
+        "Foreground-to-skyline reveal: start behind M+ concrete pillars and slide out to the glowing HK Island skyline",
+        "Slow harbor walk tracking Michelle silhouetted against the sunset over Victoria Harbour"
+      ],
+      "photo_lens": "A1 II + 16-35mm GM II & 35mm GM",
+      "photo_shots": [
+        "West Kowloon: clean minimalist harbor sunset silhouettes + long-exposure ferry light trails",
+        "Temple St Night Market: overhead parking-garage shot looking down at glowing red market tents"
+      ]
+    },
+    "date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 16-35mm GM II",
+        "35mm GM",
+        "FX5",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "70-180mm G2",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "07_dec23_hk_work_bridges",
+    "city": "香港",
+    "workday": true,
+    "city_tag": "香港 · 第7天（最后工作日）",
+    "date_label": "12月23日 周三 · 浅水湾、赤柱、天桥光轨与打包",
+    "sunset": "5:44 PM",
+    "gimbal_time": "5:45 - 6:15 PM",
+    "gimbal_loc": "军器厂街与铜锣湾天桥",
+    "gimbal_tip": "Elevated blue-hour corridor glide looking down on glowing trams & neon traffic.",
+    "center": [
+      22.275,
+      114.177
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "walk",
+        "who": "daniel",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2783,
+            114.1822
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "who": "michelle",
+        "pts": [
+          [
+            22.2781,
+            114.1795
+          ],
+          [
+            22.2367,
+            114.1972
+          ],
+          [
+            22.2185,
+            114.2116
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "who": "together",
+        "pts": [
+          [
+            22.2783,
+            114.1822
+          ],
+          [
+            22.2782,
+            114.1682
+          ],
+          [
+            22.2775,
+            114.1763
+          ],
+          [
+            22.2781,
+            114.1795
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "who": "daniel",
+        "lat": 22.2783,
+        "lon": 114.1822,
+        "kind": "work",
+        "label": "Google HK (Daniel)",
+        "dx": 22,
+        "dy": -40,
+        "time": "9:00 AM",
+        "title": "Google HK（最后一天办公）",
+        "tag": "DANIEL WORK",
+        "tip": "收尾工作，准备开启东京假期！",
+        "place": "Google Hong Kong, Times Square Tower 2, Causeway Bay, Hong Kong"
+      },
+      {
+        "num": 2,
+        "who": "michelle",
+        "lat": 22.2367,
+        "lon": 114.1972,
+        "kind": "solo",
+        "label": "Repulse Bay (M)",
+        "dx": -165,
+        "dy": -12,
+        "time": "11:00 AM",
+        "title": "浅水湾海滨",
+        "tag": "MICHELLE SOLO",
+        "tip": "风景巴士直达海滩与咖啡馆（Michelle）",
+        "place": "Repulse Bay Beach, Hong Kong"
+      },
+      {
+        "num": 3,
+        "who": "michelle",
+        "lat": 22.2185,
+        "lon": 114.2116,
+        "kind": "solo",
+        "label": "Stanley Market (M)",
+        "dx": -175,
+        "dy": -52,
+        "time": "1:30 PM",
+        "title": "赤柱市集与美利楼",
+        "tag": "MICHELLE SOLO",
+        "tip": "海滨长廊、手作小店与纪念品（Michelle）",
+        "place": "Stanley Market, Hong Kong"
+      },
+      {
+        "num": 4,
+        "who": "together",
+        "lat": 22.2782,
+        "lon": 114.1682,
+        "kind": "gimbal",
+        "label": "Arsenal St Bridge",
+        "dx": -230,
+        "dy": -56,
+        "time": "5:45 PM",
+        "title": "军器厂街天桥",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟高空俯拍叮叮车与蓝调霓虹车流",
+        "place": "Arsenal Street Footbridge, Wan Chai, Hong Kong"
+      },
+      {
+        "num": 5,
+        "who": "together",
+        "lat": 22.2775,
+        "lon": 114.1763,
+        "kind": "food",
+        "label": "Joy Hing Farewell",
+        "dx": -160,
+        "dy": 28,
+        "time": "7:00 PM",
+        "title": "华姐清汤腩 / 再兴烧腊 & 打包",
+        "tag": "TOGETHER",
+        "tip": "香港告别晚餐 + 称重7公斤手提包准备飞东京",
+        "place": "Joy Hing's Roasted Meat, 265 Hennessy Rd, Wan Chai, Hong Kong"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "美利楼与卜公码头",
+        "near": "第3站附近 · +20分钟",
+        "lat": 22.2183,
+        "lon": 114.2102,
+        "tip": "赤柱海边维多利亚风情建筑与栈桥",
+        "place": "Murray House & Blake Pier, Hong Kong"
+      },
+      {
+        "title": "时代广场周边补货",
+        "near": "第1站附近 · +30分钟",
+        "lat": 22.2804,
+        "lon": 114.1846,
+        "tip": "出发前最后采购与收拾",
+        "place": "SOGO & Times Sq Causeway Bay, Hong Kong"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Lock Mode",
+      "gimbal_shots": [
+        "Arsenal St Footbridge corridor glide: smooth walk framing glass towers & trams slicing underneath",
+        "Look-down traffic reveal: tilt down over the railing onto streaking red taxis & bus light trails",
+        "Final Wan Chai night walk transition shot into Causeway Bay neon crowds"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 70-180mm G2",
+      "photo_shots": [
+        "Arsenal St Bridge: 70-180mm telephoto compression of evening headlights & trams down Hennessy Rd",
+        "Joy Hing farewell dinner: 35mm warm documentary close-ups of glazed char siu & street neon"
+      ]
+    },
+    "date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 70-180mm G2",
+        "FX5 + 16mm f/1.8",
+        "RS4 Mini"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "35mm GM",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "08_dec25_tokyo_christmas",
+    "city": "东京",
+    "city_tag": "东京 · 第1天（圣诞节）",
+    "date_label": "12月25日 周五 · 明治神宫、东京塔与六本木灯海",
+    "sunset": "4:33 PM",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "六本木榉树坂圣诞灯饰",
+    "gimbal_tip": "FINAL NIGHT of blue-lit trees framing Tokyo Tower! Smooth slow push-in down the hill.",
+    "center": [
+      35.6675,
+      139.723
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6938,
+            139.696
+          ],
+          [
+            35.6764,
+            139.6993
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            35.6764,
+            139.6993
+          ],
+          [
+            35.6702,
+            139.7027
+          ],
+          [
+            35.6662,
+            139.7115
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6662,
+            139.7115
+          ],
+          [
+            35.6574,
+            139.7482
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            35.6574,
+            139.7482
+          ],
+          [
+            35.6586,
+            139.7454
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6586,
+            139.7454
+          ],
+          [
+            35.6594,
+            139.7294
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.6938,
+        "lon": 139.696,
+        "kind": "start",
+        "label": "Nishitetsu Shinjuku",
+        "dx": 26,
+        "dy": -36,
+        "time": "10:00 AM",
+        "title": "西铁新宿酒店（Nishitetsu Inn）",
+        "tag": "HOTEL",
+        "tip": "前一晚凌晨入住，上午轻松休息",
+        "place": "Nishitetsu Inn Shinjuku, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6764,
+        "lon": 139.6993,
+        "kind": "photo",
+        "label": "Meiji Jingu",
+        "dx": -145,
+        "dy": -12,
+        "time": "10:45 AM",
+        "title": "明治神宫森林",
+        "tag": "PHOTO SPOT",
+        "tip": "巨大鸟居与静谧雪松林（若下雨可改去表参道之丘 / Map Camera）",
+        "place": "Meiji Jingu, Shibuya, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.6702,
+        "lon": 139.7027,
+        "kind": "food",
+        "label": "I'm Donut? Harajuku",
+        "dx": -195,
+        "dy": 22,
+        "time": "12:15 PM",
+        "title": "原宿与 I'm Donut?",
+        "tag": "VIRAL FOOD",
+        "tip": "生甜甜圈 + 室内表参道之丘、Koffee Mameya 与迈泉炸猪排",
+        "place": "I'm donut? Harajuku, Shibuya, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6574,
+        "lon": 139.7482,
+        "kind": "photo",
+        "label": "Zojo-ji + Tower",
+        "dx": -160,
+        "dy": 28,
+        "time": "4:00 PM",
+        "title": "增上寺与东京塔",
+        "tag": "HERO PHOTO",
+        "tip": "下午雨停后湿润路面反光 + 经典红色东京塔（室内备选：六本木52楼观景台）",
+        "place": "Zojo-ji Temple, Minato, Tokyo, Japan"
+      },
+      {
+        "num": 5,
+        "lat": 35.6594,
+        "lon": 139.7294,
+        "kind": "gimbal",
+        "label": "Keyakizaka Lights",
+        "dx": -230,
+        "dy": -60,
+        "time": "6:00 PM",
+        "title": "六本木榉树坂圣诞灯光",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "圣诞灯海最后一晚！爸妈19:00落地（约21:00-21:30到酒店）· 晚餐灵活安排",
+        "place": "Roppongi Keyakizaka Dori, Minato, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "雨天备选：森美术馆与东京城市观景台（52F）",
+        "near": "第5站附近 · 全室内",
+        "lat": 35.6604,
+        "lon": 139.7292,
+        "tip": "六本木之丘52楼室内落地窗直面东京塔，避雨绝佳",
+        "place": "Tokyo City View, Roppongi Hills Mori Tower, Tokyo"
+      },
+      {
+        "title": "雨天备选：Map Camera 与新宿地下街",
+        "near": "第1站步行5分钟",
+        "lat": 35.6908,
+        "lon": 139.6968,
+        "tip": "传奇二手相机店 + 友都八喜与新宿室内商场",
+        "place": "Map Camera, Nishishinjuku, Shinjuku, Tokyo"
+      },
+      {
+        "title": "麻布台之丘圣诞市集与商场",
+        "near": "第4站步行8分钟",
+        "lat": 35.6606,
+        "lon": 139.7418,
+        "tip": "12月25日圣诞市集最后一天 + 大型现代室内商场",
+        "place": "Azabudai Hills, Minato, Tokyo, Japan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow (Low Light)",
+      "gimbal_shots": [
+        "Roppongi Keyakizaka (FINAL NIGHT!): slow steady push-in down the blue-lit tree avenue straight toward red Tokyo Tower",
+        "Crosswalk hero shot: smooth lateral slide across the Keyakizaka crosswalk with glowing Tokyo Tower dead-center",
+        "Orbit around Michelle under sparkling white-blue Christmas LEDs with shallow bokeh"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "Zojo-ji Temple at sunset: 70-180mm compressing the wooden temple roof right against lit Tokyo Tower",
+        "Meiji Jingu morning: 35mm serene cedar forest paths & giant torii gate scale shots"
+      ]
+    },
+    "date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16mm f/1.8",
+        "70-180mm G2 (Tokyo Tower)",
+        "RS4 Mini",
+        "JetMag Mist"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "09_dec26_tokyo_fuji",
+    "city": "东京",
+    "city_tag": "东京 · 第2天",
+    "date_label": "12月26日 周六 · 明治神宫、丰洲、台场与瓢喜晚餐",
+    "sunset": "4:34 PM",
+    "gimbal_time": "4:15 - 4:45 PM",
+    "gimbal_loc": "台场海滨公园与彩虹大桥日落",
+    "gimbal_tip": "Wide-open waterfront hyperlapse & smooth tracking as Rainbow Bridge lights up!",
+    "center": [
+      35.654,
+      139.74
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6764,
+            139.6993
+          ],
+          [
+            35.6456,
+            139.7845
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6456,
+            139.7845
+          ],
+          [
+            35.6298,
+            139.7745
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6298,
+            139.7745
+          ],
+          [
+            35.6619,
+            139.7235
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.6764,
+        "lon": 139.6993,
+        "kind": "photo",
+        "label": "Meiji Jingu",
+        "dx": -145,
+        "dy": -36,
+        "time": "10:00 AM",
+        "title": "明治神宫与森林步道",
+        "tag": "PHOTO SPOT",
+        "tip": "带爸妈逛巨大鸟居、清酒墙与森林（Aimee今日抵京！）",
+        "place": "Meiji Jingu, Shibuya, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6456,
+        "lon": 139.7845,
+        "kind": "food",
+        "label": "Toyosu Senkyaku",
+        "dx": -165,
+        "dy": -58,
+        "time": "12:30 PM",
+        "title": "午餐：丰洲千客万来",
+        "tag": "LUNCH",
+        "tip": "江户风情美食街（新鲜寿司、和牛串、炸猪排、炸鸡）",
+        "place": "Toyosu Senkyaku Banrai, Koto, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.6298,
+        "lon": 139.7745,
+        "kind": "gimbal",
+        "label": "Odaiba Sunset",
+        "dx": -210,
+        "dy": -58,
+        "time": "4:00 PM",
+        "title": "台场彩虹大桥日落",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "16:34日落 · 30分钟海滨稳定器 + 独角兽高达",
+        "place": "Odaiba Marine Park, Minato, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6619,
+        "lon": 139.7235,
+        "kind": "food",
+        "label": "Kyoto Hyoki 7 PM",
+        "dx": -180,
+        "dy": 22,
+        "time": "7:00 PM",
+        "title": "晚餐：京都瓢喜 西麻布（5人已订）",
+        "tag": "BOOKED 7:00",
+        "tip": "欢迎Aimee！确认号 #3S75JH · 19:00 包间猪肉与和牛涮涮锅",
+        "place": "Kyoto Hyoki Nishiazabu, 1-10-6 Nishiazabu, Minato, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "原宿、I'm Donut? 与表参道",
+        "near": "第1站南口旁 · +30分钟",
+        "lat": 35.6702,
+        "lon": 139.7027,
+        "tip": "紧邻明治神宫南门，甜甜圈、精品咖啡与迈泉炸猪排",
+        "place": "I'm donut? Harajuku, Shibuya, Tokyo, Japan"
+      },
+      {
+        "title": "台场独角兽高达立像",
+        "near": "第3站步行6分钟",
+        "lat": 35.6244,
+        "lon": 139.7755,
+        "tip": "20米高巨型高达傍晚灯光变身秀",
+        "place": "Unicorn Gundam Statue, Tokyo"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Odaiba Seaside Boardwalk: wide-open sunset hyperlapse/walk with Rainbow Bridge & Tokyo skyline igniting",
+        "Waterfront parallax glide past the Statue of Liberty replica with golden bay reflections",
+        "Blue-hour slow walk tracking Michelle along the lit promenade before dinner"
+      ],
+      "photo_lens": "A1 II + 16mm f/1.8 & 35mm f/1.4 GM",
+      "photo_shots": [
+        "Meiji Jingu morning: 35mm f/1.4 GM serene cedar forest paths, giant wooden torii gates & colorful sake barrel wall",
+        "Odaiba sunset: 16mm / 35mm wide framing of Rainbow Bridge & glowing Tokyo skyline across the bay"
+      ]
+    },
+    "date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带",
+      "bring": [
+        "A1 II + 35mm GM",
+        "FX5 + 16-35mm GM II",
+        "RS4 Mini (Odaiba sunset)",
+        "JetMag ND"
+      ],
+      "leave": [
+        "70-180mm G2",
+        "SmallRig RM 40C"
+      ]
+    }
+  },
+  {
+    "id": "10_dec27_tokyo_teamlab_odaiba",
+    "city": "东京",
+    "city_tag": "富士山 · 第3天",
+    "date_label": "12月27日 周日 · 富士山河口湖一日游（5人同行）",
+    "sunset": "4:38 PM",
+    "gimbal_time": "2:00 - 2:30 PM",
+    "gimbal_loc": "大石公园湖畔木栈道（富士山全景）",
+    "gimbal_tip": "Wide open unobstructed Fuji reflection glide across winter reeds & lakefront.",
+    "center": [
+      35.505,
+      138.772
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.4983,
+            138.7689
+          ],
+          [
+            35.5012,
+            138.8014
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            35.5012,
+            138.8014
+          ],
+          [
+            35.4931,
+            138.8038
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.4931,
+            138.8038
+          ],
+          [
+            35.5227,
+            138.7458
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.5227,
+            138.7458
+          ],
+          [
+            35.4983,
+            138.7689
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.4983,
+        "lon": 138.7689,
+        "kind": "transit",
+        "label": "Kawaguchiko Stn",
+        "dx": -175,
+        "dy": 28,
+        "time": "10:10 AM",
+        "title": "河口湖站（去程巴士 8:25）",
+        "tag": "BUS 8:25 AM",
+        "tip": "新宿高速巴士总站 8:25 1105次2号车（座位01A-01D, 02C）· 订单 3603788（5人同车！）",
+        "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.5012,
+        "lon": 138.8014,
+        "kind": "photo",
+        "label": "Chureito Pagoda",
+        "dx": -170,
+        "dy": -58,
+        "time": "10:30 AM",
+        "title": "新仓山浅间公园·忠灵塔（优先打卡！）",
+        "tag": "HERO PHOTO",
+        "tip": "上午10/10满分晴空！必拍红色五重塔与白雪富士山同框",
+        "place": "Chureito Pagoda, Fujiyoshida, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.4931,
+        "lon": 138.8038,
+        "kind": "photo",
+        "label": "Honcho St Fuji",
+        "dx": -155,
+        "dy": 26,
+        "time": "11:45 AM",
+        "title": "下吉田本町通商店街",
+        "tag": "PHOTO SPOT",
+        "tip": "70-180mm 长焦压缩，拍出巨大富士山矗立街尾的震撼画面",
+        "place": "Shimoyoshida Honcho Street, Fujiyoshida, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.4987,
+        "lon": 138.7683,
+        "kind": "food",
+        "label": "Lunch: Houtou Fudou",
+        "dx": 22,
+        "dy": -36,
+        "time": "12:45 PM",
+        "title": "午餐：不动茶屋 河口湖站前店",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "车站正对面！滚烫铁锅南瓜味噌馎饦面，大厅宽敞5人好坐",
+        "place": "Hoto Fudou Ekimae, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "num": 5,
+        "lat": 35.5227,
+        "lon": 138.7458,
+        "kind": "gimbal",
+        "label": "Oishi Park Lake",
+        "dx": 28,
+        "dy": -24,
+        "time": "2:15 PM",
+        "title": "大石公园湖畔漫步",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "湖景无遮挡富士山倒影、芦苇与冰淇淋",
+        "place": "Oishi Park, Fujikawaguchiko, Japan"
+      },
+      {
+        "num": 6,
+        "lat": 35.4995,
+        "lon": 138.7668,
+        "kind": "food",
+        "label": "Dinner: Kou Shu Ya",
+        "dx": -190,
+        "dy": -52,
+        "time": "4:50 PM",
+        "title": "早晚餐：甲州屋 熔岩牛排炸牛排（或韦駄天）",
+        "tag": "DINNER · WALK-IN",
+        "tip": "主推（距巴士站4分钟）：富士山熔岩板现煎酥脆炸牛排，避开天黑干等！",
+        "place": "Kou Shu Ya, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "num": 7,
+        "lat": 35.4983,
+        "lon": 138.7689,
+        "kind": "transit",
+        "label": "6:20 PM Return Bus",
+        "dx": 22,
+        "dy": 22,
+        "time": "6:20 PM",
+        "title": "返程巴士 18:20 -> 新宿",
+        "tag": "BUS BACK",
+        "tip": "1124次1号车（座位02A-02D, 03C）-> 20:05抵达新宿总站",
+        "place": "Kawaguchiko Station, Fujikawaguchiko, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "富士山全景缆车（天上山公园）",
+        "near": "湖畔 · 距车站步行10分钟",
+        "lat": 35.5042,
+        "lon": 138.7717,
+        "tip": "3分钟登顶俯瞰河口湖与富士山全景（5人轻松不累）",
+        "place": "Mt. Fuji Panoramic Ropeway, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "title": "久保田一竹美术馆与庭园",
+        "near": "第5站大石公园旁 · 车程5分钟",
+        "lat": 35.5293,
+        "lon": 138.758,
+        "tip": "森林中的和服艺术馆与茶室，怕冷时绝佳室内暖身去处",
+        "place": "Itchiku Kubota Art Museum, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "title": "河口湖游览船（天晴号）",
+        "near": "湖畔码头 · 缆车站旁",
+        "lat": 35.5036,
+        "lon": 138.7707,
+        "tip": "20分钟湖面游船，无遮挡欣赏富士山湖中倒影",
+        "place": "Lake Kawaguchiko Pleasure Boat Appare, Fujikawaguchiko, Yamanashi, Japan"
+      },
+      {
+        "title": "新宿晚餐备选：牛かつもと村 / 和幸炸猪排",
+        "near": "20:05返抵新宿后",
+        "lat": 35.6915,
+        "lon": 139.7012,
+        "tip": "若不在河口湖吃晚餐，回新宿吃热石炸牛排或酥脆炸猪排",
+        "place": "Gyukatsu Motomura Shinjuku, Tokyo, Japan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Oishi Park lakeside boardwalk: ultra-smooth lateral glide across winter reeds with snow-capped Mt. Fuji towering behind",
+        "Foreground flower/grass reveal: start low in winter pampas grass and boom up to reveal full Lake Kawaguchiko + Fuji",
+        "Family walking shot: gentle follow shot of all 4 of you along the sunny north shore"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Chureito Pagoda: classic 35mm/50mm frame lining up red pagoda, winter trees & Mt. Fuji",
+        "Honcho Street: 70-180mm dramatic telephoto compression making Mt. Fuji look massive behind Japanese street signs"
+      ]
+    },
+    "date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "gear": {
+      "rs4_rating": 5,
+      "rs4_label": "可选（5/10）",
+      "bring": [
+        "A1 II + 35mm f/1.4 GM（忠灵塔与家人合影）+ 70-180mm G2（本町通必带！）",
+        "FX5 + 16mm f/1.8 G（大石公园湖景视频）",
+        "单片 JetMag ND 减光镜（晴天强光）",
+        "备用电池贴身放内袋保暖"
+      ],
+      "leave": [
+        "16-35mm GM II（与16+35定焦重复，省547克）",
+        "RS4 Mini（可选：400级台阶+观景台人多，手持Active防抖更轻松）",
+        "SmallRig RM 40C · DJI Mic 3"
+      ],
+      "dp_tip": "16mm只装单片ND（别叠黑柔避免暗角）；FX5开ISO 800 + 180度快门。"
+    }
+  },
+  {
+    "id": "11_dec28_tokyo_shibuyasky",
+    "city": "东京",
+    "city_tag": "东京 · 第4天",
+    "date_label": "12月28日 周一 · teamLab、涩谷Sky日落与和牛烧肉",
+    "sunset": "4:35 PM",
+    "gimbal_time": "6:30 - 7:00 PM",
+    "gimbal_loc": "涩谷夜景与新宿回忆横丁（禁用稳定器场馆外）",
+    "gimbal_tip": "After Shibuya Sky, deploy RS4 Mini for neon street tracking & steamy yakitori alleys.",
+    "center": [
+      35.695,
+      139.745
+    ],
+    "zoom": 12,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6612,
+            139.7405
+          ],
+          [
+            35.6984,
+            139.7731
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.713,
+            139.7928
+          ],
+          [
+            35.6984,
+            139.7731
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6984,
+            139.7731
+          ],
+          [
+            35.7295,
+            139.7109
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.7295,
+            139.7109
+          ],
+          [
+            35.6584,
+            139.7022
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            35.6584,
+            139.7022
+          ],
+          [
+            35.6929,
+            139.6995
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 35.6612,
+        "lon": 139.7405,
+        "kind": "photo",
+        "label": "teamLab 8:30 AM",
+        "dx": -10,
+        "dy": -60,
+        "time": "8:30 AM",
+        "title": "teamLab Borderless 麻布台（5人已订）",
+        "tag": "BOOKED 8:30",
+        "tip": "7:50酒店出发 · 8:30首场入园！确认号 AWRCV3VTKCTJ-0002 & AFLNHCHTJJN3",
+        "place": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM, Azabudai Hills, Tokyo, Japan"
+      },
+      {
+        "num": 2,
+        "lat": 35.6984,
+        "lon": 139.7731,
+        "kind": "photo",
+        "label": "Akihabara",
+        "dx": 28,
+        "dy": 10,
+        "time": "11:15 AM",
+        "title": "秋叶原电器动漫街",
+        "tag": "PHOTO SPOT",
+        "tip": "复古游戏、动漫招牌与中央通",
+        "place": "Akihabara Electric Town, Chiyoda, Tokyo, Japan"
+      },
+      {
+        "num": 3,
+        "lat": 35.7295,
+        "lon": 139.7109,
+        "kind": "food",
+        "label": "Lunch: Mutekiya",
+        "dx": -140,
+        "dy": -56,
+        "time": "12:30 PM",
+        "title": "午餐：无敌家拉面（池袋）",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "招牌浓厚豚骨叉烧拉面 + 逛动漫城（或在麻布台吃午餐）",
+        "place": "Mutekiya Ramen, 1-17-1 Minamiikebukuro, Toshima, Tokyo, Japan"
+      },
+      {
+        "num": 4,
+        "lat": 35.6584,
+        "lon": 139.7022,
+        "kind": "photo",
+        "label": "Shibuya Sky 3:20 PM",
+        "dx": 28,
+        "dy": -14,
+        "time": "3:20 PM",
+        "title": "Shibuya Sky 涩谷天空日落（4人已订）",
+        "tag": "BOOKED 3:20",
+        "tip": "15:20入场！务必带护照！包包/稳定器需存柜，相机需挂绳",
+        "place": "SHIBUYA SKY, Shibuya Scramble Square, Tokyo, Japan"
+      },
+      {
+        "num": 5,
+        "lat": 35.6945,
+        "lon": 139.7015,
+        "kind": "food",
+        "label": "Toraji BBQ 7 PM",
+        "dx": -190,
+        "dy": -18,
+        "time": "7:00 PM",
+        "title": "晚餐：叙叙苑/Toraji 新宿和牛烧肉（5人已订）",
+        "tag": "BOOKED #45442",
+        "tip": "19:00 已订桌 #45442！厚切日式和牛烧肉，就在酒店附近",
+        "place": "Yakiniku Toraji Shinjuku, Kabukicho, Shinjuku, Tokyo, Japan"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "合羽桥道具街",
+        "near": "浅草附近 · +30分钟",
+        "lat": 35.7124,
+        "lon": 139.7888,
+        "tip": "日本厨刀与逼真食物模型一条街",
+        "place": "Kappabashi Kitchen Street, Tokyo"
+      },
+      {
+        "title": "涩谷 MEGA 唐吉诃德",
+        "near": "第4站步行4分钟",
+        "lat": 35.6602,
+        "lon": 139.6975,
+        "tip": "免税零食、药妆与伴手礼一站购齐",
+        "place": "MEGA Don Quijote Shibuya, Tokyo"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Shibuya Crossing (after Shibuya Sky!): walk right through the center of the scramble in wide 16mm POV",
+        "Center-Gai neon push-in: fast-paced energetic glide past glowing kanji signs & arcade fronts",
+        "Omoide Yokocho: slow intimate low-mode walk through steamy yakitori smoke & red lanterns"
+      ],
+      "photo_lens": "A1 II + 35mm GM & 16-35mm GM II",
+      "photo_shots": [
+        "Senso-ji (7:30 AM): 16-35mm empty Kaminarimon gate & Nakamise-dori before crowds arrive",
+        "Shibuya Sky (3:20 PM — NO gimbal/tripod on roof! Neck-strap camera only): sunset over Shibuya Crossing & Mt. Fuji silhouette"
+      ]
+    },
+    "date": "2026-12-28",
+    "end_date": "2026-12-28",
+    "gear": {
+      "rs4_rating": 1,
+      "rs4_label": "留酒店（1/10）",
+      "bring": [
+        "A1 II（务必装颈带/腕带，Shibuya Sky 硬性规定！）",
+        "16mm f/1.8 G（teamLab 暗光大光圈神器）",
+        "35mm f/1.4 GM（街拍与人像）",
+        "70-180mm G2（涩谷天空拍富士山日落与东京塔）",
+        "FX5（可选纯手持，利用12800基准ISO拍teamLab）"
+      ],
+      "leave": [
+        "RS4 Mini（teamLab 与 Shibuya Sky 均严格禁用稳定器！）",
+        "16-35mm GM II（f/2.8在teamLab太暗）",
+        "SmallRig RM 40C · JetMag ND"
+      ],
+      "dp_tip": "Shibuya Sky 天台禁止带包/帽子/松动镜头盖，只能带挂绳相机！teamLab内不装滤镜。"
+    }
+  },
+  {
+    "id": "12_jan04_huangshan_day1",
+    "city": "黄山",
+    "city_tag": "黄山 · 第1天",
+    "date_label": "1月4日 周一 · 云谷索道上山与光明顶日落",
+    "sunset": "5:25 PM",
+    "gimbal_time": "4:30 - 5:00 PM",
+    "gimbal_loc": "光明顶 360° 落日全景",
+    "gimbal_tip": "Slow ridge walk revealing sea of clouds & winter granite peaks at golden hour.",
+    "center": [
+      30.132,
+      118.174
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            30.089,
+            118.1795
+          ],
+          [
+            30.119,
+            118.187
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            30.119,
+            118.187
+          ],
+          [
+            30.143,
+            118.182
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.143,
+            118.182
+          ],
+          [
+            30.1455,
+            118.176
+          ],
+          [
+            30.1355,
+            118.171
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.1355,
+            118.171
+          ],
+          [
+            30.1308,
+            118.1695
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 30.089,
+        "lon": 118.1795,
+        "kind": "transit",
+        "label": "South Gate Bag Drop",
+        "dx": -210,
+        "dy": -52,
+        "time": "11:30 AM",
+        "title": "汤口南大门换乘中心",
+        "tag": "BAG STORAGE",
+        "tip": "寄存大行李 + 吃顿徽州笋干烧肉、土鸡午餐再上山",
+        "place": "Huangshan Scenic Area South Gate Transfer Center, Anhui, China"
+      },
+      {
+        "num": 2,
+        "lat": 30.119,
+        "lon": 118.187,
+        "kind": "transit",
+        "label": "Yungu Cable Car",
+        "dx": 24,
+        "dy": 12,
+        "time": "12:30 PM",
+        "title": "云谷索道上山",
+        "tag": "CABLE CAR",
+        "tip": "后山平缓路线，10分钟直达山顶",
+        "place": "Yungu Cableway Lower Station, Huangshan, China"
+      },
+      {
+        "num": 3,
+        "lat": 30.1455,
+        "lon": 118.176,
+        "kind": "photo",
+        "label": "Beginning-to-Believe",
+        "dx": -220,
+        "dy": -58,
+        "time": "1:30 PM",
+        "title": "始信峰",
+        "tag": "PHOTO SPOT",
+        "tip": "冬日雾凇奇松与悬崖绝壁",
+        "place": "Shixin Peak, Huangshan, China"
+      },
+      {
+        "num": 4,
+        "lat": 30.1355,
+        "lon": 118.171,
+        "kind": "gimbal",
+        "label": "Bright Summit Sunset",
+        "dx": -230,
+        "dy": 22,
+        "time": "4:30 PM",
+        "title": "光明顶日落",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "17:25日落 · 360°云海视角 · 备用电池贴身保暖！",
+        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
+      },
+      {
+        "num": 5,
+        "lat": 30.1308,
+        "lon": 118.1695,
+        "kind": "start",
+        "label": "Baiyun Hotel",
+        "dx": 28,
+        "dy": 16,
+        "time": "6:00 PM",
+        "title": "入住黄山白云宾馆",
+        "tag": "HOTEL",
+        "tip": "办理入住 + 宾馆餐厅热腾腾山顶晚餐（鸡/猪/牛肉与热汤）",
+        "place": "Huangshan Baiyun Hotel, Huangshan, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "黑虎松与始信观景台",
+        "near": "第3站顺路 · +15分钟",
+        "lat": 30.1448,
+        "lon": 118.1778,
+        "tip": "始信峰步道旁，遒劲冬松挂峭壁",
+        "place": "Black Tiger Pine & Shixin Lookout, Huangshan"
+      },
+      {
+        "title": "白云宾馆暖气茶室姜茶",
+        "near": "第5站 · +30分钟",
+        "lat": 30.1308,
+        "lon": 118.1695,
+        "tip": "日落前后暖身并更换温热电池",
+        "place": "Baiyun Heated Lounge Ginger Tea, Huangshan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Bright Summit ridge walk: slow sweeping reveal walking along frosted stone steps into the sea of clouds",
+        "Golden-hour pan across jagged granite peaks & rime-frosted pines as mist rolls over the ridge",
+        "Back-follow shot of Michelle standing at the cliff railing overlooking the winter cloud sea"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Bright Summit Sunset (5:25 PM): 70-180mm compressing glowing layered ridges & sea of clouds",
+        "Beginning-to-Believe Peak: 16-35mm dramatic vertical cliff drops & twisted snow-dusted pines"
+      ]
+    },
+    "date": "2027-01-04",
+    "end_date": "2027-01-04",
+    "gear": {
+      "rs4_rating": 3,
+      "rs4_label": "留汤口箱子（3/10）",
+      "bring": [
+        "A1 II + 16-35mm f/2.8 GM II（防尘防滴变焦，雾气中免换镜头）",
+        "70-180mm f/2.8 G2（云海群峰层次必带！）",
+        "擦镜布 + 密封拉链袋（防进室内镜头起雾）",
+        "所有备用电池放外套内袋保暖"
+      ],
+      "leave": [
+        "RS4 Mini（山顶大风+陡峭冰阶易抖且累赘）",
+        "FX5（白天用A1 II 8.5档防抖4K60/120p，爬山省1公斤！）",
+        "35mm GM · 16mm f/1.8 · SmallRig RM 40C"
+      ],
+      "dp_tip": "进暖气宾馆前把相机装进密封袋防结露起雾；大行李存汤口南大门。"
+    }
+  },
+  {
+    "id": "13_jan05_huangshan_day2",
+    "city": "黄山",
+    "city_tag": "黄山 · 第2天",
+    "date_label": "1月5日 周二 · 光明顶日出与冬日群峰环线",
+    "sunset": "5:26 PM",
+    "gimbal_time": "10:30 - 11:00 AM",
+    "gimbal_loc": "狮子峰 / 猴子观海脊线",
+    "gimbal_tip": "Gliding past frost-covered pines with sweeping valley mist below.",
+    "center": [
+      30.137,
+      118.168
+    ],
+    "zoom": 14,
+    "segments": [
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.1308,
+            118.1695
+          ],
+          [
+            30.1355,
+            118.171
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.1355,
+            118.171
+          ],
+          [
+            30.1385,
+            118.167
+          ],
+          [
+            30.1445,
+            118.169
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.1445,
+            118.169
+          ],
+          [
+            30.1415,
+            118.1625
+          ],
+          [
+            30.1308,
+            118.1695
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 30.1355,
+        "lon": 118.171,
+        "kind": "photo",
+        "label": "Bright Summit 7 AM",
+        "dx": 28,
+        "dy": -36,
+        "time": "6:30 AM",
+        "title": "光明顶日出",
+        "tag": "HERO PHOTO",
+        "tip": "距白云宾馆步行15分钟 · 约7:05日出（零下6°C注意防风！）",
+        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
+      },
+      {
+        "num": 2,
+        "lat": 30.1308,
+        "lon": 118.1695,
+        "kind": "start",
+        "label": "Baiyun Breakfast",
+        "dx": 28,
+        "dy": 14,
+        "time": "8:00 AM",
+        "title": "白云宾馆热早餐与回暖",
+        "tag": "BREAKFAST",
+        "tip": "房费含早！看完日出回酒店吃热早餐休整",
+        "place": "Huangshan Baiyun Hotel, Huangshan, China"
+      },
+      {
+        "num": 3,
+        "lat": 30.1385,
+        "lon": 118.167,
+        "kind": "photo",
+        "label": "Flying-Over Rock",
+        "dx": -185,
+        "dy": -16,
+        "time": "9:45 AM",
+        "title": "飞来石",
+        "tag": "PHOTO SPOT",
+        "tip": "云海之上的传奇巨石",
+        "place": "Flying-Over Rock (Feilaishi), Huangshan, China"
+      },
+      {
+        "num": 4,
+        "lat": 30.1445,
+        "lon": 118.169,
+        "kind": "gimbal",
+        "label": "Lion Peak Ridge",
+        "dx": -190,
+        "dy": -60,
+        "time": "10:30 AM",
+        "title": "狮子峰 / 猴子观海与山顶简餐",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "北海/西海宾馆热面午餐 + 群峰水墨画卷",
+        "place": "Lion Peak (Shizifeng), Huangshan, China"
+      },
+      {
+        "num": 5,
+        "lat": 30.1415,
+        "lon": 118.1625,
+        "kind": "photo",
+        "label": "Cloud-Dispelling Pav",
+        "dx": -235,
+        "dy": 22,
+        "time": "4:30 PM",
+        "title": "排云亭日落与晚餐",
+        "tag": "HERO PHOTO",
+        "tip": "西海大峡谷落日 -> 回白云宾馆享用热晚餐",
+        "place": "Cloud-Dispelling Pavilion (Paiyunting), Huangshan, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "鳌鱼峰",
+        "near": "第2站南侧15分钟",
+        "lat": 30.1282,
+        "lon": 118.1682,
+        "tip": "绝美备选日出/日落山脊机位",
+        "place": "Aoyu Peak (Turtle Peak), Huangshan"
+      },
+      {
+        "title": "北海梦笔生花",
+        "near": "第4站旁5分钟",
+        "lat": 30.1432,
+        "lon": 118.1715,
+        "tip": "经典中国水墨画石峰奇松",
+        "place": "North Sea (Beihai) Brush Peak, Huangshan"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
+      "gimbal_shots": [
+        "Lion Peak -> Monkey Watching the Sea: smooth gliding walk past frost-covered pine silhouettes",
+        "Slow boom-up reveal from a frosted stone stairway opening onto the sheer North Sea canyon",
+        "Cinematic slow-mo (60fps) of drifting winter mist weaving through granite spires"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
+      "photo_shots": [
+        "Bright Summit Sunrise (7:05 AM): warm alpenglow hitting frosted peaks — keep spare NP-FZ100s in inside coat pocket!",
+        "Flying-Over Rock & Cloud-Dispelling Pavilion: 70-180mm ink-painting compositions of misty peaks"
+      ]
+    },
+    "date": "2027-01-05",
+    "end_date": "2027-01-05",
+    "gear": {
+      "rs4_rating": 2,
+      "rs4_label": "留汤口/酒店（2/10）",
+      "bring": [
+        "A1 II + 16-35mm f/2.8 GM II（6:30光明顶日出广角）",
+        "70-180mm f/2.8 G2（90%黄山大片都靠这支！）",
+        "JetMag ND（可选长曝光云海）",
+        "贴身保暖备用电池（清晨零下6°C！）"
+      ],
+      "leave": [
+        "RS4 Mini · FX5 · 35mm GM · 16mm f/1.8 · SmallRig RM 40C"
+      ],
+      "dp_tip": "全程装遮光罩挡风雪；全天10小时山路，轻装最关键。"
+    }
+  },
+  {
+    "id": "14_jan06_hongcun",
+    "city": "宏村",
+    "city_tag": "宏村 · 古村水乡",
+    "date_label": "1月6日 周三 · 徽派水乡古村与月沼倒影",
+    "sunset": "5:27 PM",
+    "gimbal_time": "5:15 - 5:45 PM",
+    "gimbal_loc": "月沼蓝调倒影与青石板古巷",
+    "gimbal_tip": "Mirror-still lantern reflections on white Huizhou walls at blue hour.",
+    "center": [
+      30.0025,
+      117.9865
+    ],
+    "zoom": 16,
+    "segments": [
+      {
+        "type": "walk",
+        "pts": [
+          [
+            29.9998,
+            117.9863
+          ],
+          [
+            30.0012,
+            117.9868
+          ],
+          [
+            30.0028,
+            117.9875
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.0028,
+            117.9875
+          ],
+          [
+            30.0038,
+            117.9862
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.0038,
+            117.9862
+          ],
+          [
+            30.0046,
+            117.985
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.0046,
+            117.985
+          ],
+          [
+            30.0016,
+            117.9855
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 29.9998,
+        "lon": 117.9863,
+        "kind": "transit",
+        "label": "Hongcun South Gate",
+        "dx": 26,
+        "dy": 14,
+        "time": "1:30 PM",
+        "title": "抵达宏村景区",
+        "tag": "TRANSIT",
+        "tip": "索道下山取行李 -> 滴滴约50分钟直达宏村",
+        "place": "Hongcun Scenic Area South Gate, Yi County, Huangshan, China"
+      },
+      {
+        "num": 2,
+        "lat": 30.0028,
+        "lon": 117.9875,
+        "kind": "start",
+        "label": "She De Yuan Inn",
+        "dx": 28,
+        "dy": -20,
+        "time": "2:00 PM",
+        "title": "入住舍得园精品民宿",
+        "tag": "HOTEL",
+        "tip": "景区内（9.6分）· 放行李稍作休息",
+        "place": "Hongcun Shedeyuan Homestay, Hongcun, Huangshan, China"
+      },
+      {
+        "num": 3,
+        "lat": 30.0046,
+        "lon": 117.985,
+        "kind": "photo",
+        "label": "Ancient Alleys",
+        "dx": -170,
+        "dy": -58,
+        "time": "3:30 PM",
+        "title": "月沼得月楼午餐与承志堂",
+        "tag": "PHOTO SPOT",
+        "tip": "湖畔吃毛豆腐/笋干烧肉/炖土鸡 + 逛古宅木雕",
+        "place": "Chengzhi Hall, Hongcun, Huangshan, China"
+      },
+      {
+        "num": 4,
+        "lat": 30.0038,
+        "lon": 117.9862,
+        "kind": "gimbal",
+        "label": "Moon Pond Blue Hr",
+        "dx": -235,
+        "dy": 20,
+        "time": "5:15 PM",
+        "title": "月沼蓝调倒影与民宿晚餐",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "30分钟稳定器滑拍粉墙黛瓦倒影 -> 民宿旁庭院晚餐",
+        "place": "Moon Pond (Yuezhao), Hongcun, Huangshan, China"
+      },
+      {
+        "num": 5,
+        "lat": 30.0016,
+        "lon": 117.9855,
+        "kind": "photo",
+        "label": "South Lake Sunrise",
+        "dx": -205,
+        "dy": -20,
+        "time": "7:00 AM+",
+        "title": "次日清晨 7:00 南湖晨雾",
+        "tag": "HERO PHOTO",
+        "tip": "1月7日旅游团前拍静谧南湖画桥 -> 滴滴去黄山机场",
+        "place": "Hongcun South Lake, Huangshan, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "南湖书院",
+        "near": "第5站湖畔 · +20分钟",
+        "lat": 30.0014,
+        "lon": 117.9862,
+        "tip": "南湖边明清古书院，清幽雅致",
+        "place": "Nanhu Academy (South Lake School), Hongcun"
+      },
+      {
+        "title": "塔川村山坡观景台",
+        "near": "滴滴8分钟 · +45分钟",
+        "lat": 30.0155,
+        "lon": 117.997,
+        "tip": "俯瞰层叠徽派白墙青瓦村落",
+        "place": "Tachuan Village Hillside Overlook, Hongcun"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_shots": [
+        "Moon Pond (blue hour, 5:15 PM): water-level glide skimming mirror-still red lantern reflections on white Huizhou walls",
+        "Quiet ancient alley push-in: slow walk down narrow cobblestone lanes with warm glowing doorways",
+        "South Lake arched bridge walk: gentle tracking shot crossing the stone bridge at dusk"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 16-35mm GM II",
+      "photo_shots": [
+        "Moon Pond blue hour: 16-35mm crisp symmetrical reflection of curved white eaves & red lanterns",
+        "South Lake Sunrise (Jan 7, 7:00 AM): misty calm water reflections before day-tripper tour buses arrive"
+      ]
+    },
+    "date": "2027-01-06",
+    "end_date": "2027-01-07",
+    "gear": {
+      "rs4_rating": 9,
+      "rs4_label": "强烈建议带（9/10）",
+      "bring": [
+        "FX5 + 16mm f/1.8 G 配 RS4 Mini（平坦石板巷与月沼镜面滑拍！）",
+        "A1 II + 35mm f/1.4 GM（古巷木门与灯笼人像）",
+        "单片 JetMag 黑柔滤镜（柔美灯笼光晕）"
+      ],
+      "leave": [
+        "16-35mm GM II（定焦更轻更快）",
+        "70-180mm G2（留民宿，次日南湖晨拍可带10分钟）",
+        "SmallRig RM 40C"
+      ],
+      "dp_tip": "FX5开Active防抖（~1.1x裁切）可消除16mm装黑柔的暗角；月沼蓝调用ISO 4000。"
+    }
+  },
+  {
+    "id": "15_jan08_wulong",
+    "city": "重庆",
+    "city_tag": "重庆 · 武隆包车",
+    "date_label": "1月8日 周五 · 武隆天生三桥私人包车游",
+    "sunset": "6:11 PM",
+    "gimbal_time": "10:30 - 11:00 AM",
+    "gimbal_loc": "天龙桥与青龙桥 200 米巨型天坑拱门",
+    "gimbal_tip": "Epic low-angle upward tracking through 200m stone arches as sunbeams pierce mist!",
+    "center": [
+      29.431,
+      107.8015
+    ],
+    "zoom": 14,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            29.4235,
+            107.7915
+          ],
+          [
+            29.4295,
+            107.801
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            29.4295,
+            107.801
+          ],
+          [
+            29.4312,
+            107.8025
+          ],
+          [
+            29.4342,
+            107.8045
+          ],
+          [
+            29.4368,
+            107.8075
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            29.4368,
+            107.8075
+          ],
+          [
+            29.4215,
+            107.813
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 29.4235,
+        "lon": 107.7915,
+        "kind": "transit",
+        "label": "Wulong Visitor Ctr",
+        "dx": -15,
+        "dy": 28,
+        "time": "10:15 AM",
+        "title": "尼依格罗早餐 -> 7:30 接车抵达武隆",
+        "tag": "BOOKED 7:30 AM",
+        "tip": "酒店含江景早餐 -> 私人包车约10:15到达武隆",
+        "place": "Wulong Karst Tourist Center, Chongqing, China"
+      },
+      {
+        "num": 2,
+        "lat": 29.4295,
+        "lon": 107.801,
+        "kind": "transit",
+        "label": "Cliff Elevator",
+        "dx": -165,
+        "dy": -48,
+        "time": "10:30 AM",
+        "title": "悬崖玻璃观光电梯下谷",
+        "tag": "ENTRY",
+        "tip": "垂直降入200米深喀斯特天坑",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+      },
+      {
+        "num": 3,
+        "lat": 29.4312,
+        "lon": 107.8025,
+        "kind": "gimbal",
+        "label": "3 Natural Bridges",
+        "dx": 28,
+        "dy": -16,
+        "time": "10:30 AM",
+        "title": "天龙桥、青龙桥与天福官驿",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "丁达尔光束最佳时段！《满城尽带黄金甲》古驿站",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+      },
+      {
+        "num": 4,
+        "lat": 29.4368,
+        "lon": 107.8075,
+        "kind": "photo",
+        "label": "Heilong Bridge",
+        "dx": -160,
+        "dy": -58,
+        "time": "12:00 PM",
+        "title": "黑龙桥瀑布与仙女镇川菜午餐",
+        "tag": "HERO PHOTO",
+        "tip": "嘱咐向导点鸡/猪/牛肉川菜（不吃内脏/羊肉）",
+        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+      },
+      {
+        "num": 5,
+        "lat": 29.4215,
+        "lon": 107.813,
+        "kind": "photo",
+        "label": "Longshuixia Gorge",
+        "dx": -180,
+        "dy": 28,
+        "time": "2:00 PM",
+        "title": "龙水峡地缝 -> 返渝 IFS 晚餐",
+        "tag": "PHOTO SPOT",
+        "tip": "壮观地缝瀑布 -> 返回重庆在尼依格罗楼下 IFS 轻松吃晚餐",
+        "place": "Longshuixia Fissure Gorge, Wulong, Chongqing, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "武隆悬崖玻璃眺台",
+        "near": "第2站旁 · +15分钟",
+        "lat": 29.429,
+        "lon": 107.8005,
+        "tip": "俯瞰深谷的悬空玻璃观景台",
+        "place": "Wulong Glass Cliff Viewing Deck, Chongqing"
+      },
+      {
+        "title": "仙女山高山草甸",
+        "near": "车程20分钟 · +1.5小时",
+        "lat": 29.4555,
+        "lon": 107.743,
+        "tip": "冬日雪原草甸（视路况与天色而定）",
+        "place": "Fairy Mountain Alpine Meadow, Chongqing"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Upward Tilt / Low-Mode",
+      "gimbal_shots": [
+        "Three Natural Bridges (10:30 AM sunbeam window!): low-angle upward tracking walking under 200m Tianlong & Qinglong stone arches",
+        "Ancient Posthouse courtyard reveal: glide down the stone steps framing the tiny tiled courtyard dwarfed by giant cliffs",
+        "Longshuixia Gorge: smooth walk along narrow canyon boardwalks past cascading waterfalls"
+      ],
+      "photo_lens": "A1 II + 16-35mm GM II & 35mm GM",
+      "photo_shots": [
+        "Tianlong Arch sunbeams: 16mm ultra-wide placing Michelle small on the path for jaw-dropping scale",
+        "Ancient Posthouse from above: classic cinematic frame of the courtyard nested in the karst sinkhole"
+      ]
+    },
+    "date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "gear": {
+      "rs4_rating": 7,
+      "rs4_label": "带·放包车上（7/10）",
+      "bring": [
+        "FX5 + 16mm f/1.8 G + RS4 Mini（仰拍200米巨型石桥震撼运镜）",
+        "A1 II + 16-35mm f/2.8 GM II（防瀑布水雾）",
+        "擦镜布（地缝水雾大）"
+      ],
+      "leave": [
+        "35mm GM · 70-180mm G2（峡谷太深太窄用不到长焦）",
+        "SmallRig RM 40C · 黑柔滤镜"
+      ],
+      "dp_tip": "全程私人包车，遇水雾或累了随时把稳定器放车里即可。"
+    }
+  },
+  {
+    "id": "16_jan09_chongqing_cyberpunk",
+    "city": "重庆",
+    "city_tag": "重庆 · 赛博8D魔幻城",
+    "date_label": "1月9-10日 周六-日 · 8D赛博山城与老火锅",
+    "sunset": "6:12 PM",
+    "gimbal_time": "7:00 - 7:30 PM",
+    "gimbal_loc": "千厮门大桥 -> 洪崖洞 -> 十八梯赛博霓虹",
+    "gimbal_tip": "Full Blade Runner neon walk: bridge panorama into Hongya Cave & Deyi World towers!",
+    "center": [
+      29.561,
+      106.564
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            29.5734,
+            106.5784
+          ],
+          [
+            29.5553,
+            106.5396
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            29.5553,
+            106.5396
+          ],
+          [
+            29.5515,
+            106.572
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            29.5515,
+            106.572
+          ],
+          [
+            29.5592,
+            106.5762
+          ],
+          [
+            29.5625,
+            106.5795
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            29.5625,
+            106.5795
+          ],
+          [
+            29.564,
+            106.5815
+          ],
+          [
+            29.557,
+            106.5768
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 29.5734,
+        "lon": 106.5784,
+        "kind": "start",
+        "label": "Niccolo Chongqing",
+        "dx": -190,
+        "dy": -54,
+        "time": "10:00 AM",
+        "title": "重庆尼依格罗酒店",
+        "tag": "HOTEL",
+        "tip": "含免费高空江景早餐，直面来福士！",
+        "place": "Niccolo Chongqing, Jiangbei, Chongqing, China"
+      },
+      {
+        "num": 2,
+        "lat": 29.5553,
+        "lon": 106.5396,
+        "kind": "photo",
+        "label": "Liziba Monorail",
+        "dx": -20,
+        "dy": -58,
+        "time": "11:30 AM",
+        "title": "李子坝轻轨穿楼与下浩里咖啡",
+        "tag": "PHOTO / CAFE",
+        "tip": "经典轻轨穿楼 + 悬崖复古咖啡馆",
+        "place": "Liziba Station, Yuzhong, Chongqing, China"
+      },
+      {
+        "num": 3,
+        "lat": 29.5515,
+        "lon": 106.572,
+        "kind": "food",
+        "label": "Shibati Steps",
+        "dx": -175,
+        "dy": 22,
+        "time": "2:30 PM",
+        "title": "花市豌杂面午餐与十八梯",
+        "tag": "VIRAL FOOD",
+        "tip": "正宗豌豆肉末重庆小面 + 老山城阶梯与搪瓷杯冰淇淋",
+        "place": "Shibati Traditional Area, Yuzhong, Chongqing, China"
+      },
+      {
+        "num": 4,
+        "lat": 29.5592,
+        "lon": 106.5762,
+        "kind": "photo",
+        "label": "Kuixinglou 22F",
+        "dx": 30,
+        "dy": 8,
+        "time": "4:30 PM",
+        "title": "魁星楼（1楼=22楼）",
+        "tag": "PHOTO SPOT",
+        "tip": "魔幻8D广场与长江索道",
+        "place": "Kuixinglou, Yuzhong, Chongqing, China"
+      },
+      {
+        "num": 5,
+        "lat": 29.564,
+        "lon": 106.5815,
+        "kind": "gimbal",
+        "label": "Hongya Cave Neon",
+        "dx": -160,
+        "dy": -60,
+        "time": "7:00 PM",
+        "title": "千厮门 -> 洪崖洞 -> 佩姐老火锅",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "洪崖洞蓝调夜景 + 鸳鸯锅涮安格斯肥牛/五花肉/嫩鸡肉（不点毛肚鸭肠！）",
+        "place": "Hongyadong Folk Custom Scene Area, Yuzhong, Chongqing, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "来福士探索舱云端廊桥",
+        "near": "第5站步行10分钟",
+        "lat": 29.5661,
+        "lon": 106.5872,
+        "tip": "250米高空横向水晶连廊俯瞰两江交汇",
+        "place": "Raffles City The Crystal Deck, Chongqing"
+      },
+      {
+        "title": "南山一棵树观景台",
+        "near": "滴滴20分钟 · +1小时",
+        "lat": 29.5468,
+        "lon": 106.605,
+        "tip": "夜览渝中半岛全景天际线",
+        "place": "Nanshan Yikeshu Night Lookout, Chongqing"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + FPV",
+      "gimbal_shots": [
+        "Qiansimen Bridge -> Hongya Cave: sweeping cyberpunk walk looking across at the glowing golden cliffside fortress",
+        "Deyi World neon plaza: low-angle upward tilt surrounded by towering LED walls & multi-tier Blade Runner walkways",
+        "Air-Raid Shelter Hotpot entrance: moody underground tunnel walk into neon-lit concrete bunker"
+      ],
+      "photo_lens": "A1 II + 70-180mm G2 & 35mm f/1.4 GM",
+      "photo_shots": [
+        "Liziba Station: 70-180mm clean shot of the monorail literally entering the residential tower",
+        "Hongya Cave from Qiansimen Bridge + Kuixinglou 22F plaza: iconic 8D vertical cyberpunk frames"
+      ]
+    },
+    "date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "gear": {
+      "rs4_rating": 10,
+      "rs4_label": "必带满分！（10/10）",
+      "bring": [
+        "FX5 + 16mm f/1.8 G + RS4 Mini（全行程第一赛博视频城市！）",
+        "A1 II + 35mm f/1.4 GM（夜景街拍与人像）",
+        "70-180mm f/2.8 G2（压缩8D桥梁、轻轨与洪崖洞）",
+        "SmallRig RM 40C（红/青赛博人像补光！）+ 单片黑柔"
+      ],
+      "leave": [
+        "16-35mm GM II（夜晚f/2.8偏暗，16+35定焦大光圈完胜）"
+      ],
+      "dp_tip": "FX5用f/2.0-2.8 + 基准ISO 4000/12800 + Active裁切消暗角；上稳定器时IBIS关或标准。"
+    }
+  }
+]
