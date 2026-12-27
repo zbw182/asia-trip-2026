@@ -673,9 +673,35 @@ function applyChrome() {
   document.getElementById("optTitle").textContent = t.opt;
 }
 
+function saveLangPref(lang) {
+  try { localStorage.setItem("asia_trip_lang", lang); } catch (e) {}
+  try { document.cookie = `asia_trip_lang=${lang}; max-age=31536000; path=/; SameSite=Lax`; } catch (e) {}
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url.toString());
+  } catch (e) {}
+}
+
+function getSavedLangPref() {
+  try {
+    const p = new URLSearchParams(window.location.search).get("lang");
+    if (p === "zh" || p === "en") return p;
+  } catch (e) {}
+  try {
+    const ls = localStorage.getItem("asia_trip_lang");
+    if (ls === "zh" || ls === "en") return ls;
+  } catch (e) {}
+  try {
+    const m = document.cookie.match(/(?:^|;\s*)asia_trip_lang=(zh|en)/);
+    if (m) return m[1];
+  } catch (e) {}
+  return "en";
+}
+
 async function loadLang(lang, keepDayId) {
   currentLang = lang === "zh" ? "zh" : "en";
-  try { localStorage.setItem("asia_trip_lang", currentLang); } catch (e) {}
+  saveLangPref(currentLang);
   applyChrome();
   const file = currentLang === "zh" ? "days_zh.json" : "days.json";
   if (!daysCache[currentLang]) {
@@ -704,8 +730,7 @@ async function loadLang(lang, keepDayId) {
 }
 
 async function init() {
-  let saved = "en";
-  try { saved = localStorage.getItem("asia_trip_lang") || "en"; } catch (e) {}
+  const saved = getSavedLangPref();
   document.getElementById("langToggle").addEventListener("click", () => {
     const curId = filtered[currentIdx] ? filtered[currentIdx].id : null;
     loadLang(currentLang === "en" ? "zh" : "en", curId);
