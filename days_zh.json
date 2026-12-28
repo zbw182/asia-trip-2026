@@ -2498,17 +2498,205 @@
     }
   },
   {
-    "id": "12_jan04_huangshan_day1",
-    "city": "黄山",
-    "city_tag": "黄山 · 第1天",
-    "date_label": "1月4日 周一 · 云谷索道上山与光明顶日落",
-    "sunset": "5:25 PM",
-    "gimbal_time": "4:30 - 5:00 PM",
-    "gimbal_loc": "光明顶 360° 落日全景",
-    "gimbal_tip": "Slow ridge walk revealing sea of clouds & winter granite peaks at golden hour.",
+    "id": "12_dec30_hangzhou_westlake",
+    "city": "杭州",
+    "city_tag": "杭州 · 西湖全景",
+    "date_label": "12月30日–1月3日 · 西湖断桥、苏堤与雷峰夕照",
+    "sunset": "5:08 PM",
+    "gimbal_time": "4:15 - 4:45 PM",
+    "gimbal_loc": "苏堤与西湖岸线日落",
+    "gimbal_tip": "金色余晖下沿垂柳湖岸顺滑跟拍，远眺雷峰塔倒影。",
     "center": [
-      30.132,
-      118.174
+      30.246,
+      120.145
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2585,
+            120.1516
+          ],
+          [
+            30.2535,
+            120.1432
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2535,
+            120.1432
+          ],
+          [
+            30.2368,
+            120.1376
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2368,
+            120.1376
+          ],
+          [
+            30.2312,
+            120.1487
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            30.2312,
+            120.1487
+          ],
+          [
+            30.2572,
+            120.1636
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 30.2585,
+        "lon": 120.1516,
+        "kind": "photo",
+        "label": "断桥残雪",
+        "dx": 22,
+        "dy": -36,
+        "time": "9:30 AM",
+        "title": "断桥与白堤漫步",
+        "tag": "HERO PHOTO",
+        "tip": "冬日薄雾西湖倒影与手划木船",
+        "place": "Broken Bridge, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 2,
+        "lat": 30.2535,
+        "lon": 120.1432,
+        "kind": "food",
+        "label": "午餐：知味观/外婆家",
+        "dx": -190,
+        "dy": -40,
+        "time": "12:00 PM",
+        "title": "午餐：知味观 或 外婆家",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "经典杭帮菜：东坡肉、茶香鸡与炒饭（不点内脏）",
+        "place": "Zhiweiguan, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 3,
+        "lat": 30.2368,
+        "lon": 120.1376,
+        "kind": "gimbal",
+        "label": "苏堤稳定器滑拍",
+        "dx": -175,
+        "dy": 16,
+        "time": "3:45 PM",
+        "title": "苏堤与西湖游船",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "石拱桥与湖畔垂柳金色光影",
+        "place": "Su Causeway, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 4,
+        "lat": 30.2312,
+        "lon": 120.1487,
+        "kind": "photo",
+        "label": "雷峰夕照",
+        "dx": 24,
+        "dy": 18,
+        "time": "4:45 PM",
+        "title": "雷峰塔日落",
+        "tag": "HERO PHOTO",
+        "tip": "17:08 日落 · 金色宝塔倒映西湖水面",
+        "place": "Leifeng Pagoda, Hangzhou, China"
+      },
+      {
+        "num": 5,
+        "lat": 30.2572,
+        "lon": 120.1636,
+        "kind": "food",
+        "label": "湖滨 in77 晚餐",
+        "dx": 24,
+        "dy": -14,
+        "time": "6:30 PM",
+        "title": "湖滨银泰 in77 与音乐喷泉",
+        "tag": "DINNER",
+        "tip": "湖畔逛街晚餐与夜景喷泉",
+        "place": "Hubin Yintai in77, Hangzhou, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "三潭印月（乘船登岛）",
+        "near": "第3站附近 · +45分钟",
+        "lat": 30.2389,
+        "lon": 120.1456,
+        "tip": "一元人民币背面同款湖心石塔",
+        "place": "Three Pools Mirroring the Moon, West Lake, Hangzhou, China"
+      },
+      {
+        "title": "河坊街与南宋御街",
+        "near": "第5站附近 · +40分钟",
+        "lat": 30.2408,
+        "lon": 120.1695,
+        "tip": "古色古香灯笼步行街与特色小吃",
+        "place": "Hefang Street, Hangzhou, China"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 G · 平移跟随",
+      "gimbal_shots": [
+        "苏堤石拱桥：垂柳前景下顺滑前推，远望薄雾西湖",
+        "西湖手划船：水面低角度平稳漂移靠近亮灯雷峰塔",
+        "湖滨蓝调：侧移拍亮灯亭台与湖面倒影"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM 与 70-180mm G2",
+      "photo_shots": [
+        "断桥/白堤：70-180mm 长焦压缩薄雾中的木船与远山",
+        "雷峰夕照（17:08）：70-180mm 拍金色宝塔剪影与落日余晖"
+      ]
+    },
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "建议携带（8/10）",
+      "bring": [
+        "A1 II + 35mm f/1.4 GM + 70-180mm G2（薄雾木船与雷峰塔！）",
+        "FX5 + 16mm f/1.8 G + RS4 Mini（平坦湖岸超稳！）",
+        "单片黑柔滤镜"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ],
+      "dp_tip": "西湖全程平坦，RS4 Mini 运镜非常轻松，70-180mm 拍远山木船绝美！"
+    },
+    "date": "2026-12-30",
+    "end_date": "2027-01-03"
+  },
+  {
+    "id": "13_jan04_hangzhou_tea_temples",
+    "city": "杭州",
+    "city_tag": "杭州 · 禅寺茶山",
+    "date_label": "1月4日–6日 · 灵隐寺、龙井茶村与云栖竹径",
+    "sunset": "5:12 PM",
+    "gimbal_time": "2:00 - 2:30 PM",
+    "gimbal_loc": "龙井茶山与云栖竹径竹林",
+    "gimbal_tip": "清幽翠绿茶园与参天竹海中的电影感运镜。",
+    "center": [
+      30.228,
+      120.106
     ],
     "zoom": 13,
     "segments": [
@@ -2516,12 +2704,12 @@
         "type": "transit",
         "pts": [
           [
-            30.089,
-            118.1795
+            30.2408,
+            120.1014
           ],
           [
-            30.119,
-            118.187
+            30.2202,
+            120.1112
           ]
         ]
       },
@@ -2529,42 +2717,25 @@
         "type": "transit",
         "pts": [
           [
-            30.119,
-            118.187
+            30.2202,
+            120.1112
           ],
           [
-            30.143,
-            118.182
+            30.2055,
+            120.0888
           ]
         ]
       },
       {
-        "type": "walk",
+        "type": "transit",
         "pts": [
           [
-            30.143,
-            118.182
+            30.2055,
+            120.0888
           ],
           [
-            30.1455,
-            118.176
-          ],
-          [
-            30.1355,
-            118.171
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1355,
-            118.171
-          ],
-          [
-            30.1308,
-            118.1695
+            30.2408,
+            120.1695
           ]
         ]
       }
@@ -2572,500 +2743,108 @@
     "stops": [
       {
         "num": 1,
-        "lat": 30.089,
-        "lon": 118.1795,
-        "kind": "transit",
-        "label": "South Gate Bag Drop",
-        "dx": -210,
-        "dy": -52,
-        "time": "11:30 AM",
-        "title": "汤口南大门换乘中心",
-        "tag": "BAG STORAGE",
-        "tip": "寄存大行李 + 吃顿徽州笋干烧肉、土鸡午餐再上山",
-        "place": "Huangshan Scenic Area South Gate Transfer Center, Anhui, China"
-      },
-      {
-        "num": 2,
-        "lat": 30.119,
-        "lon": 118.187,
-        "kind": "transit",
-        "label": "Yungu Cable Car",
-        "dx": 24,
-        "dy": 12,
-        "time": "12:30 PM",
-        "title": "云谷索道上山",
-        "tag": "CABLE CAR",
-        "tip": "后山平缓路线，10分钟直达山顶",
-        "place": "Yungu Cableway Lower Station, Huangshan, China"
-      },
-      {
-        "num": 3,
-        "lat": 30.1455,
-        "lon": 118.176,
+        "lat": 30.2408,
+        "lon": 120.1014,
         "kind": "photo",
-        "label": "Beginning-to-Believe",
-        "dx": -220,
-        "dy": -58,
-        "time": "1:30 PM",
-        "title": "始信峰",
-        "tag": "PHOTO SPOT",
-        "tip": "冬日雾凇奇松与悬崖绝壁",
-        "place": "Shixin Peak, Huangshan, China"
-      },
-      {
-        "num": 4,
-        "lat": 30.1355,
-        "lon": 118.171,
-        "kind": "gimbal",
-        "label": "Bright Summit Sunset",
-        "dx": -230,
-        "dy": 22,
-        "time": "4:30 PM",
-        "title": "光明顶日落",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "17:25日落 · 360°云海视角 · 备用电池贴身保暖！",
-        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "kind": "start",
-        "label": "Baiyun Hotel",
-        "dx": 28,
-        "dy": 16,
-        "time": "6:00 PM",
-        "title": "入住黄山白云宾馆",
-        "tag": "HOTEL",
-        "tip": "办理入住 + 宾馆餐厅热腾腾山顶晚餐（鸡/猪/牛肉与热汤）",
-        "place": "Huangshan Baiyun Hotel, Huangshan, China"
-      }
-    ],
-    "optionals": [
-      {
-        "title": "黑虎松与始信观景台",
-        "near": "第3站顺路 · +15分钟",
-        "lat": 30.1448,
-        "lon": 118.1778,
-        "tip": "始信峰步道旁，遒劲冬松挂峭壁",
-        "place": "Black Tiger Pine & Shixin Lookout, Huangshan"
-      },
-      {
-        "title": "白云宾馆暖气茶室姜茶",
-        "near": "第5站 · +30分钟",
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "tip": "日落前后暖身并更换温热电池",
-        "place": "Baiyun Heated Lounge Ginger Tea, Huangshan"
-      }
-    ],
-    "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
-      "gimbal_shots": [
-        "Bright Summit ridge walk: slow sweeping reveal walking along frosted stone steps into the sea of clouds",
-        "Golden-hour pan across jagged granite peaks & rime-frosted pines as mist rolls over the ridge",
-        "Back-follow shot of Michelle standing at the cliff railing overlooking the winter cloud sea"
-      ],
-      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
-      "photo_shots": [
-        "Bright Summit Sunset (5:25 PM): 70-180mm compressing glowing layered ridges & sea of clouds",
-        "Beginning-to-Believe Peak: 16-35mm dramatic vertical cliff drops & twisted snow-dusted pines"
-      ]
-    },
-    "date": "2027-01-04",
-    "end_date": "2027-01-04",
-    "gear": {
-      "rs4_rating": 3,
-      "rs4_label": "留汤口箱子（3/10）",
-      "bring": [
-        "A1 II + 16-35mm f/2.8 GM II（防尘防滴变焦，雾气中免换镜头）",
-        "70-180mm f/2.8 G2（云海群峰层次必带！）",
-        "擦镜布 + 密封拉链袋（防进室内镜头起雾）",
-        "所有备用电池放外套内袋保暖"
-      ],
-      "leave": [
-        "RS4 Mini（山顶大风+陡峭冰阶易抖且累赘）",
-        "FX5（白天用A1 II 8.5档防抖4K60/120p，爬山省1公斤！）",
-        "35mm GM · 16mm f/1.8 · SmallRig RM 40C"
-      ],
-      "dp_tip": "进暖气宾馆前把相机装进密封袋防结露起雾；大行李存汤口南大门。"
-    }
-  },
-  {
-    "id": "13_jan05_huangshan_day2",
-    "city": "黄山",
-    "city_tag": "黄山 · 第2天",
-    "date_label": "1月5日 周二 · 光明顶日出与冬日群峰环线",
-    "sunset": "5:26 PM",
-    "gimbal_time": "10:30 - 11:00 AM",
-    "gimbal_loc": "狮子峰 / 猴子观海脊线",
-    "gimbal_tip": "Gliding past frost-covered pines with sweeping valley mist below.",
-    "center": [
-      30.137,
-      118.168
-    ],
-    "zoom": 14,
-    "segments": [
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1308,
-            118.1695
-          ],
-          [
-            30.1355,
-            118.171
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1355,
-            118.171
-          ],
-          [
-            30.1385,
-            118.167
-          ],
-          [
-            30.1445,
-            118.169
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1445,
-            118.169
-          ],
-          [
-            30.1415,
-            118.1625
-          ],
-          [
-            30.1308,
-            118.1695
-          ]
-        ]
-      }
-    ],
-    "stops": [
-      {
-        "num": 1,
-        "lat": 30.1355,
-        "lon": 118.171,
-        "kind": "photo",
-        "label": "Bright Summit 7 AM",
-        "dx": 28,
+        "label": "灵隐寺",
+        "dx": 22,
         "dy": -36,
-        "time": "6:30 AM",
-        "title": "光明顶日出",
+        "time": "9:30 AM",
+        "title": "灵隐寺与飞来峰",
         "tag": "HERO PHOTO",
-        "tip": "距白云宾馆步行15分钟 · 约7:05日出（零下6°C注意防风！）",
-        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
+        "tip": "千年古刹、袅袅香火与绝壁石刻",
+        "place": "Lingyin Temple, Hangzhou, China"
       },
       {
         "num": 2,
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "kind": "start",
-        "label": "Baiyun Breakfast",
-        "dx": 28,
-        "dy": 14,
-        "time": "8:00 AM",
-        "title": "白云宾馆热早餐与回暖",
-        "tag": "BREAKFAST",
-        "tip": "房费含早！看完日出回酒店吃热早餐休整",
-        "place": "Huangshan Baiyun Hotel, Huangshan, China"
+        "lat": 30.2202,
+        "lon": 120.1112,
+        "kind": "food",
+        "label": "龙井村农家菜",
+        "dx": 24,
+        "dy": -10,
+        "time": "12:15 PM",
+        "title": "午餐：龙井村茶山农家菜",
+        "tag": "LUNCH · TEA",
+        "tip": "品明前龙井 + 农家炖土鸡、笋干烧肉与龙井虾仁",
+        "place": "Longjing Village, West Lake, Hangzhou, China"
       },
       {
         "num": 3,
-        "lat": 30.1385,
-        "lon": 118.167,
-        "kind": "photo",
-        "label": "Flying-Over Rock",
-        "dx": -185,
-        "dy": -16,
-        "time": "9:45 AM",
-        "title": "飞来石",
-        "tag": "PHOTO SPOT",
-        "tip": "云海之上的传奇巨石",
-        "place": "Flying-Over Rock (Feilaishi), Huangshan, China"
-      },
-      {
-        "num": 4,
-        "lat": 30.1445,
-        "lon": 118.169,
+        "lat": 30.2055,
+        "lon": 120.0888,
         "kind": "gimbal",
-        "label": "Lion Peak Ridge",
-        "dx": -190,
-        "dy": -60,
-        "time": "10:30 AM",
-        "title": "狮子峰 / 猴子观海与山顶简餐",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "北海/西海宾馆热面午餐 + 群峰水墨画卷",
-        "place": "Lion Peak (Shizifeng), Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.1415,
-        "lon": 118.1625,
-        "kind": "photo",
-        "label": "Cloud-Dispelling Pav",
-        "dx": -235,
-        "dy": 22,
-        "time": "4:30 PM",
-        "title": "排云亭日落与晚餐",
-        "tag": "HERO PHOTO",
-        "tip": "西海大峡谷落日 -> 回白云宾馆享用热晚餐",
-        "place": "Cloud-Dispelling Pavilion (Paiyunting), Huangshan, China"
-      }
-    ],
-    "optionals": [
-      {
-        "title": "鳌鱼峰",
-        "near": "第2站南侧15分钟",
-        "lat": 30.1282,
-        "lon": 118.1682,
-        "tip": "绝美备选日出/日落山脊机位",
-        "place": "Aoyu Peak (Turtle Peak), Huangshan"
-      },
-      {
-        "title": "北海梦笔生花",
-        "near": "第4站旁5分钟",
-        "lat": 30.1432,
-        "lon": 118.1715,
-        "tip": "经典中国水墨画石峰奇松",
-        "place": "North Sea (Beihai) Brush Peak, Huangshan"
-      }
-    ],
-    "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
-      "gimbal_shots": [
-        "Lion Peak -> Monkey Watching the Sea: smooth gliding walk past frost-covered pine silhouettes",
-        "Slow boom-up reveal from a frosted stone stairway opening onto the sheer North Sea canyon",
-        "Cinematic slow-mo (60fps) of drifting winter mist weaving through granite spires"
-      ],
-      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
-      "photo_shots": [
-        "Bright Summit Sunrise (7:05 AM): warm alpenglow hitting frosted peaks — keep spare NP-FZ100s in inside coat pocket!",
-        "Flying-Over Rock & Cloud-Dispelling Pavilion: 70-180mm ink-painting compositions of misty peaks"
-      ]
-    },
-    "date": "2027-01-05",
-    "end_date": "2027-01-05",
-    "gear": {
-      "rs4_rating": 2,
-      "rs4_label": "留汤口/酒店（2/10）",
-      "bring": [
-        "A1 II + 16-35mm f/2.8 GM II（6:30光明顶日出广角）",
-        "70-180mm f/2.8 G2（90%黄山大片都靠这支！）",
-        "JetMag ND（可选长曝光云海）",
-        "贴身保暖备用电池（清晨零下6°C！）"
-      ],
-      "leave": [
-        "RS4 Mini · FX5 · 35mm GM · 16mm f/1.8 · SmallRig RM 40C"
-      ],
-      "dp_tip": "全程装遮光罩挡风雪；全天10小时山路，轻装最关键。"
-    }
-  },
-  {
-    "id": "14_jan06_hongcun",
-    "city": "宏村",
-    "city_tag": "宏村 · 古村水乡",
-    "date_label": "1月6日 周三 · 徽派水乡古村与月沼倒影",
-    "sunset": "5:27 PM",
-    "gimbal_time": "5:15 - 5:45 PM",
-    "gimbal_loc": "月沼蓝调倒影与青石板古巷",
-    "gimbal_tip": "Mirror-still lantern reflections on white Huizhou walls at blue hour.",
-    "center": [
-      30.0025,
-      117.9865
-    ],
-    "zoom": 16,
-    "segments": [
-      {
-        "type": "walk",
-        "pts": [
-          [
-            29.9998,
-            117.9863
-          ],
-          [
-            30.0012,
-            117.9868
-          ],
-          [
-            30.0028,
-            117.9875
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0028,
-            117.9875
-          ],
-          [
-            30.0038,
-            117.9862
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0038,
-            117.9862
-          ],
-          [
-            30.0046,
-            117.985
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0046,
-            117.985
-          ],
-          [
-            30.0016,
-            117.9855
-          ]
-        ]
-      }
-    ],
-    "stops": [
-      {
-        "num": 1,
-        "lat": 29.9998,
-        "lon": 117.9863,
-        "kind": "transit",
-        "label": "Hongcun South Gate",
-        "dx": 26,
-        "dy": 14,
-        "time": "1:30 PM",
-        "title": "抵达宏村景区",
-        "tag": "TRANSIT",
-        "tip": "索道下山取行李 -> 滴滴约50分钟直达宏村",
-        "place": "Hongcun Scenic Area South Gate, Yi County, Huangshan, China"
-      },
-      {
-        "num": 2,
-        "lat": 30.0028,
-        "lon": 117.9875,
-        "kind": "start",
-        "label": "She De Yuan Inn",
-        "dx": 28,
-        "dy": -20,
+        "label": "云栖竹径",
+        "dx": -180,
+        "dy": 16,
         "time": "2:00 PM",
-        "title": "入住舍得园精品民宿",
-        "tag": "HOTEL",
-        "tip": "景区内（9.6分）· 放行李稍作休息",
-        "place": "Hongcun Shedeyuan Homestay, Hongcun, Huangshan, China"
-      },
-      {
-        "num": 3,
-        "lat": 30.0046,
-        "lon": 117.985,
-        "kind": "photo",
-        "label": "Ancient Alleys",
-        "dx": -170,
-        "dy": -58,
-        "time": "3:30 PM",
-        "title": "月沼得月楼午餐与承志堂",
-        "tag": "PHOTO SPOT",
-        "tip": "湖畔吃毛豆腐/笋干烧肉/炖土鸡 + 逛古宅木雕",
-        "place": "Chengzhi Hall, Hongcun, Huangshan, China"
+        "title": "云栖竹径竹林步道",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "卧虎藏龙般清幽竹海，比京都岚山人少太多！",
+        "place": "Yunqi Bamboo Path, Hangzhou, China"
       },
       {
         "num": 4,
-        "lat": 30.0038,
-        "lon": 117.9862,
-        "kind": "gimbal",
-        "label": "Moon Pond Blue Hr",
-        "dx": -235,
-        "dy": 20,
-        "time": "5:15 PM",
-        "title": "月沼蓝调倒影与民宿晚餐",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "30分钟稳定器滑拍粉墙黛瓦倒影 -> 民宿旁庭院晚餐",
-        "place": "Moon Pond (Yuezhao), Hongcun, Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.0016,
-        "lon": 117.9855,
-        "kind": "photo",
-        "label": "South Lake Sunrise",
-        "dx": -205,
-        "dy": -20,
-        "time": "7:00 AM+",
-        "title": "次日清晨 7:00 南湖晨雾",
-        "tag": "HERO PHOTO",
-        "tip": "1月7日旅游团前拍静谧南湖画桥 -> 滴滴去黄山机场",
-        "place": "Hongcun South Lake, Huangshan, China"
+        "lat": 30.2408,
+        "lon": 120.1695,
+        "kind": "food",
+        "label": "河坊街晚餐",
+        "dx": -180,
+        "dy": -40,
+        "time": "6:00 PM",
+        "title": "河坊街与杭州告别晚餐",
+        "tag": "DINNER",
+        "tip": "灯笼古街漫步 + 轻松晚餐，次日杭州直飞重庆！",
+        "place": "Hefang Street, Hangzhou, China"
       }
     ],
     "optionals": [
       {
-        "title": "南湖书院",
-        "near": "第5站湖畔 · +20分钟",
-        "lat": 30.0014,
-        "lon": 117.9862,
-        "tip": "南湖边明清古书院，清幽雅致",
-        "place": "Nanhu Academy (South Lake School), Hongcun"
+        "title": "法喜寺（网红黄墙古刹）",
+        "near": "第1站车程10分钟",
+        "lat": 30.2278,
+        "lon": 120.0956,
+        "tip": "灵隐旁静谧山寺，黄墙黛瓦极出片",
+        "place": "Faxi Temple, Hangzhou, China"
       },
       {
-        "title": "塔川村山坡观景台",
-        "near": "滴滴8分钟 · +45分钟",
-        "lat": 30.0155,
-        "lon": 117.997,
-        "tip": "俯瞰层叠徽派白墙青瓦村落",
-        "place": "Tachuan Village Hillside Overlook, Hongcun"
+        "title": "西溪国家湿地公园",
+        "near": "杭州城西 · +2小时",
+        "lat": 30.2689,
+        "lon": 120.0638,
+        "tip": "冬日芦花摇曳与传统摇橹船",
+        "place": "Xixi National Wetland Park, Hangzhou, China"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_lens": "FX5 + 16mm f/1.8 G · 平移跟随",
       "gimbal_shots": [
-        "Moon Pond (blue hour, 5:15 PM): water-level glide skimming mirror-still red lantern reflections on white Huizhou walls",
-        "Quiet ancient alley push-in: slow walk down narrow cobblestone lanes with warm glowing doorways",
-        "South Lake arched bridge walk: gentle tracking shot crossing the stone bridge at dusk"
+        "云栖竹径：青石板路缓推仰拍参天翠竹",
+        "灵隐寺庭院：穿过香火青烟与红灯笼的缓推镜头",
+        "龙井茶山：沿梯田茶垄横向摇摄展现层次"
       ],
-      "photo_lens": "A1 II + 35mm f/1.4 GM & 16-35mm GM II",
+      "photo_lens": "A1 II + 35mm f/1.4 GM 与 70-180mm G2",
       "photo_shots": [
-        "Moon Pond blue hour: 16-35mm crisp symmetrical reflection of curved white eaves & red lanterns",
-        "South Lake Sunrise (Jan 7, 7:00 AM): misty calm water reflections before day-tripper tour buses arrive"
+        "灵隐/法喜寺：70-180mm 拍穿透香烟的丁达尔光束与黄墙飞檐",
+        "云栖竹径：35mm f/1.4 竹林深处清幽人像"
       ]
     },
-    "date": "2027-01-06",
-    "end_date": "2027-01-07",
     "gear": {
-      "rs4_rating": 9,
-      "rs4_label": "强烈建议带（9/10）",
+      "rs4_rating": 8,
+      "rs4_label": "建议携带（8/10）",
       "bring": [
-        "FX5 + 16mm f/1.8 G 配 RS4 Mini（平坦石板巷与月沼镜面滑拍！）",
-        "A1 II + 35mm f/1.4 GM（古巷木门与灯笼人像）",
-        "单片 JetMag 黑柔滤镜（柔美灯笼光晕）"
+        "FX5 + 16mm f/1.8 G + RS4 Mini（云栖竹径与茶山绝配！）",
+        "A1 II + 35mm f/1.4 GM + 70-180mm G2（古寺香烟光束！）",
+        "单片黑柔滤镜"
       ],
       "leave": [
-        "16-35mm GM II（定焦更轻更快）",
-        "70-180mm G2（留民宿，次日南湖晨拍可带10分钟）",
+        "16-35mm GM II",
         "SmallRig RM 40C"
       ],
-      "dp_tip": "FX5开Active防抖（~1.1x裁切）可消除16mm装黑柔的暗角；月沼蓝调用ISO 4000。"
-    }
+      "dp_tip": "云栖竹径石板平坦清幽，开 Active 防抖配黑柔滤镜出片极其丝滑！"
+    },
+    "date": "2027-01-04",
+    "end_date": "2027-01-07"
   },
   {
     "id": "15_jan08_wulong",

@@ -2498,17 +2498,205 @@
     }
   },
   {
-    "id": "12_jan04_huangshan_day1",
-    "city": "Huangshan",
-    "city_tag": "MT. HUANGSHAN · DAY 1",
-    "date_label": "MON JAN 4 · YUNGU CABLE CAR & BRIGHT SUMMIT SUNSET",
-    "sunset": "5:25 PM",
-    "gimbal_time": "4:30 - 5:00 PM",
-    "gimbal_loc": "Bright Summit (光明顶) Ridge Path:",
-    "gimbal_tip": "Slow ridge walk revealing sea of clouds & winter granite peaks at golden hour.",
+    "id": "12_dec30_hangzhou_westlake",
+    "city": "Hangzhou",
+    "city_tag": "HANGZHOU · WEST LAKE",
+    "date_label": "DEC 30–JAN 3 · WEST LAKE, BROKEN BRIDGE & LEIFENG SUNSET",
+    "sunset": "5:08 PM",
+    "gimbal_time": "4:15 - 4:45 PM",
+    "gimbal_loc": "Su Causeway & West Lake Promenade:",
+    "gimbal_tip": "Silky golden-hour glide under willow trees with glowing Leifeng Pagoda across misty water.",
     "center": [
-      30.132,
-      118.174
+      30.246,
+      120.145
+    ],
+    "zoom": 13,
+    "segments": [
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2585,
+            120.1516
+          ],
+          [
+            30.2535,
+            120.1432
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2535,
+            120.1432
+          ],
+          [
+            30.2368,
+            120.1376
+          ]
+        ]
+      },
+      {
+        "type": "walk",
+        "pts": [
+          [
+            30.2368,
+            120.1376
+          ],
+          [
+            30.2312,
+            120.1487
+          ]
+        ]
+      },
+      {
+        "type": "transit",
+        "pts": [
+          [
+            30.2312,
+            120.1487
+          ],
+          [
+            30.2572,
+            120.1636
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 30.2585,
+        "lon": 120.1516,
+        "kind": "photo",
+        "label": "Broken Bridge",
+        "dx": 22,
+        "dy": -36,
+        "time": "9:30 AM",
+        "title": "Broken Bridge & Bai Causeway",
+        "tag": "HERO PHOTO",
+        "tip": "Classic misty West Lake willow reflections & wooden rowboats",
+        "place": "Broken Bridge, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 2,
+        "lat": 30.2535,
+        "lon": 120.1432,
+        "kind": "food",
+        "label": "Lunch: Louwailou / Grandma's",
+        "dx": -190,
+        "dy": -40,
+        "time": "12:00 PM",
+        "title": "Lunch: Grandma's Home (Waipojia) or Zhiweiguan",
+        "tag": "LUNCH · WALK-IN",
+        "tip": "Hangzhou classics: Dongpo braised pork belly, tea-smoked chicken & fried rice (skip offal!)",
+        "place": "Zhiweiguan, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 3,
+        "lat": 30.2368,
+        "lon": 120.1376,
+        "kind": "gimbal",
+        "label": "Su Causeway Glide",
+        "dx": -175,
+        "dy": 16,
+        "time": "3:45 PM",
+        "title": "Su Causeway & Wooden Boat",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Golden-hour stone arch bridges & willow-lined lakeside promenade",
+        "place": "Su Causeway, West Lake, Hangzhou, China"
+      },
+      {
+        "num": 4,
+        "lat": 30.2312,
+        "lon": 120.1487,
+        "kind": "photo",
+        "label": "Leifeng Pagoda Sunset",
+        "dx": 24,
+        "dy": 18,
+        "time": "4:45 PM",
+        "title": "Leifeng Pagoda Sunset",
+        "tag": "HERO PHOTO",
+        "tip": "Sunset 5:08 PM · Glowing golden pagoda reflecting on West Lake",
+        "place": "Leifeng Pagoda, Hangzhou, China"
+      },
+      {
+        "num": 5,
+        "lat": 30.2572,
+        "lon": 120.1636,
+        "kind": "food",
+        "label": "Hubin / In77 Dinner",
+        "dx": 24,
+        "dy": -14,
+        "time": "6:30 PM",
+        "title": "Hubin In77 Waterfront & Dinner",
+        "tag": "DINNER",
+        "tip": "Modern lakeside dining & night fountain show (chicken/pork/beef + tea)",
+        "place": "Hubin Yintai in77, Hangzhou, China"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Three Pools Mirroring the Moon (Boat)",
+        "near": "Near Stop 3 · +45m",
+        "lat": 30.2389,
+        "lon": 120.1456,
+        "tip": "Classic 1-RMB banknote stone lanterns on the island in the center of West Lake",
+        "place": "Three Pools Mirroring the Moon, West Lake, Hangzhou, China"
+      },
+      {
+        "title": "Hefang Street & Southern Song Imperial St",
+        "near": "Near Stop 5 · +40m",
+        "lat": 30.2408,
+        "lon": 120.1695,
+        "tip": "Lantern-lit historic pedestrian street for evening strolls & local snacks",
+        "place": "Hefang Street, Hangzhou, China"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "FX5 + 16mm f/1.8 G · Pan Follow",
+      "gimbal_shots": [
+        "Su Causeway arch bridges: smooth forward glide framing hanging willows & misty lake horizon",
+        "Wooden rowboat POV: slow water-level drift approaching glowing Leifeng Pagoda at golden hour",
+        "Hubin waterfront blue hour: slow side-track capturing lit pavilions & lake reflections"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_shots": [
+        "Broken Bridge / Bai Causeway: 70-180mm compressed wooden rowboats gliding through winter mist",
+        "Leifeng Pagoda Sunset (5:08 PM): 70-180mm glowing golden pagoda silhouette against orange sky"
+      ]
+    },
+    "gear": {
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT (8/10)",
+      "bring": [
+        "A1 II + 35mm f/1.4 GM + 70-180mm G2 (misty boats & Leifeng sunset!)",
+        "FX5 + 16mm f/1.8 G + RS4 Mini (flat lakeside causeways!)",
+        "Single JetMag Mist (soft winter glow)"
+      ],
+      "leave": [
+        "16-35mm GM II",
+        "SmallRig RM 40C"
+      ],
+      "dp_tip": "West Lake is completely flat and cinematic on RS4 Mini — use 70-180mm for misty rowboat & pagoda compression!"
+    },
+    "date": "2026-12-30",
+    "end_date": "2027-01-03"
+  },
+  {
+    "id": "13_jan04_hangzhou_tea_temples",
+    "city": "Hangzhou",
+    "city_tag": "HANGZHOU · TEA & TEMPLES",
+    "date_label": "JAN 4–6 · LINGYIN TEMPLE, LONGJING TEA & XIAOJING",
+    "sunset": "5:12 PM",
+    "gimbal_time": "2:00 - 2:30 PM",
+    "gimbal_loc": "Longjing Tea Village & Bamboo Forest (Yunqi):",
+    "gimbal_tip": "Quiet cinematic walk through terraced green tea hills & towering bamboo groves.",
+    "center": [
+      30.228,
+      120.106
     ],
     "zoom": 13,
     "segments": [
@@ -2516,12 +2704,12 @@
         "type": "transit",
         "pts": [
           [
-            30.089,
-            118.1795
+            30.2408,
+            120.1014
           ],
           [
-            30.119,
-            118.187
+            30.2202,
+            120.1112
           ]
         ]
       },
@@ -2529,42 +2717,25 @@
         "type": "transit",
         "pts": [
           [
-            30.119,
-            118.187
+            30.2202,
+            120.1112
           ],
           [
-            30.143,
-            118.182
+            30.2055,
+            120.0888
           ]
         ]
       },
       {
-        "type": "walk",
+        "type": "transit",
         "pts": [
           [
-            30.143,
-            118.182
+            30.2055,
+            120.0888
           ],
           [
-            30.1455,
-            118.176
-          ],
-          [
-            30.1355,
-            118.171
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1355,
-            118.171
-          ],
-          [
-            30.1308,
-            118.1695
+            30.2408,
+            120.1695
           ]
         ]
       }
@@ -2572,500 +2743,108 @@
     "stops": [
       {
         "num": 1,
-        "lat": 30.089,
-        "lon": 118.1795,
-        "kind": "transit",
-        "label": "South Gate Bag Drop",
-        "dx": -210,
-        "dy": -52,
-        "time": "11:30 AM",
-        "title": "South Gate Transfer Ctr",
-        "tag": "BAG STORAGE",
-        "tip": "Drop big bags + fuel up on Anhui braised chicken & bamboo-shoot pork lunch before Yungu Cable Car",
-        "place": "Huangshan Scenic Area South Gate Transfer Center, Anhui, China"
-      },
-      {
-        "num": 2,
-        "lat": 30.119,
-        "lon": 118.187,
-        "kind": "transit",
-        "label": "Yungu Cable Car",
-        "dx": 24,
-        "dy": 12,
-        "time": "12:30 PM",
-        "title": "Yungu Cable Car Up",
-        "tag": "CABLE CAR",
-        "tip": "Gentler back-mountain route to summit (10m)",
-        "place": "Yungu Cableway Lower Station, Huangshan, China"
-      },
-      {
-        "num": 3,
-        "lat": 30.1455,
-        "lon": 118.176,
+        "lat": 30.2408,
+        "lon": 120.1014,
         "kind": "photo",
-        "label": "Beginning-to-Believe",
-        "dx": -220,
-        "dy": -58,
-        "time": "1:30 PM",
-        "title": "Beginning-to-Believe Peak",
-        "tag": "PHOTO SPOT",
-        "tip": "Rime-frosted pines & dramatic cliff drops",
-        "place": "Shixin Peak, Huangshan, China"
-      },
-      {
-        "num": 4,
-        "lat": 30.1355,
-        "lon": 118.171,
-        "kind": "gimbal",
-        "label": "Bright Summit Sunset",
-        "dx": -230,
-        "dy": 22,
-        "time": "4:30 PM",
-        "title": "Bright Summit (光明顶)",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "360-deg sunset 5:25 PM · Keep batteries warm!",
-        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "kind": "start",
-        "label": "Baiyun Hotel",
-        "dx": 28,
-        "dy": 16,
-        "time": "6:00 PM",
-        "title": "Baiyun Hotel (Check-In)",
-        "tag": "HOTEL",
-        "tip": "Check in + warm summit dinner at Baiyun Hotel Restaurant (hot soup, chicken, pork, beef)",
-        "place": "Huangshan Baiyun Hotel, Huangshan, China"
-      }
-    ],
-    "optionals": [
-      {
-        "title": "Black Tiger Pine & Shixin Lookout",
-        "near": "Near Stop 3 · +15m",
-        "lat": 30.1448,
-        "lon": 118.1778,
-        "tip": "Right off Beginning-to-Believe trail — twisted winter pines on cliffs",
-        "place": "Black Tiger Pine & Shixin Lookout, Huangshan"
-      },
-      {
-        "title": "Baiyun Heated Lounge Ginger Tea",
-        "near": "Near Stop 5 · +30m",
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "tip": "Warm up & swap cold batteries before/after Bright Summit sunset",
-        "place": "Baiyun Heated Lounge Ginger Tea, Huangshan"
-      }
-    ],
-    "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
-      "gimbal_shots": [
-        "Bright Summit ridge walk: slow sweeping reveal walking along frosted stone steps into the sea of clouds",
-        "Golden-hour pan across jagged granite peaks & rime-frosted pines as mist rolls over the ridge",
-        "Back-follow shot of Michelle standing at the cliff railing overlooking the winter cloud sea"
-      ],
-      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
-      "photo_shots": [
-        "Bright Summit Sunset (5:25 PM): 70-180mm compressing glowing layered ridges & sea of clouds",
-        "Beginning-to-Believe Peak: 16-35mm dramatic vertical cliff drops & twisted snow-dusted pines"
-      ]
-    },
-    "date": "2027-01-04",
-    "end_date": "2027-01-04",
-    "gear": {
-      "rs4_rating": 3,
-      "rs4_label": "LEAVE AT TANGKOU (3/10)",
-      "bring": [
-        "A1 II + 16-35mm f/2.8 GM II (weather-sealed zoom -> zero risky sensor swaps in mist!)",
-        "70-180mm f/2.8 G2 (MUST for sea-of-clouds peak layering)",
-        "Microfiber cloths + zip bag (prevents indoor fogging)",
-        "All spare batteries in warm inner jacket pocket"
-      ],
-      "leave": [
-        "RS4 Mini (summit wind + steep icy stairs = micro-jitter & dead weight)",
-        "FX5 (A1 II 8.5-stop IBIS 4K60/120p daylight saves ~1 kg climbing to Baiyun!)",
-        "35mm GM · 16mm f/1.8 · SmallRig RM 40C"
-      ],
-      "dp_tip": "Seal camera in a zip bag BEFORE entering heated Baiyun Hotel so cold glass doesn't condense internally. Stash big bags at Tangkou."
-    }
-  },
-  {
-    "id": "13_jan05_huangshan_day2",
-    "city": "Huangshan",
-    "city_tag": "MT. HUANGSHAN · DAY 2",
-    "date_label": "TUE JAN 5 · SUMMIT SUNRISE & WINTER PEAKS LOOP",
-    "sunset": "5:26 PM",
-    "gimbal_time": "10:30 - 11:00 AM",
-    "gimbal_loc": "Lion Peak -> Monkey Watching the Sea Trail:",
-    "gimbal_tip": "Gliding past frost-covered pines with sweeping valley mist below.",
-    "center": [
-      30.137,
-      118.168
-    ],
-    "zoom": 14,
-    "segments": [
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1308,
-            118.1695
-          ],
-          [
-            30.1355,
-            118.171
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1355,
-            118.171
-          ],
-          [
-            30.1385,
-            118.167
-          ],
-          [
-            30.1445,
-            118.169
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.1445,
-            118.169
-          ],
-          [
-            30.1415,
-            118.1625
-          ],
-          [
-            30.1308,
-            118.1695
-          ]
-        ]
-      }
-    ],
-    "stops": [
-      {
-        "num": 1,
-        "lat": 30.1355,
-        "lon": 118.171,
-        "kind": "photo",
-        "label": "Bright Summit 7 AM",
-        "dx": 28,
+        "label": "Lingyin Temple",
+        "dx": 22,
         "dy": -36,
-        "time": "6:30 AM",
-        "title": "Bright Summit Sunrise",
+        "time": "9:30 AM",
+        "title": "Lingyin Temple & Feilai Feng",
         "tag": "HERO PHOTO",
-        "tip": "15m walk from Baiyun · Sunrise ~7:05 AM (20F!)",
-        "place": "Bright Summit Peak (Guangmingding), Huangshan, China"
+        "tip": "1,600-year-old forested Buddhist temple, incense smoke & cliffside carvings",
+        "place": "Lingyin Temple, Hangzhou, China"
       },
       {
         "num": 2,
-        "lat": 30.1308,
-        "lon": 118.1695,
-        "kind": "start",
-        "label": "Baiyun Breakfast",
-        "dx": 28,
-        "dy": 14,
-        "time": "8:00 AM",
-        "title": "Baiyun Hotel Warmup",
-        "tag": "BREAKFAST",
-        "tip": "Included Baiyun Hotel hot breakfast & warmup after Bright Summit sunrise",
-        "place": "Huangshan Baiyun Hotel, Huangshan, China"
+        "lat": 30.2202,
+        "lon": 120.1112,
+        "kind": "food",
+        "label": "Longjing Tea Village",
+        "dx": 24,
+        "dy": -10,
+        "time": "12:15 PM",
+        "title": "Lunch: Longjing Tea Village Farmhouse",
+        "tag": "LUNCH · TEA",
+        "tip": "Sip fresh Longjing green tea + farmhouse braised chicken, bamboo-shoot pork & tea-leaf shrimp",
+        "place": "Longjing Village, West Lake, Hangzhou, China"
       },
       {
         "num": 3,
-        "lat": 30.1385,
-        "lon": 118.167,
-        "kind": "photo",
-        "label": "Flying-Over Rock",
-        "dx": -185,
-        "dy": -16,
-        "time": "9:45 AM",
-        "title": "Flying-Over Rock (飞来石)",
-        "tag": "PHOTO SPOT",
-        "tip": "Iconic balanced monolith over the sea of clouds",
-        "place": "Flying-Over Rock (Feilaishi), Huangshan, China"
-      },
-      {
-        "num": 4,
-        "lat": 30.1445,
-        "lon": 118.169,
+        "lat": 30.2055,
+        "lon": 120.0888,
         "kind": "gimbal",
-        "label": "Lion Peak Ridge",
-        "dx": -190,
-        "dy": -60,
-        "time": "10:30 AM",
-        "title": "Lion Peak / Monkey Rock",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "Mid-hike hot noodle soup/bento lunch at Beihai/Xihai Hotel Cafe + Lion Peak views",
-        "place": "Lion Peak (Shizifeng), Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.1415,
-        "lon": 118.1625,
-        "kind": "photo",
-        "label": "Cloud-Dispelling Pav",
-        "dx": -235,
-        "dy": 22,
-        "time": "4:30 PM",
-        "title": "Cloud-Dispelling Pavilion",
-        "tag": "HERO PHOTO",
-        "tip": "Sunset over West Sea Canyon -> warm Anhui chicken/pork dinner back at Baiyun Hotel",
-        "place": "Cloud-Dispelling Pavilion (Paiyunting), Huangshan, China"
-      }
-    ],
-    "optionals": [
-      {
-        "title": "Aoyu Peak (Turtle Peak)",
-        "near": "Near Stop 2 · +30m",
-        "lat": 30.1282,
-        "lon": 118.1682,
-        "tip": "15m south of Baiyun Hotel — dramatic alternate sunrise/sunset ridge",
-        "place": "Aoyu Peak (Turtle Peak), Huangshan"
-      },
-      {
-        "title": "North Sea (Beihai) Brush Peak",
-        "near": "Near Stop 4 · +25m",
-        "lat": 30.1432,
-        "lon": 118.1715,
-        "tip": "5m off Lion Peak — classic Chinese ink-painting pine & rock spires",
-        "place": "North Sea (Beihai) Brush Peak, Huangshan"
-      }
-    ],
-    "shoot_brief": {
-      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
-      "gimbal_shots": [
-        "Lion Peak -> Monkey Watching the Sea: smooth gliding walk past frost-covered pine silhouettes",
-        "Slow boom-up reveal from a frosted stone stairway opening onto the sheer North Sea canyon",
-        "Cinematic slow-mo (60fps) of drifting winter mist weaving through granite spires"
-      ],
-      "photo_lens": "A1 II + 70-180mm G2 & 16-35mm GM II",
-      "photo_shots": [
-        "Bright Summit Sunrise (7:05 AM): warm alpenglow hitting frosted peaks — keep spare NP-FZ100s in inside coat pocket!",
-        "Flying-Over Rock & Cloud-Dispelling Pavilion: 70-180mm ink-painting compositions of misty peaks"
-      ]
-    },
-    "date": "2027-01-05",
-    "end_date": "2027-01-05",
-    "gear": {
-      "rs4_rating": 2,
-      "rs4_label": "LEAVE AT TANGKOU (2/10)",
-      "bring": [
-        "A1 II + 16-35mm f/2.8 GM II (6:30 AM Bright Summit sunrise)",
-        "70-180mm f/2.8 G2 (90% of your best Huangshan hero frames!)",
-        "JetMag ND (optional slow-shutter clouds)",
-        "Warm spare batteries in inner pocket (-6C dawn!)"
-      ],
-      "leave": [
-        "RS4 Mini · FX5 · 35mm GM · 16mm f/1.8 · SmallRig RM 40C"
-      ],
-      "dp_tip": "Keep lens hood on as a wind/frost shield; shoot A1 II handheld 4K60/120p for quick ridge clips and save your shoulders for 10 hrs of stairs."
-    }
-  },
-  {
-    "id": "14_jan06_hongcun",
-    "city": "Hongcun",
-    "city_tag": "HONGCUN VILLAGE · JAN 6",
-    "date_label": "WED JAN 6 · ANCIENT WATER VILLAGE & MOON POND",
-    "sunset": "5:27 PM",
-    "gimbal_time": "5:15 - 5:45 PM",
-    "gimbal_loc": "Moon Pond (月沼) & South Lake Bridges:",
-    "gimbal_tip": "Mirror-still lantern reflections on white Huizhou walls at blue hour.",
-    "center": [
-      30.0025,
-      117.9865
-    ],
-    "zoom": 16,
-    "segments": [
-      {
-        "type": "walk",
-        "pts": [
-          [
-            29.9998,
-            117.9863
-          ],
-          [
-            30.0012,
-            117.9868
-          ],
-          [
-            30.0028,
-            117.9875
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0028,
-            117.9875
-          ],
-          [
-            30.0038,
-            117.9862
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0038,
-            117.9862
-          ],
-          [
-            30.0046,
-            117.985
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            30.0046,
-            117.985
-          ],
-          [
-            30.0016,
-            117.9855
-          ]
-        ]
-      }
-    ],
-    "stops": [
-      {
-        "num": 1,
-        "lat": 29.9998,
-        "lon": 117.9863,
-        "kind": "transit",
-        "label": "Hongcun South Gate",
-        "dx": 26,
-        "dy": 14,
-        "time": "1:30 PM",
-        "title": "Arrive Hongcun Village",
-        "tag": "TRANSIT",
-        "tip": "Cable car down -> grab bags -> 50m DiDi here",
-        "place": "Hongcun Scenic Area South Gate, Yi County, Huangshan, China"
-      },
-      {
-        "num": 2,
-        "lat": 30.0028,
-        "lon": 117.9875,
-        "kind": "start",
-        "label": "She De Yuan Inn",
-        "dx": 28,
-        "dy": -20,
+        "label": "Yunqi Bamboo Path",
+        "dx": -180,
+        "dy": 16,
         "time": "2:00 PM",
-        "title": "She De Yuan Homestay",
-        "tag": "HOTEL",
-        "tip": "Inside village (9.6/10) · Drop bags & rest",
-        "place": "Hongcun Shedeyuan Homestay, Hongcun, Huangshan, China"
-      },
-      {
-        "num": 3,
-        "lat": 30.0046,
-        "lon": 117.985,
-        "kind": "photo",
-        "label": "Ancient Alleys",
-        "dx": -170,
-        "dy": -58,
-        "time": "3:30 PM",
-        "title": "Chengzhi Hall & Alleys",
-        "tag": "PHOTO SPOT",
-        "tip": "Lunch at De Yue Lou on Moon Pond (bamboo-shoot pork & braised chicken) + Chengzhi Hall alleys",
-        "place": "Chengzhi Hall, Hongcun, Huangshan, China"
+        "title": "Yunqi Bamboo Path (云栖竹径)",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Peaceful Crouching-Tiger bamboo forest — way quieter than Kyoto Arashiyama!",
+        "place": "Yunqi Bamboo Path, Hangzhou, China"
       },
       {
         "num": 4,
-        "lat": 30.0038,
-        "lon": 117.9862,
-        "kind": "gimbal",
-        "label": "Moon Pond Blue Hr",
-        "dx": -235,
-        "dy": 20,
-        "time": "5:15 PM",
-        "title": "Moon Pond (月沼)",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "Blue-hour Moon Pond reflections -> cozy courtyard dinner near She De Yuan (braised pork belly & beef)",
-        "place": "Moon Pond (Yuezhao), Hongcun, Huangshan, China"
-      },
-      {
-        "num": 5,
-        "lat": 30.0016,
-        "lon": 117.9855,
-        "kind": "photo",
-        "label": "South Lake Sunrise",
-        "dx": -205,
-        "dy": -20,
-        "time": "7:00 AM+",
-        "title": "South Lake (Next Morning)",
-        "tag": "HERO PHOTO",
-        "tip": "Jan 7 sunrise mist before tour buses + DiDi TXN",
-        "place": "Hongcun South Lake, Huangshan, China"
+        "lat": 30.2408,
+        "lon": 120.1695,
+        "kind": "food",
+        "label": "Hefang St / Family Dinner",
+        "dx": -180,
+        "dy": -40,
+        "time": "6:00 PM",
+        "title": "Hefang Street & Farewell Hangzhou Dinner",
+        "tag": "DINNER",
+        "tip": "Lantern alleys + relaxed Hangzhou dinner before Jan 7 HGH -> Chongqing flight!",
+        "place": "Hefang Street, Hangzhou, China"
       }
     ],
     "optionals": [
       {
-        "title": "Nanhu Academy (South Lake School)",
-        "near": "Near Stop 5 · +20m",
-        "lat": 30.0014,
-        "lon": 117.9862,
-        "tip": "Right on South Lake — serene Ming/Qing lakeside courtyard academy",
-        "place": "Nanhu Academy (South Lake School), Hongcun"
+        "title": "Faxi Temple (法喜寺)",
+        "near": "Near Stop 1 · +35m",
+        "lat": 30.2278,
+        "lon": 120.0956,
+        "tip": "10m DiDi from Lingyin — iconic yellow temple walls & peaceful mountain courtyard",
+        "place": "Faxi Temple, Hangzhou, China"
       },
       {
-        "title": "Tachuan Village Hillside Overlook",
-        "near": "8m DiDi · +45m",
-        "lat": 30.0155,
-        "lon": 117.997,
-        "tip": "Peaceful terraced hillside overlooking Huizhou white-wall rooftops",
-        "place": "Tachuan Village Hillside Overlook, Hongcun"
+        "title": "Xixi National Wetland Park",
+        "near": "West Hangzhou · +2 hrs",
+        "lat": 30.2689,
+        "lon": 120.0638,
+        "tip": "Serene winter reed marshes & traditional wooden boats",
+        "place": "Xixi National Wetland Park, Hangzhou, China"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Underslung Low-Mode",
+      "gimbal_lens": "FX5 + 16mm f/1.8 G · Pan Follow",
       "gimbal_shots": [
-        "Moon Pond (blue hour, 5:15 PM): water-level glide skimming mirror-still red lantern reflections on white Huizhou walls",
-        "Quiet ancient alley push-in: slow walk down narrow cobblestone lanes with warm glowing doorways",
-        "South Lake arched bridge walk: gentle tracking shot crossing the stone bridge at dusk"
+        "Yunqi Bamboo Path: slow upward gimbal tilt gliding along the stone path under towering green bamboo",
+        "Lingyin Temple courtyard: gentle push-in through drifting golden incense smoke & red lanterns",
+        "Longjing Tea terraces: smooth lateral reveal across curved hillside tea rows"
       ],
-      "photo_lens": "A1 II + 35mm f/1.4 GM & 16-35mm GM II",
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
       "photo_shots": [
-        "Moon Pond blue hour: 16-35mm crisp symmetrical reflection of curved white eaves & red lanterns",
-        "South Lake Sunrise (Jan 7, 7:00 AM): misty calm water reflections before day-tripper tour buses arrive"
+        "Lingyin / Faxi Temple: 70-180mm sunbeams slicing through incense smoke & yellow temple eaves",
+        "Yunqi Bamboo Path: 35mm f/1.4 serene portraits of Michelle framed by towering bamboo"
       ]
     },
-    "date": "2027-01-06",
-    "end_date": "2027-01-07",
     "gear": {
-      "rs4_rating": 9,
-      "rs4_label": "BRING IT (9/10)",
+      "rs4_rating": 8,
+      "rs4_label": "BRING IT (8/10)",
       "bring": [
-        "FX5 + 16mm f/1.8 G on RS4 Mini (flat stone alleys & Moon Pond mirror glides!)",
-        "A1 II + 35mm f/1.4 GM (wooden doors, alleys & blue-hour lantern portraits)",
-        "Single JetMag Black Mist (dreamy lantern halation)"
+        "FX5 + 16mm f/1.8 G + RS4 Mini (Yunqi Bamboo Path & tea hills!)",
+        "A1 II + 35mm f/1.4 GM + 70-180mm G2 (temple incense beams!)",
+        "Single JetMag Mist"
       ],
       "leave": [
-        "16-35mm GM II (16 + 35 primes are faster & lighter)",
-        "70-180mm G2 (leave at She De Yuan; only grab 10m for South Lake dawn)",
+        "16-35mm GM II",
         "SmallRig RM 40C"
       ],
-      "dp_tip": "Turn Active IS ON (~1.1x) on FX5 + 16mm with JetMag Mist to crop out 16mm corner vignetting; Base ISO 4000 at Moon Pond blue hour."
-    }
+      "dp_tip": "Yunqi Bamboo Path is paved, quiet & flat — dream spot for buttery RS4 Mini glides with Active IS ON!"
+    },
+    "date": "2027-01-04",
+    "end_date": "2027-01-07"
   },
   {
     "id": "15_jan08_wulong",
