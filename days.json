@@ -2794,7 +2794,7 @@
         "time": "6:00 PM",
         "title": "Hefang Street & Farewell Hangzhou Dinner",
         "tag": "DINNER",
-        "tip": "Lantern alleys + relaxed Hangzhou dinner before Jan 7 HGH -> Chongqing flight!",
+        "tip": "Lantern alleys + relaxed Hangzhou dinner before Jan 7 HGH -> Seoul (KE110) flight!",
         "place": "Hefang Street, Hangzhou, China"
       }
     ],
@@ -2847,40 +2847,119 @@
     "end_date": "2027-01-07"
   },
   {
-    "id": "14_jan08_seoul_palaces_euljiro",
+    "id": "14_jan07_seoul_arrival",
     "city": "Seoul",
-    "city_tag": "SEOUL · DAYS 1–2",
-    "date_label": "THU–FRI JAN 7–8 · CONRAD SEOUL, BUKCHON & EULJIRO NIGHT",
-    "sunset": "5:29 PM",
-    "gimbal_time": "6:00 - 6:45 PM",
-    "gimbal_loc": "Euljiro 3-ga & Myeongdong Neon Alleys:",
-    "gimbal_tip": "Classic @snap_halsbana Seoul night street vibe — glowing Korean lightboxes, wet pavement reflections & tight alley framing!",
+    "city_tag": "SEOUL · DAY 1 (CHILL ARRIVAL)",
+    "date_label": "THU JAN 7 · ARRIVE ICN -> CONRAD SEOUL & YEOUIDO UNWIND",
+    "sunset": "5:28 PM",
+    "gimbal_time": "Evening Chill",
+    "gimbal_loc": "Conrad Seoul (37F) & Yeouido Indoor Mall:",
+    "gimbal_tip": "Zero rush tonight — land, check in, grab a cozy warm dinner right in the building.",
     "center": [
-      37.555,
-      126.96
+      37.505,
+      126.78
     ],
-    "zoom": 12,
+    "zoom": 10,
     "segments": [
       {
         "type": "transit",
         "pts": [
           [
-            37.5256,
-            126.9265
+            37.4602,
+            126.4407
           ],
           [
-            37.5796,
-            126.977
+            37.5256,
+            126.9265
           ]
         ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 37.4602,
+        "lon": 126.4407,
+        "kind": "transit",
+        "label": "ICN T2 · KE110",
+        "dx": 22,
+        "dy": -26,
+        "time": "6:10 PM",
+        "title": "Land Incheon T2 (KE110)",
+        "tag": "ARRIVAL",
+        "tip": "US K-ETA exempt through Dec 2027 · Grab Kakao T / airport limo bus (~55m) to Yeouido",
+        "place": "Incheon International Airport Terminal 2, South Korea"
       },
+      {
+        "num": 2,
+        "lat": 37.5256,
+        "lon": 126.9265,
+        "kind": "start",
+        "label": "Conrad Seoul",
+        "dx": -155,
+        "dy": 22,
+        "time": "8:00 PM",
+        "title": "Check-In Conrad Seoul (Amex FHR)",
+        "tag": "HOTEL · FHR",
+        "tip": "Ref ZO-AX1112-08360 · Daily breakfast for 2, $100 property credit, 4 PM late checkout",
+        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
+      },
+      {
+        "num": 3,
+        "lat": 37.5252,
+        "lon": 126.9259,
+        "kind": "food",
+        "label": "37 Grill / IFC Mall",
+        "dx": -165,
+        "dy": -34,
+        "time": "8:45 PM",
+        "title": "Cozy Dinner: 37 Grill & Bar or IFC Mall",
+        "tag": "CHILL DINNER",
+        "tip": "Use part of your $100 FHR credit upstairs overlooking Han River or walk indoors to IFC Mall",
+        "place": "37 Grill & Bar, Conrad Seoul, Yeouido, Seoul, South Korea"
+      }
+    ],
+    "optionals": [],
+    "shoot_brief": {
+      "gimbal_lens": "Leave packed tonight — rest up!",
+      "gimbal_shots": [
+        "Quick Han River night skyline clip from the Conrad room window"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM",
+      "photo_shots": [
+        "Relaxed first-night dinner & Han River reflections"
+      ]
+    },
+    "date": "2027-01-07",
+    "end_date": "2027-01-07",
+    "meals": [
+      {
+        "meal": "DINNER · YEOUIDO",
+        "res": "Hotel / Walk-in",
+        "title": "37 Grill & Bar (Conrad 37F) or IFC Mall Korean",
+        "tip": "Easy zero-commute arrival dinner — burn $100 Amex FHR credit or grab hot soup indoors at IFC",
+        "place": "37 Grill & Bar, Conrad Seoul, Yeouido, Seoul, South Korea"
+      }
+    ]
+  },
+  {
+    "id": "15_jan08_seoul_bukchon_euljiro",
+    "city": "Seoul",
+    "city_tag": "SEOUL · DAY 2 (CHILL OLD SEOUL)",
+    "date_label": "FRI JAN 8 · SLOW MORNING, BUKCHON CAFES & EULJIRO NIGHT",
+    "sunset": "5:29 PM",
+    "gimbal_time": "6:00 - 6:30 PM",
+    "gimbal_loc": "Euljiro 3-ga Retro Neon Alleys:",
+    "gimbal_tip": "Classic @snap_halsbana moody Seoul night walk — glowing Korean signage & warm shop windows.",
+    "center": [
+      37.572,
+      126.986
+    ],
+    "zoom": 14,
+    "segments": [
       {
         "type": "walk",
         "pts": [
-          [
-            37.5796,
-            126.977
-          ],
           [
             37.5826,
             126.983
@@ -2903,8 +2982,8 @@
             126.991
           ],
           [
-            37.5636,
-            126.9826
+            37.5572,
+            127.0114
           ]
         ]
       }
@@ -2912,164 +2991,233 @@
     "stops": [
       {
         "num": 1,
-        "lat": 37.5256,
-        "lon": 126.9265,
-        "kind": "start",
-        "label": "Conrad Seoul",
-        "dx": -140,
-        "dy": 26,
-        "time": "Jan 7 · 6:10 PM",
-        "title": "Conrad Seoul (Amex FHR)",
-        "tag": "HOTEL · FHR",
-        "tip": "KE110 lands ICN T2 6:10 PM -> Check in Conrad (Ref ZO-AX1112-08360 · Free breakfast, $100 credit, 4 PM checkout)",
-        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
-      },
-      {
-        "num": 2,
-        "lat": 37.5796,
-        "lon": 126.977,
-        "kind": "photo",
-        "label": "Gyeongbokgung",
-        "dx": -165,
-        "dy": -36,
-        "time": "Jan 8 · 10:00 AM",
-        "title": "Gyeongbokgung Palace",
-        "tag": "PHOTO SPOT",
-        "tip": "Grand Joseon palace courtyards & mountain backdrop (skip if too cold -> straight to Bukchon/Ikseon)",
-        "place": "Gyeongbokgung Palace, Jongno-gu, Seoul, South Korea"
-      },
-      {
-        "num": 3,
         "lat": 37.5826,
         "lon": 126.983,
         "kind": "photo",
-        "label": "Bukchon & Ikseon",
-        "dx": 24,
-        "dy": -32,
-        "time": "12:00 PM",
-        "title": "Bukchon Hanok & Ikseon-dong",
-        "tag": "HERO PHOTO",
-        "tip": "Traditional tiled roofs + cozy hanok cafes & boutiques in Ikseon-dong",
+        "label": "Bukchon & Samcheong",
+        "dx": -185,
+        "dy": -30,
+        "time": "11:30 AM",
+        "title": "Bukchon Hanok & Samcheong-dong",
+        "tag": "SLOW MORNING",
+        "tip": "Sleep in + free Conrad FHR breakfast -> stroll tiled hanok lanes & warm up at a Samcheong-dong cafe",
+        "place": "Bukchon Hanok Village, Jongno-gu, Seoul, South Korea"
+      },
+      {
+        "num": 2,
+        "lat": 37.5743,
+        "lon": 126.9896,
+        "kind": "food",
+        "label": "Ikseon-dong Lunch",
+        "dx": 22,
+        "dy": -24,
+        "time": "1:30 PM",
+        "title": "Ikseon-dong Hanok Alleys & Lunch",
+        "tag": "LUNCH & CAFES",
+        "tip": "Solsot steaming claypot beef/pork rice + cozy hanok bakeries & boutiques",
         "place": "Ikseon-dong Hanok Village, Jongno-gu, Seoul, South Korea"
       },
       {
-        "num": 4,
+        "num": 3,
         "lat": 37.5663,
         "lon": 126.991,
         "kind": "gimbal",
         "label": "Euljiro 3-ga",
         "dx": 24,
         "dy": 14,
-        "time": "6:00 PM",
+        "time": "5:45 PM",
         "title": "Euljiro 3-ga Neon Alleys",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Retro Seoul print-shop alleys turned hippo-bar & neon night-street photography paradise",
+        "tip": "Retro print-shop alleys turned hip cafes & glowing neon night-street photography",
         "place": "Euljiro 3-ga, Jung-gu, Seoul, South Korea"
       },
       {
-        "num": 5,
-        "lat": 37.5636,
-        "lon": 126.9826,
+        "num": 4,
+        "lat": 37.5572,
+        "lon": 127.0114,
         "kind": "food",
-        "label": "Myeongdong K-BBQ",
-        "dx": -185,
-        "dy": 22,
-        "time": "7:30 PM",
-        "title": "Myeongdong & K-BBQ Dinner",
-        "tag": "DINNER",
-        "tip": "Gold Pig (Geumdwaeji Sikdang) pork belly K-BBQ or Myeongdong street food & shopping",
+        "label": "Gold Pig K-BBQ",
+        "dx": -175,
+        "dy": 20,
+        "time": "7:15 PM",
+        "title": "Geumdwaeji Sikdang (Gold Pig)",
+        "tag": "K-BBQ DINNER",
+        "tip": "Michelin Bib Gourmand bone-in pork belly grilled tableside (use CatchTable or go slightly off-peak)",
         "place": "Geumdwaeji Sikdang, Jung-gu, Seoul, South Korea"
       }
     ],
     "optionals": [
       {
-        "title": "N Seoul Tower Sunset",
-        "near": "Near Stop 5 · +60m",
-        "lat": 37.5512,
-        "lon": 126.9882,
-        "tip": "Cable car up Namsan Mountain for 5:29 PM winter sunset over Seoul skyline",
-        "place": "N Seoul Tower, Yongsan-gu, Seoul, South Korea"
+        "title": "Gyeongbokgung Palace (Quick Pop-In)",
+        "near": "10m walk from Bukchon",
+        "lat": 37.5796,
+        "lon": 126.977,
+        "tip": "Only if the winter weather feels mild — easy to skip to keep the morning relaxed",
+        "place": "Gyeongbokgung Palace, Jongno-gu, Seoul, South Korea"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow (Low Light)",
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow",
       "gimbal_shots": [
-        "Euljiro 3-ga alleys: moody Wong Kar-wai / @snap_halsbana slow walk past glowing Korean signage & misty shopfronts",
-        "Bukchon Hanok Village: smooth glide down sloping tiled-roof alleys framing modern Seoul skyline below"
+        "Euljiro 3-ga alleys: moody @snap_halsbana night glide past glowing Korean lightboxes & misty shopfronts",
+        "Bukchon Hanok lanes: slow reveal framing traditional eaves over modern Seoul"
       ],
-      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
+      "photo_lens": "A1 II + 35mm f/1.4 GM",
       "photo_shots": [
-        "Euljiro night portraits of Michelle framed through foggy glass windows & warm sodium streetlamps",
-        "Bukchon / Gyeongbokgung: 70-180mm compression of traditional eaves against winter mountains"
+        "Warm winter cafe portraits of Michelle in Ikseon-dong & Samcheong-dong",
+        "Euljiro foggy window & sodium-lamp night street frames"
       ]
     },
-    "date": "2027-01-07",
+    "date": "2027-01-08",
     "end_date": "2027-01-08",
     "meals": [
       {
         "meal": "LUNCH · IKSEON-DONG",
         "res": "Walk-in",
-        "title": "Solsot Pot Rice or Myeongdong Kyoja (Kalguksu)",
-        "tip": "Steaming hot Korean claypot beef/pork rice or Michelin Bib Gourmand knife-cut noodle soup & mandu",
-        "place": "Myeongdong Kyoja Main Store, Jung-gu, Seoul, South Korea"
+        "title": "Solsot Pot Rice or Myeongdong Kyoja",
+        "tip": "Hot Korean claypot beef/pork rice or Michelin Bib Gourmand kalguksu noodle soup & mandu",
+        "place": "Ikseon-dong Hanok Village, Jongno-gu, Seoul, South Korea"
       },
       {
-        "meal": "DINNER · KOREAN BBQ",
-        "res": "Walk-in / CatchTable",
-        "title": "Geumdwaeji Sikdang (Gold Pig) or Wangbijib",
-        "tip": "Michelin Bib Gourmand bone-in pork belly grilled at your table (no duck/lamb/offal)",
+        "meal": "DINNER · K-BBQ",
+        "res": "CatchTable / Walk-in",
+        "title": "Geumdwaeji Sikdang (Gold Pig)",
+        "tip": "Legendary bone-in pork belly K-BBQ (no duck/goose/lamb/offal)",
         "place": "Geumdwaeji Sikdang, Jung-gu, Seoul, South Korea"
       }
     ]
   },
   {
-    "id": "15_jan09_seoul_seongsu_hongdae",
+    "id": "16_jan09_seoul_seongsu_hannam",
     "city": "Seoul",
-    "city_tag": "SEOUL · DAYS 3–4",
-    "date_label": "SAT–SUN JAN 9–10 · SEONGSU, APGUJEONG, HONGDAE & HAN RIVER",
-    "sunset": "5:31 PM",
-    "gimbal_time": "4:45 - 5:30 PM",
-    "gimbal_loc": "Yeouido Han River Park & The Hyundai Seoul:",
-    "gimbal_tip": "Golden winter light over the frozen Han River + soaring indoor glass atrium at The Hyundai right next to Conrad!",
+    "city_tag": "SEOUL · DAY 3 (DESIGN & CAFES)",
+    "date_label": "SAT JAN 9 · SEONGSU-DONG & HANNAM-DONG CHILL",
+    "sunset": "5:30 PM",
+    "gimbal_time": "Optional / Light",
+    "gimbal_loc": "Seongsu-dong Brick Alleys & Hannam-dong:",
+    "gimbal_tip": "Pure cafe-hopping, Korean design flagships & effortless street portraits — leave heavy gear at Conrad if you want!",
     "center": [
-      37.542,
-      126.985
+      37.541,
+      127.028
     ],
-    "zoom": 12,
+    "zoom": 13,
     "segments": [
       {
         "type": "transit",
         "pts": [
           [
-            37.5256,
-            126.9265
-          ],
-          [
-            37.5445,
-            127.056
-          ]
-        ]
-      },
-      {
-        "type": "transit",
-        "pts": [
-          [
             37.5445,
             127.056
           ],
           [
-            37.5262,
-            127.0385
+            37.5384,
+            126.9992
           ]
         ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 37.5445,
+        "lon": 127.056,
+        "kind": "photo",
+        "label": "Seongsu-dong",
+        "dx": 22,
+        "dy": -26,
+        "time": "11:30 AM",
+        "title": "Seongsu-dong (Flagships & Cafes)",
+        "tag": "SHOPPING & COFFEE",
+        "tip": "Tamburins, Gentle Monster, Nudake, Ader Error, brick-warehouse coffee shops — super walkable & indoor-friendly",
+        "place": "Seongsu-dong, Seongdong-gu, Seoul, South Korea"
       },
+      {
+        "num": 2,
+        "lat": 37.5427,
+        "lon": 127.0545,
+        "kind": "food",
+        "label": "Seongsu Gamjatang",
+        "dx": 22,
+        "dy": 18,
+        "time": "1:30 PM",
+        "title": "Somunnan Seongsu Gamjatang",
+        "tag": "WINTER LUNCH",
+        "tip": "Iconic simmering pork-bone & potato stew — ultimate warm Seoul winter comfort food",
+        "place": "Somunnan Seongsu Gamjatang, Seongdong-gu, Seoul, South Korea"
+      },
+      {
+        "num": 3,
+        "lat": 37.5384,
+        "lon": 126.9992,
+        "kind": "photo",
+        "label": "Hannam-dong",
+        "dx": -160,
+        "dy": -28,
+        "time": "3:30 PM",
+        "title": "Hannam-dong Boutiques & Cafes",
+        "tag": "CHILL AFTERNOON",
+        "tip": "Curated Korean designer streets, Nonfiction, Vinyl & Plastic, cozy dessert spots + Hanwoo beef BBQ dinner",
+        "place": "Hannam-dong, Yongsan-gu, Seoul, South Korea"
+      }
+    ],
+    "optionals": [
+      {
+        "title": "Leeum Museum of Art (Hannam-dong)",
+        "near": "5m walk from Stop 3",
+        "lat": 37.5384,
+        "lon": 126.9992,
+        "tip": "Warm indoor architectural masterpiece if you want 1 hr of serene modern art",
+        "place": "Leeum Museum of Art, Yongsan-gu, Seoul, South Korea"
+      }
+    ],
+    "shoot_brief": {
+      "gimbal_lens": "Optional — handheld A1 II day!",
+      "gimbal_shots": [
+        "Keep it light: short handheld 35mm clips of Seongsu brick cafes & Hannam-dong winter sun"
+      ],
+      "photo_lens": "A1 II + 35mm f/1.4 GM",
+      "photo_shots": [
+        "Editorial street portraits of Michelle in Seongsu-dong & Hannam-dong",
+        "Minimalist architectural geometry inside Seongsu flagship stores"
+      ]
+    },
+    "date": "2027-01-09",
+    "end_date": "2027-01-09",
+    "meals": [
+      {
+        "meal": "LUNCH · SEONGSU",
+        "res": "Walk-in",
+        "title": "Somunnan Seongsu Gamjatang",
+        "tip": "Rich slow-simmered pork-bone stew (pure winter comfort)",
+        "place": "Somunnan Seongsu Gamjatang, Seongdong-gu, Seoul, South Korea"
+      },
+      {
+        "meal": "DINNER · HANNAM-DONG",
+        "res": "Walk-in / CatchTable",
+        "title": "Hannam-dong Hanwoo Beef BBQ or Chimaek",
+        "tip": "Top-grade Korean Hanwoo beef grill or crisp Korean fried chicken & cold beer",
+        "place": "Hannam-dong, Yongsan-gu, Seoul, South Korea"
+      }
+    ]
+  },
+  {
+    "id": "17_jan10_seoul_yeonnam_hyundai",
+    "city": "Seoul",
+    "city_tag": "SEOUL · DAY 4 (SUNDAY RESET)",
+    "date_label": "SUN JAN 10 · YEONNAM-DONG COFFEE, THE HYUNDAI & PACK",
+    "sunset": "5:31 PM",
+    "gimbal_time": "4:30 - 5:15 PM",
+    "gimbal_loc": "The Hyundai Seoul & Yeouido Han River:",
+    "gimbal_tip": "Sunlit indoor glass sky garden + golden Han River sunset right next door to Conrad!",
+    "center": [
+      37.542,
+      126.926
+    ],
+    "zoom": 13,
+    "segments": [
       {
         "type": "transit",
         "pts": [
-          [
-            37.5262,
-            127.0385
-          ],
           [
             37.5563,
             126.9237
@@ -3084,104 +3232,80 @@
     "stops": [
       {
         "num": 1,
-        "lat": 37.5445,
-        "lon": 127.056,
-        "kind": "photo",
-        "label": "Seongsu-dong",
-        "dx": 24,
-        "dy": -30,
-        "time": "Sat · 11:00 AM",
-        "title": "Seongsu-dong (Seoul's Brooklyn)",
-        "tag": "SHOPPING & CAFES",
-        "tip": "Flagship design paradise: Tamburins, Gentle Monster, Nudake, Ader Error, brick-warehouse cafes",
-        "place": "Seongsu-dong, Seongdong-gu, Seoul, South Korea"
-      },
-      {
-        "num": 2,
-        "lat": 37.5262,
-        "lon": 127.0385,
-        "kind": "photo",
-        "label": "Apgujeong / Dosan",
-        "dx": 24,
-        "dy": 16,
-        "time": "Sat · 3:30 PM",
-        "title": "Apgujeong Rodeo & Haus Dosan",
-        "tag": "DESIGN & FASHION",
-        "tip": "Sleek Gangnam flagship boutiques, Haus Dosan, Korean skincare & K-BBQ dinner",
-        "place": "Haus Dosan, Gangnam-gu, Seoul, South Korea"
-      },
-      {
-        "num": 3,
         "lat": 37.5563,
         "lon": 126.9237,
         "kind": "photo",
-        "label": "Hongdae / Yeonnam",
-        "dx": -175,
-        "dy": -34,
-        "time": "Sun · 12:00 PM",
-        "title": "Hongdae & Yeonnam-dong",
-        "tag": "STREET & CAFES",
-        "tip": "Indie fashion, vintage shops, specialty coffee & street photography along Gyeongui Line Forest Park",
+        "label": "Yeonnam-dong",
+        "dx": 22,
+        "dy": -24,
+        "time": "12:00 PM",
+        "title": "Yeonnam-dong & Gyeongui Park",
+        "tag": "SUNDAY BRUNCH",
+        "tip": "Sleep in -> indie vintage shops, specialty pour-over coffee & relaxed lunch along the linear park",
         "place": "Yeonnam-dong, Mapo-gu, Seoul, South Korea"
       },
       {
-        "num": 4,
+        "num": 2,
         "lat": 37.5259,
         "lon": 126.9284,
         "kind": "gimbal",
-        "label": "The Hyundai + Han",
-        "dx": -185,
-        "dy": 26,
-        "time": "Sun · 4:30 PM",
-        "title": "The Hyundai Seoul & Han River",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "5m walk from Conrad! Futuristic indoor sky garden + Han River sunset + use $100 Conrad FHR credit",
+        "label": "The Hyundai Seoul",
+        "dx": 22,
+        "dy": 14,
+        "time": "4:00 PM",
+        "title": "The Hyundai Seoul & Han River Sunset",
+        "tag": "5m FROM CONRAD",
+        "tip": "Soaring 5F indoor park, last-minute skincare/souvenirs & golden sunset along Yeouido Han River",
         "place": "The Hyundai Seoul, Yeouido, Seoul, South Korea"
-      }
-    ],
-    "optionals": [
+      },
       {
-        "title": "Hannam-dong (Leeum Museum & Boutiques)",
-        "near": "Between Stop 2 & 3",
-        "lat": 37.5384,
-        "lon": 126.9992,
-        "tip": "Ultra-curated Korean designer streets + Leeum Museum of Art architecture",
-        "place": "Hannam-dong, Yongsan-gu, Seoul, South Korea"
+        "num": 3,
+        "lat": 37.5256,
+        "lon": 126.9265,
+        "kind": "food",
+        "label": "Conrad Spa / Dinner",
+        "dx": -175,
+        "dy": 20,
+        "time": "6:30 PM",
+        "title": "Conrad Pool / Sauna & Farewell Dinner",
+        "tag": "RESET & PACK",
+        "tip": "Finish any remaining $100 FHR credit, unwind at the Conrad pool/sauna & pack cleanly for Monday morning",
+        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
       }
     ],
+    "optionals": [],
     "shoot_brief": {
       "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
       "gimbal_shots": [
-        "The Hyundai Seoul 5F Sounds Forest: sweeping wide glide through the sunlit glass-roof indoor park",
-        "Seongsu-dong brick alleys & Yeouido Han River sunset tracking shots"
+        "The Hyundai Seoul 5F Sounds Forest: sweeping sunlit glide through the glass-roof atrium",
+        "Yeouido Han River golden-hour silhouette walk"
       ],
       "photo_lens": "A1 II + 35mm f/1.4 GM",
       "photo_shots": [
-        "Editorial street portraits of Michelle in Seongsu-dong & Yeonnam-dong cafes",
-        "Clean architectural geometry inside Haus Dosan & The Hyundai Seoul"
+        "Cozy Sunday coffee & street portraits in Yeonnam-dong"
       ]
     },
-    "date": "2027-01-09",
+    "date": "2027-01-10",
     "end_date": "2027-01-10",
     "meals": [
       {
-        "meal": "LUNCH · SEONGSU / HONGDAE",
+        "meal": "LUNCH · YEONNAM-DONG",
         "res": "Walk-in",
-        "title": "Somunnan Seongsu Gamjatang or Yeonnam-dong Ramen/Pork",
-        "tip": "Legendary rich pork-bone stew in Seongsu OR crisp Korean fried chicken & beer (chimaek)",
-        "place": "Somunnan Seongsu Gamjatang, Seongdong-gu, Seoul, South Korea"
+        "title": "Yeonnam-dong Ramen, Donkatsu or Korean Comfort",
+        "tip": "Tons of chill indie lunch spots & dessert cafes tucked off Gyeongui Line Forest Park",
+        "place": "Yeonnam-dong, Mapo-gu, Seoul, South Korea"
       },
       {
-        "meal": "DINNER · CONRAD FHR $100 CREDIT",
-        "res": "Hotel Dining",
-        "title": "37 Grill & Bar (Conrad Seoul 37F) or Zest",
-        "tip": "Burn your included $100 Amex FHR dining credit right upstairs at Conrad overlooking the Han River!",
-        "place": "37 Grill & Bar, Conrad Seoul, Yeouido, Seoul, South Korea"
+        "meal": "DINNER · CONRAD / YEOUIDO",
+        "res": "Hotel / Walk-in",
+        "title": "Zest / 37 Grill (Conrad) or Yeouido K-BBQ",
+        "tip": "Close to bed so Monday 7:45 AM checkout is effortless",
+        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
       }
     ]
   },
   {
-    "id": "16_jan11_seoul_home",
+    "id": "18_jan11_seoul_home",
     "city": "Seoul",
     "city_tag": "SEOUL -> PVG -> SFO · RETURN",
     "date_label": "MON JAN 11 · KE887 BUSINESS -> CI 504 BUSINESS HOME",
