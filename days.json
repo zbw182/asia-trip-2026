@@ -2847,30 +2847,30 @@
     "end_date": "2027-01-07"
   },
   {
-    "id": "15_jan08_wulong",
-    "city": "Chongqing",
-    "city_tag": "WULONG KARST · JAN 8",
-    "date_label": "FRI JAN 8 · THREE NATURAL BRIDGES PRIVATE TOUR",
-    "sunset": "6:11 PM",
-    "gimbal_time": "10:30 - 11:00 AM",
-    "gimbal_loc": "Three Natural Bridges (Tianlong -> Qinglong Arch):",
-    "gimbal_tip": "Epic low-angle upward tracking through 200m stone arches as sunbeams pierce mist!",
+    "id": "14_jan08_seoul_palaces_euljiro",
+    "city": "Seoul",
+    "city_tag": "SEOUL · DAYS 1–2",
+    "date_label": "THU–FRI JAN 7–8 · CONRAD SEOUL, BUKCHON & EULJIRO NIGHT",
+    "sunset": "5:29 PM",
+    "gimbal_time": "6:00 - 6:45 PM",
+    "gimbal_loc": "Euljiro 3-ga & Myeongdong Neon Alleys:",
+    "gimbal_tip": "Classic @snap_halsbana Seoul night street vibe — glowing Korean lightboxes, wet pavement reflections & tight alley framing!",
     "center": [
-      29.431,
-      107.8015
+      37.555,
+      126.96
     ],
-    "zoom": 14,
+    "zoom": 12,
     "segments": [
       {
         "type": "transit",
         "pts": [
           [
-            29.4235,
-            107.7915
+            37.5256,
+            126.9265
           ],
           [
-            29.4295,
-            107.801
+            37.5796,
+            126.977
           ]
         ]
       },
@@ -2878,20 +2878,16 @@
         "type": "walk",
         "pts": [
           [
-            29.4295,
-            107.801
+            37.5796,
+            126.977
           ],
           [
-            29.4312,
-            107.8025
+            37.5826,
+            126.983
           ],
           [
-            29.4342,
-            107.8045
-          ],
-          [
-            29.4368,
-            107.8075
+            37.5743,
+            126.9896
           ]
         ]
       },
@@ -2899,12 +2895,16 @@
         "type": "transit",
         "pts": [
           [
-            29.4368,
-            107.8075
+            37.5743,
+            126.9896
           ],
           [
-            29.4215,
-            107.813
+            37.5663,
+            126.991
+          ],
+          [
+            37.5636,
+            126.9826
           ]
         ]
       }
@@ -2912,148 +2912,141 @@
     "stops": [
       {
         "num": 1,
-        "lat": 29.4235,
-        "lon": 107.7915,
-        "kind": "transit",
-        "label": "Wulong Visitor Ctr",
-        "dx": -15,
-        "dy": 28,
-        "time": "10:15 AM",
-        "title": "Arrive Wulong (Legend Tour)",
-        "tag": "BOOKED 7:30 AM",
-        "tip": "Included Niccolo Kitchen breakfast -> 7:30 AM pickup -> arrive Wulong ~10:15 AM",
-        "place": "Wulong Karst Tourist Center, Chongqing, China"
+        "lat": 37.5256,
+        "lon": 126.9265,
+        "kind": "start",
+        "label": "Conrad Seoul",
+        "dx": -140,
+        "dy": 26,
+        "time": "Jan 7 · 6:10 PM",
+        "title": "Conrad Seoul (Amex FHR)",
+        "tag": "HOTEL · FHR",
+        "tip": "KE110 lands ICN T2 6:10 PM -> Check in Conrad (Ref ZO-AX1112-08360 · Free breakfast, $100 credit, 4 PM checkout)",
+        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
       },
       {
         "num": 2,
-        "lat": 29.4295,
-        "lon": 107.801,
-        "kind": "transit",
-        "label": "Cliff Elevator",
+        "lat": 37.5796,
+        "lon": 126.977,
+        "kind": "photo",
+        "label": "Gyeongbokgung",
         "dx": -165,
-        "dy": -48,
-        "time": "10:30 AM",
-        "title": "Glass Cliff Elevator Down",
-        "tag": "ENTRY",
-        "tip": "Drops straight into the 200m karst sinkhole",
-        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+        "dy": -36,
+        "time": "Jan 8 · 10:00 AM",
+        "title": "Gyeongbokgung Palace",
+        "tag": "PHOTO SPOT",
+        "tip": "Grand Joseon palace courtyards & mountain backdrop (skip if too cold -> straight to Bukchon/Ikseon)",
+        "place": "Gyeongbokgung Palace, Jongno-gu, Seoul, South Korea"
       },
       {
         "num": 3,
-        "lat": 29.4312,
-        "lon": 107.8025,
-        "kind": "gimbal",
-        "label": "3 Natural Bridges",
-        "dx": 28,
-        "dy": -16,
-        "time": "10:30 AM",
-        "title": "Tianlong & Qinglong Arches",
-        "tag": "RS4 GIMBAL 30m",
-        "tip": "Peak sunbeam window! Ancient posthouse courtyard",
-        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+        "lat": 37.5826,
+        "lon": 126.983,
+        "kind": "photo",
+        "label": "Bukchon & Ikseon",
+        "dx": 24,
+        "dy": -32,
+        "time": "12:00 PM",
+        "title": "Bukchon Hanok & Ikseon-dong",
+        "tag": "HERO PHOTO",
+        "tip": "Traditional tiled roofs + cozy hanok cafes & boutiques in Ikseon-dong",
+        "place": "Ikseon-dong Hanok Village, Jongno-gu, Seoul, South Korea"
       },
       {
         "num": 4,
-        "lat": 29.4368,
-        "lon": 107.8075,
-        "kind": "photo",
-        "label": "Heilong Bridge",
-        "dx": -160,
-        "dy": -58,
-        "time": "12:00 PM",
-        "title": "Heilong Arch & Waterfalls",
-        "tag": "HERO PHOTO",
-        "tip": "Heilong Arch + Wulong Fairy Town Sichuan lunch w/ guide (chicken/pork/beef only, no offal)",
-        "place": "Three Natural Bridges, Wulong, Chongqing, China"
+        "lat": 37.5663,
+        "lon": 126.991,
+        "kind": "gimbal",
+        "label": "Euljiro 3-ga",
+        "dx": 24,
+        "dy": 14,
+        "time": "6:00 PM",
+        "title": "Euljiro 3-ga Neon Alleys",
+        "tag": "RS4 GIMBAL 30m",
+        "tip": "Retro Seoul print-shop alleys turned hippo-bar & neon night-street photography paradise",
+        "place": "Euljiro 3-ga, Jung-gu, Seoul, South Korea"
       },
       {
         "num": 5,
-        "lat": 29.4215,
-        "lon": 107.813,
-        "kind": "photo",
-        "label": "Longshuixia Gorge",
-        "dx": -180,
-        "dy": 28,
-        "time": "2:00 PM",
-        "title": "Longshuixia Fissure Gorge",
-        "tag": "PHOTO SPOT",
-        "tip": "Fissure Gorge -> return to Chongqing -> easy upscale dinner at Chongqing IFS Mall below Niccolo",
-        "place": "Longshuixia Fissure Gorge, Wulong, Chongqing, China"
+        "lat": 37.5636,
+        "lon": 126.9826,
+        "kind": "food",
+        "label": "Myeongdong K-BBQ",
+        "dx": -185,
+        "dy": 22,
+        "time": "7:30 PM",
+        "title": "Myeongdong & K-BBQ Dinner",
+        "tag": "DINNER",
+        "tip": "Gold Pig (Geumdwaeji Sikdang) pork belly K-BBQ or Myeongdong street food & shopping",
+        "place": "Geumdwaeji Sikdang, Jung-gu, Seoul, South Korea"
       }
     ],
     "optionals": [
       {
-        "title": "Wulong Glass Cliff Viewing Deck",
-        "near": "Near Stop 2 · +15m",
-        "lat": 29.429,
-        "lon": 107.8005,
-        "tip": "Right beside the cliff elevator — straight-down drop over the gorge",
-        "place": "Wulong Glass Cliff Viewing Deck, Chongqing"
-      },
-      {
-        "title": "Fairy Mountain Alpine Meadow",
-        "near": "20m drive · +1.5 hrs",
-        "lat": 29.4555,
-        "lon": 107.743,
-        "tip": "Snowy alpine plateau — ask Legend if winter roads & daylight allow",
-        "place": "Fairy Mountain Alpine Meadow, Chongqing"
+        "title": "N Seoul Tower Sunset",
+        "near": "Near Stop 5 · +60m",
+        "lat": 37.5512,
+        "lon": 126.9882,
+        "tip": "Cable car up Namsan Mountain for 5:29 PM winter sunset over Seoul skyline",
+        "place": "N Seoul Tower, Yongsan-gu, Seoul, South Korea"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Upward Tilt / Low-Mode",
+      "gimbal_lens": "FX5 + 16mm f/1.8 · Pan Follow (Low Light)",
       "gimbal_shots": [
-        "Three Natural Bridges (10:30 AM sunbeam window!): low-angle upward tracking walking under 200m Tianlong & Qinglong stone arches",
-        "Ancient Posthouse courtyard reveal: glide down the stone steps framing the tiny tiled courtyard dwarfed by giant cliffs",
-        "Longshuixia Gorge: smooth walk along narrow canyon boardwalks past cascading waterfalls"
+        "Euljiro 3-ga alleys: moody Wong Kar-wai / @snap_halsbana slow walk past glowing Korean signage & misty shopfronts",
+        "Bukchon Hanok Village: smooth glide down sloping tiled-roof alleys framing modern Seoul skyline below"
       ],
-      "photo_lens": "A1 II + 16-35mm GM II & 35mm GM",
+      "photo_lens": "A1 II + 35mm f/1.4 GM & 70-180mm G2",
       "photo_shots": [
-        "Tianlong Arch sunbeams: 16mm ultra-wide placing Michelle small on the path for jaw-dropping scale",
-        "Ancient Posthouse from above: classic cinematic frame of the courtyard nested in the karst sinkhole"
+        "Euljiro night portraits of Michelle framed through foggy glass windows & warm sodium streetlamps",
+        "Bukchon / Gyeongbokgung: 70-180mm compression of traditional eaves against winter mountains"
       ]
     },
-    "date": "2027-01-08",
+    "date": "2027-01-07",
     "end_date": "2027-01-08",
-    "gear": {
-      "rs4_rating": 7,
-      "rs4_label": "BRING · STASH IN CAR (7/10)",
-      "bring": [
-        "FX5 + 16mm f/1.8 G + RS4 Mini (dramatic 200m limestone arch upward reveals!)",
-        "A1 II + 16-35mm f/2.8 GM II (weather-sealed against waterfall spray)",
-        "Microfiber cloth (gorge mist/spray)"
-      ],
-      "leave": [
-        "35mm f/1.4 GM · 70-180mm G2 (canyon walls are way too tight/tall for tele)",
-        "SmallRig RM 40C · JetMag Mist (natural gorge mist does the work!)"
-      ],
-      "dp_tip": "You have a private Legend Tour car — bring RS4 Mini and leave it in the car if heavy rain/spray hits the gorge floor."
-    }
+    "meals": [
+      {
+        "meal": "LUNCH · IKSEON-DONG",
+        "res": "Walk-in",
+        "title": "Solsot Pot Rice or Myeongdong Kyoja (Kalguksu)",
+        "tip": "Steaming hot Korean claypot beef/pork rice or Michelin Bib Gourmand knife-cut noodle soup & mandu",
+        "place": "Myeongdong Kyoja Main Store, Jung-gu, Seoul, South Korea"
+      },
+      {
+        "meal": "DINNER · KOREAN BBQ",
+        "res": "Walk-in / CatchTable",
+        "title": "Geumdwaeji Sikdang (Gold Pig) or Wangbijib",
+        "tip": "Michelin Bib Gourmand bone-in pork belly grilled at your table (no duck/lamb/offal)",
+        "place": "Geumdwaeji Sikdang, Jung-gu, Seoul, South Korea"
+      }
+    ]
   },
   {
-    "id": "16_jan09_chongqing_cyberpunk",
-    "city": "Chongqing",
-    "city_tag": "CHONGQING · JAN 9-10",
-    "date_label": "SAT-SUN JAN 9-10 · 8D CYBERPUNK CITY & CAVE HOTPOT",
-    "sunset": "6:12 PM",
-    "gimbal_time": "7:00 - 7:30 PM",
-    "gimbal_loc": "Qiansimen Bridge -> Hongya Cave & Deyi World:",
-    "gimbal_tip": "Full Blade Runner neon walk: bridge panorama into Hongya Cave & Deyi World towers!",
+    "id": "15_jan09_seoul_seongsu_hongdae",
+    "city": "Seoul",
+    "city_tag": "SEOUL · DAYS 3–4",
+    "date_label": "SAT–SUN JAN 9–10 · SEONGSU, APGUJEONG, HONGDAE & HAN RIVER",
+    "sunset": "5:31 PM",
+    "gimbal_time": "4:45 - 5:30 PM",
+    "gimbal_loc": "Yeouido Han River Park & The Hyundai Seoul:",
+    "gimbal_tip": "Golden winter light over the frozen Han River + soaring indoor glass atrium at The Hyundai right next to Conrad!",
     "center": [
-      29.561,
-      106.564
+      37.542,
+      126.985
     ],
-    "zoom": 13,
+    "zoom": 12,
     "segments": [
       {
         "type": "transit",
         "pts": [
           [
-            29.5734,
-            106.5784
+            37.5256,
+            126.9265
           ],
           [
-            29.5553,
-            106.5396
+            37.5445,
+            127.056
           ]
         ]
       },
@@ -3061,46 +3054,29 @@
         "type": "transit",
         "pts": [
           [
-            29.5553,
-            106.5396
+            37.5445,
+            127.056
           ],
           [
-            29.5515,
-            106.572
+            37.5262,
+            127.0385
           ]
         ]
       },
       {
-        "type": "walk",
+        "type": "transit",
         "pts": [
           [
-            29.5515,
-            106.572
+            37.5262,
+            127.0385
           ],
           [
-            29.5592,
-            106.5762
+            37.5563,
+            126.9237
           ],
           [
-            29.5625,
-            106.5795
-          ]
-        ]
-      },
-      {
-        "type": "walk",
-        "pts": [
-          [
-            29.5625,
-            106.5795
-          ],
-          [
-            29.564,
-            106.5815
-          ],
-          [
-            29.557,
-            106.5768
+            37.5259,
+            126.9284
           ]
         ]
       }
@@ -3108,121 +3084,182 @@
     "stops": [
       {
         "num": 1,
-        "lat": 29.5734,
-        "lon": 106.5784,
-        "kind": "start",
-        "label": "Niccolo Chongqing",
-        "dx": -190,
-        "dy": -54,
-        "time": "10:00 AM",
-        "title": "Niccolo Chongqing",
-        "tag": "HOTEL",
-        "tip": "Free breakfast w/ N3 Raffles City river views!",
-        "place": "Niccolo Chongqing, Jiangbei, Chongqing, China"
+        "lat": 37.5445,
+        "lon": 127.056,
+        "kind": "photo",
+        "label": "Seongsu-dong",
+        "dx": 24,
+        "dy": -30,
+        "time": "Sat · 11:00 AM",
+        "title": "Seongsu-dong (Seoul's Brooklyn)",
+        "tag": "SHOPPING & CAFES",
+        "tip": "Flagship design paradise: Tamburins, Gentle Monster, Nudake, Ader Error, brick-warehouse cafes",
+        "place": "Seongsu-dong, Seongdong-gu, Seoul, South Korea"
       },
       {
         "num": 2,
-        "lat": 29.5553,
-        "lon": 106.5396,
+        "lat": 37.5262,
+        "lon": 127.0385,
         "kind": "photo",
-        "label": "Liziba Monorail",
-        "dx": -20,
-        "dy": -58,
-        "time": "11:30 AM",
-        "title": "Liziba & Xiahaoli Cafes",
-        "tag": "PHOTO / CAFE",
-        "tip": "Train flying through building + cliffside coffee",
-        "place": "Liziba Station, Yuzhong, Chongqing, China"
+        "label": "Apgujeong / Dosan",
+        "dx": 24,
+        "dy": 16,
+        "time": "Sat · 3:30 PM",
+        "title": "Apgujeong Rodeo & Haus Dosan",
+        "tag": "DESIGN & FASHION",
+        "tip": "Sleek Gangnam flagship boutiques, Haus Dosan, Korean skincare & K-BBQ dinner",
+        "place": "Haus Dosan, Gangnam-gu, Seoul, South Korea"
       },
       {
         "num": 3,
-        "lat": 29.5515,
-        "lon": 106.572,
-        "kind": "food",
-        "label": "Shibati Steps",
+        "lat": 37.5563,
+        "lon": 126.9237,
+        "kind": "photo",
+        "label": "Hongdae / Yeonnam",
         "dx": -175,
-        "dy": 22,
-        "time": "2:30 PM",
-        "title": "Shibati & Enamel Mug Ice Cream",
-        "tag": "VIRAL FOOD",
-        "tip": "Lunch: Huashi Wanzamian spicy pea & minced-pork Xiaomian noodles + Shibati old stairs",
-        "place": "Shibati Traditional Area, Yuzhong, Chongqing, China"
+        "dy": -34,
+        "time": "Sun · 12:00 PM",
+        "title": "Hongdae & Yeonnam-dong",
+        "tag": "STREET & CAFES",
+        "tip": "Indie fashion, vintage shops, specialty coffee & street photography along Gyeongui Line Forest Park",
+        "place": "Yeonnam-dong, Mapo-gu, Seoul, South Korea"
       },
       {
         "num": 4,
-        "lat": 29.5592,
-        "lon": 106.5762,
-        "kind": "photo",
-        "label": "Kuixinglou 22F",
-        "dx": 30,
-        "dy": 8,
-        "time": "4:30 PM",
-        "title": "Kuixinglou (1F = 22F)",
-        "tag": "PHOTO SPOT",
-        "tip": "Mind-bending 8D plaza + Yangtze Cableway",
-        "place": "Kuixinglou, Yuzhong, Chongqing, China"
-      },
-      {
-        "num": 5,
-        "lat": 29.564,
-        "lon": 106.5815,
+        "lat": 37.5259,
+        "lon": 126.9284,
         "kind": "gimbal",
-        "label": "Hongya Cave Neon",
-        "dx": -160,
-        "dy": -60,
-        "time": "7:00 PM",
-        "title": "Qiansimen -> Hongya -> Deyi",
+        "label": "The Hyundai + Han",
+        "dx": -185,
+        "dy": 26,
+        "time": "Sun · 4:30 PM",
+        "title": "The Hyundai Seoul & Han River",
         "tag": "RS4 GIMBAL 30m",
-        "tip": "Hongya Cave blue hour -> Dinner: Peijie Hotpot (Yuanyang half-spicy/bone broth + Angus beef, pork & chicken — NO offal!)",
-        "place": "Hongyadong Folk Custom Scene Area, Yuzhong, Chongqing, China"
+        "tip": "5m walk from Conrad! Futuristic indoor sky garden + Han River sunset + use $100 Conrad FHR credit",
+        "place": "The Hyundai Seoul, Yeouido, Seoul, South Korea"
       }
     ],
     "optionals": [
       {
-        "title": "Raffles City The Crystal Deck",
-        "near": "Near Stop 5 · +45m",
-        "lat": 29.5661,
-        "lon": 106.5872,
-        "tip": "10m walk from Hongya Cave — horizontal skybridge 250m over the river",
-        "place": "Raffles City The Crystal Deck, Chongqing"
-      },
-      {
-        "title": "Nanshan Yikeshu Night Lookout",
-        "near": "20m DiDi · +1 hr",
-        "lat": 29.5468,
-        "lon": 106.605,
-        "tip": "Sweeping panoramic skyline view of the entire Yuzhong peninsula at night",
-        "place": "Nanshan Yikeshu Night Lookout, Chongqing"
+        "title": "Hannam-dong (Leeum Museum & Boutiques)",
+        "near": "Between Stop 2 & 3",
+        "lat": 37.5384,
+        "lon": 126.9992,
+        "tip": "Ultra-curated Korean designer streets + Leeum Museum of Art architecture",
+        "place": "Hannam-dong, Yongsan-gu, Seoul, South Korea"
       }
     ],
     "shoot_brief": {
-      "gimbal_lens": "FX5 + 16mm f/1.8 · Low-Mode + FPV",
+      "gimbal_lens": "FX5 + 16-35mm GM II · Pan Follow",
       "gimbal_shots": [
-        "Qiansimen Bridge -> Hongya Cave: sweeping cyberpunk walk looking across at the glowing golden cliffside fortress",
-        "Deyi World neon plaza: low-angle upward tilt surrounded by towering LED walls & multi-tier Blade Runner walkways",
-        "Air-Raid Shelter Hotpot entrance: moody underground tunnel walk into neon-lit concrete bunker"
+        "The Hyundai Seoul 5F Sounds Forest: sweeping wide glide through the sunlit glass-roof indoor park",
+        "Seongsu-dong brick alleys & Yeouido Han River sunset tracking shots"
       ],
-      "photo_lens": "A1 II + 70-180mm G2 & 35mm f/1.4 GM",
+      "photo_lens": "A1 II + 35mm f/1.4 GM",
       "photo_shots": [
-        "Liziba Station: 70-180mm clean shot of the monorail literally entering the residential tower",
-        "Hongya Cave from Qiansimen Bridge + Kuixinglou 22F plaza: iconic 8D vertical cyberpunk frames"
+        "Editorial street portraits of Michelle in Seongsu-dong & Yeonnam-dong cafes",
+        "Clean architectural geometry inside Haus Dosan & The Hyundai Seoul"
       ]
     },
     "date": "2027-01-09",
     "end_date": "2027-01-10",
-    "gear": {
-      "rs4_rating": 10,
-      "rs4_label": "MUST-BRING! (10/10)",
-      "bring": [
-        "FX5 + 16mm f/1.8 G + RS4 Mini (#1 cyberpunk gimbal city of the entire trip!)",
-        "A1 II + 35mm f/1.4 GM (neon street & portraits)",
-        "70-180mm f/2.8 G2 (compressed 8D bridges, Liziba monorail & Hongya Cave)",
-        "SmallRig RM 40C (Hue 4 deg crimson/cyan portraits!) + single JetMag Mist"
+    "meals": [
+      {
+        "meal": "LUNCH · SEONGSU / HONGDAE",
+        "res": "Walk-in",
+        "title": "Somunnan Seongsu Gamjatang or Yeonnam-dong Ramen/Pork",
+        "tip": "Legendary rich pork-bone stew in Seongsu OR crisp Korean fried chicken & beer (chimaek)",
+        "place": "Somunnan Seongsu Gamjatang, Seongdong-gu, Seoul, South Korea"
+      },
+      {
+        "meal": "DINNER · CONRAD FHR $100 CREDIT",
+        "res": "Hotel Dining",
+        "title": "37 Grill & Bar (Conrad Seoul 37F) or Zest",
+        "tip": "Burn your included $100 Amex FHR dining credit right upstairs at Conrad overlooking the Han River!",
+        "place": "37 Grill & Bar, Conrad Seoul, Yeouido, Seoul, South Korea"
+      }
+    ]
+  },
+  {
+    "id": "16_jan11_seoul_home",
+    "city": "Seoul",
+    "city_tag": "SEOUL -> PVG -> SFO · RETURN",
+    "date_label": "MON JAN 11 · KE887 BUSINESS -> CI 504 BUSINESS HOME",
+    "sunset": "5:32 PM",
+    "gimbal_time": "Travel Day",
+    "gimbal_loc": "Korean Air ICN T2 Prestige Lounge -> PVG T1 -> SFO:",
+    "gimbal_tip": "Relaxed Business Class travel day all the way home!",
+    "center": [
+      37.495,
+      126.69
+    ],
+    "zoom": 10,
+    "segments": [
+      {
+        "type": "transit",
+        "pts": [
+          [
+            37.5256,
+            126.9265
+          ],
+          [
+            37.4602,
+            126.4407
+          ]
+        ]
+      }
+    ],
+    "stops": [
+      {
+        "num": 1,
+        "lat": 37.5256,
+        "lon": 126.9265,
+        "kind": "start",
+        "label": "Conrad Checkout",
+        "dx": -145,
+        "dy": -32,
+        "time": "7:45 AM",
+        "title": "Conrad Seoul Checkout",
+        "tag": "FHR BREAKFAST",
+        "tip": "Quick FHR breakfast -> Leave hotel by 8:00 AM (~50m taxi/limo bus to Incheon T2)",
+        "place": "Conrad Seoul, Yeouido, Seoul, South Korea"
+      },
+      {
+        "num": 2,
+        "lat": 37.4602,
+        "lon": 126.4407,
+        "kind": "transit",
+        "label": "ICN T2 · KE887",
+        "dx": 24,
+        "dy": -24,
+        "time": "11:10 AM",
+        "title": "KE887 Business -> PVG T1 (12:35 PM)",
+        "tag": "PNR FB3YON",
+        "tip": "Korean Air A350 Prestige Class (2x32kg bags + 18kg carry-on + ICN Lounge) -> PVG T1 12:35 PM! Clear 240h transit & re-check CI 504 (Row G, closes 6:50 PM) -> 7:50 PM PVG -> TPE -> SFO!",
+        "place": "Incheon International Airport Terminal 2, South Korea"
+      }
+    ],
+    "optionals": [],
+    "shoot_brief": {
+      "gimbal_lens": "Packed in carry-on (18kg Prestige limit)",
+      "gimbal_shots": [
+        "Quick lounge & window takeoff clips on KE887 A350 & CI 504 Business!"
       ],
-      "leave": [
-        "16-35mm GM II (f/2.8 too slow at night; 16mm f/1.8 + 35mm f/1.4 are 1.3-2 stops faster!)"
-      ],
-      "dp_tip": "FX5 at f/2.0-2.8 + Base ISO 4000/12,800 + Active IS (kills 16mm Mist vignette) + 1/50 (24p) or 1/250 (4K120p). Use IBIS Off/Standard on RS4 Mini."
-    }
+      "photo_lens": "A1 II + 35mm f/1.4 GM",
+      "photo_shots": [
+        "Window-seat sunset clouds over the Pacific heading home to SF"
+      ]
+    },
+    "date": "2027-01-11",
+    "end_date": "2027-01-11",
+    "meals": [
+      {
+        "meal": "BREAKFAST + LOUNGE",
+        "res": "Included",
+        "title": "Conrad FHR Breakfast + Korean Air ICN T2 Prestige Lounge",
+        "tip": "Free breakfast at Conrad + Korean Air Prestige Lounge at Incheon T2 + China Airlines Lounge at PVG T1!",
+        "place": "Incheon International Airport Terminal 2, South Korea"
+      }
+    ]
   }
 ]
